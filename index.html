@@ -26,14 +26,66 @@
 @media print{body.print361>*:not(#print361){display:none!important}body.print361{display:block!important;overflow:visible!important;background:white!important}#print361{display:block!important;white-space:pre-wrap;line-height:1.6;color:black;font-size:13pt}#print361 section{break-inside:avoid;margin-bottom:15px}#print361 section.slide{break-after:page;font-size:24pt}}
 </style>
 <style>#welcomeWeb{background:#fffcf2;color:#194837;max-width:min(580px,88vw);padding:clamp(15px,4vw,36px);border:1px solid #b89b59;border-radius:20px}#welcomeWeb::backdrop{background:#102d25bb}.choices{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.choices a{background:#194837;color:#fff6d9;text-decoration:none;padding:16px;border-radius:10px}.choices a:hover{background:#35684e}#welcomeWeb button{margin:4px 0}#welcomeWeb p{line-height:1.7;font-size:14px}</style><header><h1>華語備課室 V3.6.2 Web</h1><div class=row><button id=save>儲存專案</button><small>JSON 包含原文與草稿，請妥善保管</small><button onclick="$('file').click()">開啟專案</button><input hidden style="display:none" type=file id=file accept=".json"></div></header>
-<section id="first362"><div class=row><h2>AI 教學顧問</h2><small>本機診斷 · 不自動外送</small></div><p>先設定學生人數、母語與學習環境，再選教材。首次使用可直接填寫，無須先建立班級。</p><details id=profile35 open><summary>班級與先備能力 · 點選設定</summary><div id=profileFields35 class=cards35></div></details></section>
+<style>
+body{background:#f5f5ef;color:#173f38}main{max-width:1140px;margin:auto}header h1{font-size:clamp(21px,3vw,30px)}
+#switcher,#smart,#first362,#settings,#bar36,#proof{box-sizing:border-box;border-radius:18px}
+#switcher{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#133e36;padding:13px 20px;color:white}
+#switcher button{background:transparent;color:white;border:0;margin:0;padding:9px 15px}
+#switcher button[aria-pressed=true]{background:#f4db9e;color:#193b32;font-weight:bold}
+#switcher span{font-size:14px;letter-spacing:.04em}
+#first362,#settings,#smart,#proof{background:white!important;padding:clamp(14px,2.4vw,28px);margin:16px 0;border:1px solid #d7e1d9;box-shadow:0 4px 14px #254c3d05}
+#first362 h2,#smart h2,#settings>summary{font-size:21px;color:#16483b;font-weight:bold;margin:0}
+#first362 h2:before,#settings>summary:before,#smart h2:before{display:inline-block;color:#986a28;font:600 16px Georgia;margin-right:12px;content:'01'}
+#settings>summary:before{content:'02'}#smart h2:before{content:'03'}
+#smart p,#first362 p,#proof p{font-size:15px;color:#486159;line-height:1.65}
+#smart .tiles,#proof .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:12px}
+#smart .tiles>*{min-width:0}
+#smart textarea,#proof textarea{min-height:74px;box-sizing:border-box}
+#smart .primary,#proof .primary{background:#155340;color:white;border:1px solid #155340;padding:12px 20px;font-weight:bold}
+#smart button,#proof button{margin:5px 5px 5px 0}
+#smart article,#proof article{padding:15px;background:#fafbf8;border:1px solid #d7e4d8;margin:12px 0;border-radius:14px;overflow-wrap:anywhere}
+#smart .tag{padding:5px 11px;background:#e0eee6;border-radius:20px;font-size:14px;color:#155340;display:inline-block}
+#smart input[type=checkbox],#proof input[type=checkbox]{width:18px;height:18px;vertical-align:middle}
+#smart .warn,#proof .warn{color:#914719;background:#fff2db;border-radius:10px;padding:10px}
+#smart summary,#proof summary,#bar36 summary{cursor:pointer;color:#265947;font-weight:bold;padding:7px 0}
+#proof pre,#smart pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.6;min-width:0;padding:12px;background:#eee;margin:3px 0}
+#proof pre:last-child{background:#e4f2ea}
+body.easy:not(.prep36) #settings>#fields>:not(:has(#lesson,#minutes,#goal,#topic)):not(#scopeBox),
+body.easy:not(.prep36) #settings>label,body.easy:not(.prep36) #settings>p,
+body.easy:not(.prep36) #settings>div[style],body.easy:not(.prep36) #settings #scopeBox small,
+body.easy:not(.prep36):not(.working) main>:is(#nav,#panel,#hub35),
+body.easy #profileFields35>div:not(:has([data-p="國家地區"],[data-p="沉浸環境"],[data-p="拼音基礎"],[data-p="投影片標音"],[data-p="教學類型"],[data-p="上課形式"])),
+body.easy:not(.prep36).working #tabs36>:not(#days36,strong),body.easy:not(.prep36).working #hub35>:is(#advisor35,#analysis35,#feedback35),
+body.easy:not(.prep36).working #panel>:is(#multi36,#generation,#estimate,#picker),body.easy:not(.prep36).working #panel>label:has(#note,#time){display:none!important}
+body.easy #fields>label:has(#goal){grid-column:1/-1}
+body.easy #profileFields35{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+body.easy #shared36 .cards35{grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr))}
+body.easy #shared36 select[multiple]{height:84px}
+body.easy #bar36{margin:0 0 12px;padding:8px 18px}
+body.easy #source361{margin-block:8px}
+body.easy #shared36>p{display:none}
+body:not(.easy) #smart,.prep36 #smart{display:none}
+@media(max-width:620px){#switcher span{display:none}#switcher{justify-content:center;padding:7px}#smart button{width:100%}}
+body:not(.prep36) #quickZero{display:none}.prep36 #hub35>#quickZero{display:inline-block!important;background:#155340;color:white}
+body.easy #seriesHint{display:none} #proof>summary{font-size:17px} #proof article pre{max-height:260px;overflow:auto}
+body.easy #first362 #profile35,body.easy #shared36,body.easy #bar36 details{border:0;padding:0;margin:0;box-shadow:none;background:transparent}
+body.easy #profile35[open]>summary,body.easy main>details:has(#mode){display:none}
+body.easy #shared36 details{margin:6px 0;padding:0 5px;border:0;background:transparent}
+body.easy #first362 #shared36{padding:0;margin:0}
+body.easy #profileFields35>div{padding-top:4px}
+body.easy #settings #fields{grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
+body.easy #settings #review:empty{display:none}
+body.easy #smart article>label{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:10px}
+#first362 p{margin-bottom:8px} #smart button:hover,#proof button:hover{box-shadow:0 2px 6px #173f3826}
+</style>
+<div id="switcher"><div><button id="ez">智慧備課</button><button id="pro">專業自訂</button></div><span>班級設定　／　教材範圍　／　規劃與審核</span></div><section id="first362"><div class=row><h2>AI 教學顧問</h2><small>本機診斷 · 不自動外送</small></div><p>先設定學生人數、母語與學習環境，再選教材。首次使用可直接填寫，無須先建立班級。</p><details id=profile35 open><summary>班級與先備能力 · 點選設定</summary><div id=profileFields35 class=cards35></div></details></section>
 <details id=source361><summary>當代中文課程 · 教材來源與版本</summary>
 <a href="https://teaching-gbcp8gbarwxa5az7nmzbdz.streamlit.app/" target="_blank" rel="noopener noreferrer">教材來源｜華語教學簡報離線工作站</a>
 <details id="issues361" hidden><summary>教材異常提醒</summary><div style="white-space:pre-line"></div></details><p id=anchorPrivate></p><p id=stats361></p><span id=last361>《多媒體與華語教學》期末競賽 · 內建教材</span> <button id=sync361 hidden>重新同步教材</button>
 <p role=status id=status361></p><label>匯入有權使用的教材 JSON（僅在本機使用，專案匯出與暫存會包含教材，請勿公開）<input type=file id=file361 accept=".json"></label>
 <div id=changes361 hidden><details open><summary>查看更新差異</summary><pre id=diff361 style="max-height:15em;overflow:auto;white-space:pre-wrap"></pre></details><button id=use361>採用新版教材</button><button id=keep361>保留教師編修版本</button></div>
 <label>教材版本<select id=version361></select></label><button id=restore361>還原所選版本</button></details><div hidden><span id=title></span><span id=stat></span></div>
-<details id=settings open><summary>共用教學設定　·　修改後，已採用成果需重新審核</summary><div style="margin:12px 0">選課即帶入教材，可直接增刪。切換課次會暫存本頁的教材編修，儲存專案會包含已編修的各課、各範圍與草稿。切換後需重新審核。 <button type="button" id="restoreBook">還原目前範圍</button></div><div class=grid><label>教材<select id=series><option value="dd">當代中文課程</option><option disabled aria-disabled=true>其他教材（暫不開放）</option><option value="custom">自訂教材</option></select><small id=seriesHint>本課程目前使用《當代中文課程》</small></label><label>冊別<select id=volume><option>第一冊</option><option>第二冊</option></select></label></div><div id=review role=status></div><div id=fields class=grid></div><label>課文／真實素材<textarea rows=5 id=text></textarea></label><label>舊版備註（待分類）<textarea id=notes></textarea></label><p>離開前請儲存專案。JSON 含全部原文、候選、歷次回覆與成果，不含金鑰。</p></details><style>[hidden]{display:none!important}#custom34{background:white;padding:16px;border-radius:14px;overflow-wrap:anywhere}#custom34 *{min-width:0;max-width:100%}#custom34 pre{white-space:pre-wrap}#custom34 textarea{min-height:90px}#custom34 input[type=checkbox]{width:auto}#custom34 button{margin:4px 2px;min-height:40px}#custom34 .pair34{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px;border-top:1px solid #ccc;padding-block:12px}#err34{color:#983613;font-weight:bold} @media(max-width:680px){#custom34 .pair34,#custom34 .grid{grid-template-columns:1fr!important}}</style>
+<details id=settings open><summary>選擇教材與教學範圍</summary><div style="margin:12px 0">選課即帶入教材，可直接增刪。切換課次會暫存本頁的教材編修，儲存專案會包含已編修的各課、各範圍與草稿。切換後需重新審核。 <button type="button" id="restoreBook">還原目前範圍</button></div><div class=grid><label>教材<select id=series><option value="dd">當代中文課程</option><option disabled aria-disabled=true>其他教材（暫不開放）</option><option value="custom">自訂教材</option></select><small id=seriesHint>本課程目前使用《當代中文課程》</small></label><label>冊別<select id=volume><option>第一冊</option><option>第二冊</option></select></label></div><div id=review role=status></div><div id=fields class=grid></div><label>課文／真實素材<textarea rows=5 id=text></textarea></label><label>舊版備註（待分類）<textarea id=notes></textarea></label><p>離開前請儲存專案。JSON 含全部原文、候選、歷次回覆與成果，不含金鑰。</p></details><style>[hidden]{display:none!important}#custom34{background:white;padding:16px;border-radius:14px;overflow-wrap:anywhere}#custom34 *{min-width:0;max-width:100%}#custom34 pre{white-space:pre-wrap}#custom34 textarea{min-height:90px}#custom34 input[type=checkbox]{width:auto}#custom34 button{margin:4px 2px;min-height:40px}#custom34 .pair34{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px;border-top:1px solid #ccc;padding-block:12px}#err34{color:#983613;font-weight:bold} @media(max-width:680px){#custom34 .pair34,#custom34 .grid{grid-template-columns:1fr!important}}</style>
 <section id=custom34 hidden><h2>自訂教材</h2><label>本頁素材<select id=choose34></select></label><button id=new34>新增素材</button><div id=form34></div>
 <label><input type=checkbox id=continue34>從現稿續改（仍核對原文，預設從原文開始）</label>
 <p id=err34 role=alert></p><div id=req34></div><details><summary>分析與歷次回覆（僅供複核）</summary><pre id=log34></pre></details>
@@ -42,7 +94,15 @@
 <details><summary>生成方式</summary><label>生成方式<select id=mode><option>複製提示詞，貼回結果</option></select></label></details><style>
 :is(#hub35,#first362){border:1px solid #c3d6c7;border-radius:18px;background:#fffef7;padding:16px;margin:16px 0;overflow-wrap:anywhere}:is(#hub35,#first362) summary{cursor:pointer;color:#194b3e;font-weight:bold;padding:9px}:is(#hub35,#first362) .tile35{border:1px solid #d4decf;border-radius:12px;padding:12px;background:#fff}:is(#hub35,#first362) pre{white-space:pre-wrap;word-break:break-word;font:inherit;max-height:26rem;overflow:auto}:is(#hub35,#first362) .cards35{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:10px;margin:10px 0}:is(#hub35,#first362) input[type=checkbox]{width:20px;height:20px;vertical-align:middle}:is(#hub35,#first362) button{min-height:40px;margin:3px;white-space:normal}:is(#hub35,#first362) button.help{min-width:36px;min-height:36px}:is(#hub35,#first362) textarea{min-height:86px}:is(#hub35,#first362) .accent{color:#785224;background:#fcf1d8;border-radius:8px;padding:8px}:is(#hub35,#first362) h2{margin:0}:is(#hub35,#first362) [hidden]{display:none!important}:is(#hub35,#first362) .cards35>*{min-width:0}:is(#hub35,#first362) button:focus-visible{outline:3px solid #ad7925}:is(#hub35,#first362) .note{border-left:4px solid #b89751;padding:8px;background:#eff5ed;white-space:pre-line}
 </style>
-<section id=hub35>
+<section id="smart">
+<h2>教學規劃與診斷</h2>
+<p>填好上方的每堂分鐘與學習目標，選擇堂數，就能先看一份草案。需要逐詞設定時可切換「專業自訂」。</p>
+<div class="tiles"><label>預計總堂數<input id="numS" type="number" min="1" max="100" value="1"></label><label>教學重點<select id="focusS"><option>生詞與課文</option><option>生詞教學</option><option>生詞、課文與語法</option><option>複習與活動</option></select></label><label>每堂新授詞數（選填）<input id="distS" placeholder="例 17、10、10、0"></label></div>
+<label>教學需求與後續安排（選填）<textarea id="wishS" rows="2" placeholder="例　第一堂先教17個生詞，第二堂對話一與10個生詞，第三堂對話二與10個生詞，最後一堂活動及作業。"></textarea></label>
+<button class="primary" id="runS">自動規劃本課教學</button><button id="skipS">沿用現有設定，直接備課</button>
+<p>本機試排 · 免登入，不自動外送。依所選教材順序分詞，複雜需求可交由外部 AI 處理。</p>
+<details id="extS"><summary>使用 ChatGPT 或 Gemini 規劃（選用）</summary><p>先生成並檢查內容，再複製給 AI。請勿包含學生個資。</p><button id="genS">建立規劃提示詞</button><textarea id="askS" readonly aria-label="規劃提示詞"></textarea><button id="copyS">複製規劃提示詞</button><textarea id="pasteS" placeholder="貼回 AI 的 JSON 規劃"></textarea><button id="readS">檢查並預覽</button></details>
+<div id="errS" role="alert"></div><div id="previewS"></div><div id="doneS" role="status"></div></section><section id=hub35>
 <h2>教學規劃與診斷</h2>
 <p id=notice35 role=status class=note></p>
 <div id=lessons35 hidden></div>
@@ -4183,7 +4243,7 @@ function allocation362(){
 }
 function context362(d){
  let b=day35(),x=b.alloc
- return ['第'+page35().no+'堂',b.plan.本堂目標,x?.tasks.join('、'),x?.parts.join('、'),x?.custom,'新授 '+d.sessionWords.length+' 詞：'+d.sessionWords.filter(w=>depth36(w)!=='延後教學').join('、'),'複習（不計新授）：'+(d.reviewWords.filter(w=>depth36(w)!=='延後教學').join('、')||'無'),d.pending?'分配待確認，請先選取具體詞項。':'不得將其他課文用詞自行增列為教學目標。',d.language,d.age,d.cefr,'TBCL '+d.tbcl,...Object.entries(page35().profiles).map(([k,v])=>k+'：'+v)].filter(Boolean).join(' ｜ ')
+ return ['第'+page35().no+'堂',b.plan.本堂目標,x?.tasks.join('、'),x?.parts.join('、'),x?.custom,'新授 '+d.sessionWords.length+' 詞：'+d.sessionWords.filter(w=>depth36(w)!=='延後教學').join('、'),'複習（不計新授）：'+(d.reviewWords.filter(w=>depth36(w)!=='延後教學').join('、')||'無'),d.pending?'分配待確認，請先選取具體詞項。':'不得將其他課文用詞自行增列為教學目標。',b.plan.後續安排&&'後續安排：'+b.plan.後續安排].filter(Boolean).join(' ｜ ')
 }
 function planner362(n){
  if(prep36)return
@@ -4414,7 +4474,7 @@ function shape35(i,raw){
  sections[0]=[i?'臺灣華語語法教學與簡報設計教師':'臺灣華語詞義、溝通任務與簡報設計教師']
  sections[2]=['僅製作以下階段，單一連續簡報，合計 '+sum36(rows)+' 分鐘。',stages36(rows,i===1),items[i].note]
  sections[1]=[d.topic,d.text,'本次目標 '+(i===1?d.grammar:d.words.filter(w=>depth36(w)!==modes35[5]).map(w=>w+'('+depth36(w)+')').join('、')),d.goal,d.known,d.cefr,d.language,d.age,d.environment,d.choices,d.sources,'TBCL 查核上限 '+d.tbcl,'人數 '+d.people, b.plan.本堂目標,Object.entries(a.profiles).filter(([k,v])=>v&&v!=='未確認').map(z=>z.join('：')).join('、')].filter(Boolean)
- sections[3]=[i?'教師語法設定 '+Object.entries(items[i].params).map(x=>x.join('：')).join('、'):'依原文義項與詞類決定示範，語法限背景。未指定深度者先詢問，不推定產出。']
+ sections[3]=[i?'教師語法設定 '+Object.entries(items[i].params).map(x=>x.join('：')).join('、'):'依原文義項與詞類決定示範，語法限背景。未指定者提出暫定深度並註明建議，不推定必須產出。']
  sections[4]=['一套連號投影片，列教師話語、學生反應、素材、分鐘、檢核與補救。查核附件分列。']
  }
  if(rows.length===1&&!i)sections[2].push(rows[0].g,rows[0].r,rows[0].c);if(meta36(items[i]).group)sections[1].push('教師詞群 '+meta36(items[i]).group)
@@ -4425,6 +4485,7 @@ function shape35(i,raw){
  if(pin.includes('揭示'))sections[3].push('靜態輸出分頁揭示。')
  sections[3].push('標音政策：'+pin+'。詞典本調、語流變調和拼音書寫分列，地域差異不判錯。'+(batch?'分批生成，列進度與未完成項，總時間只計一次。':'一次生成。'),'延後詞僅保留原文。理解詞'+(d.only.length?'（'+d.only.join('、')+'）':'')+'不強迫跟讀、說寫、應用、參考答案或評量產出。每個重要步驟列檢核位置、目標、預期反應、成功標準與補救，可詞群共用。')
  if([0,1,2].includes(+i))sections[3].push(visualGuide361(false))
+ if(i===0||i===1){sections[1].unshift(course());sections[3].push('核查目標義項、讀音及新增語料含教師用語，詞彙與語法分列。CEFR 與 TBCL 不直接等同。保留原文，超綱自編語料優先替換。附真實來源及日期，未核實列待查。');sections[4].push('逐頁列秒數含轉場，核算各階段和總時間。教學取捨與未達標項目另列。')}
  sections[1].push(context362(d)); return headers.map((h,n)=>'【'+h+'】\n'+[...new Set(sections[n])].join('\n')).join('\n\n').replaceAll(mark,()=>text)
 }
 
@@ -4755,13 +4816,13 @@ function stages36(rows, grammar) {
     1: {
       name: "呈現引導",
       method: "透過實物、圖卡、肢體動作與生活短情境導入詞彙，教師示範語音與聲調，再以語境提問引導學生推斷詞義並建立形音義連結；若含理解詞，僅進行聽讀辨識與圖義指認，禁止要求學生主動口說或書寫產出理解詞。",
-      check: "觀察學生能否在教師唸出目標詞時正確指認對應圖卡或做出相符動作，並能跟讀核心詞的聲調與重音。",
+      check: "觀察學生能否在教師唸出目標詞時正確指認對應圖卡或做出相符動作，換圖再辨識一次。",
       remedy: "若學生混淆詞義或聲調偏誤，立即縮短語境改用對比圖卡呈現，搭配手勢慢速拆音領讀後再重新指認。"
     },
     2: {
       name: "機械操練",
       method: "針對核心詞進行領讀、分組輪讀、節奏快閃認讀與單一詞槽替換操練，強化語音流暢度與固定搭配記憶；理解詞僅作聽辨選圖或默讀配對，禁止納入主動造句、口頭產出或聽寫測驗。",
-      check: "觀察全班與個別學生在替換詞槽時能否無停頓正確唸出核心詞與搭配，且發音清晰度達八成以上。",
+      check: "抽聽兩次替換，記錄詞槽、聲調及需要的提示。",
       remedy: "若出現卡頓或誤讀，降速回到兩詞一組的跟讀與視覺提示卡輔助，確認正確後再恢復快閃替換。"
     },
     3: {
@@ -4850,7 +4911,7 @@ function stages36(rows, grammar) {
       const stageNum = Number(row.n);
       const spec = config[stageNum];
       const timeText = formatMinutes(row.t);
-      const groupText = cleanText(row.g) || "核心目標項目";
+      const groupText = cleanText(row.g) || "本堂已指定目標，依深度分流";
       const reqText = cleanText(row.r) || "依學習者程度完成本階段核心目標";
       const checkRemedyText = cleanText(row.c);
       const hasReceptive = /理解/.test(groupText);
@@ -4866,7 +4927,7 @@ function stages36(rows, grammar) {
       return (
         "第" + stageNum + "階段（" + spec.name + "，" + timeText + "）：" +
         "詞群為「" + groupText + "」，教學需求為「" + reqText + "」。" +
-        "具體教法：" + spec.method + receptiveGuard +
+        "具體教法：" + spec.method +
         checkBlock
       );
     })
@@ -5460,7 +5521,7 @@ let prep36=false, undo36, class36=uid(), history36=[], library36={}, rev36=null,
 const btn36=(title,fn)=>{let b=document.createElement('button');b.textContent=title;b.onclick=fn;return b}
 const box36=(id,where)=>{let b=document.createElement('section');b.id=id;where.before(b);return b}
 const style36=document.createElement('style')
-style36.textContent='.prep36 main>:not(header,#first362,#hub35,style,#bar36),.prep36 #hub35>:not(#profile35,#lessons35,#tabs36,#prepPlan36){display:none!important}#bar36,#tabs36,#multi36,#batch36{background:#f6f5e9;padding:14px;border-radius:12px;margin:12px 0;overflow-wrap:anywhere}main section *{min-width:0;max-width:100%}:is(#hub35,#first362) .cards35>div:has(>.help){position:relative;padding-right:32px}:is(#hub35,#first362) button.help{position:absolute;top:0;right:0;width:27px;padding:2px}:is(#hub35,#first362) .tile35{position:relative}#multi36 input[type=checkbox]{width:auto}button{white-space:normal;margin:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
+style36.textContent='.prep36 main>:not(header,#first362,#hub35,style,#bar36),.prep36 #hub35>:not(#quickZero,#profile35,#lessons35,#tabs36,#prepPlan36){display:none!important}#bar36,#tabs36,#multi36,#batch36{background:#f6f5e9;padding:14px;border-radius:12px;margin:12px 0;overflow-wrap:anywhere}main section *{min-width:0;max-width:100%}:is(#hub35,#first362) .cards35>div:has(>.help){position:relative;padding-right:32px}:is(#hub35,#first362) button.help{position:absolute;top:0;right:0;width:27px;padding:2px}:is(#hub35,#first362) .tile35{position:relative}#multi36 input[type=checkbox]{width:auto}button{white-space:normal;margin:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
 document.head.append(style36)
 let bar36=box36('bar36',$('source361')),tabsEl36=box36('tabs36',$('lessons35')),planEl36=box36('prepPlan36',$('advisor35'))
 bar36.innerHTML='<details><summary>切換或管理班級（選用）</summary><label>已儲存的班級 <select id=classes36 aria-label="班級"></select></label><label>班級名稱<input id=name36 placeholder="班級名稱（請勿輸入學生個資）"></label><div id=actions36></div></details><small id=saveState36 role=status></small>'
@@ -5898,5 +5959,185 @@ async function safeCopy361(value){
 
 
 
+
+;(()=>{
+const body=document.body,opt=(t)=>'<option>'+esc(t)+'</option>',num=$('numS'),box=$('previewS'),done=$('doneS'),err=$('errS'),cache=new WeakMap()
+let active,token,undo,external
+function mode(on){if(on)$('profile35').open=true;body.classList.toggle('easy',on);$('ez').setAttribute('aria-pressed',on);$('pro').setAttribute('aria-pressed',!on)}
+$('ez').onclick=()=>mode(true);$('pro').onclick=()=>mode(false)
+mode(!location.hash);$('profile35').open=true
+function reset(){box.replaceChildren();err.textContent='';$('askS').value='';$('pasteS').value='';external=null}
+function setupS(){
+ if(prep36)return
+ let a=page35(),k=scope.join('|')
+ if(active===a&&token===k)return
+ active=a;token=k;undo=null;reset();done.replaceChildren()
+ let old=cache.get(a)||a.smartInput||{};if(a.smartInput)body.classList.add('working')
+ num.value=old.n||a.total||Math.max(1,...Object.keys(a.days).map(Number))
+ $('distS').value=old.dist||'';$('wishS').value=old.wish||Object.values(a.days).map(y=>[y.plan.本堂目標,y.plan.後續安排].filter(Boolean).join('，')).filter(Boolean).join('。')
+ $('focusS').selectedIndex=old.focus||0
+ if(!location.hash&&!a.smartInput)body.classList.remove('working')
+ if(a.smartInput)done.textContent='已保留上次規劃，點「沿用現有設定」繼續。'
+}
+const input=()=>({n:+num.value,dist:val('distS'),wish:val('wishS'),focus:$('focusS').selectedIndex})
+for(let id of ['numS','distS','wishS','focusS'])$(id).oninput=()=>{cache.set(page35(),input());reset()}
+const observer=new MutationObserver(setupS);observer.observe($('tabs36'),{childList:true});observer.observe($('scopeBox').parentElement,{subtree:true,childList:true});setupS()
+function showTools(){body.classList.add('working');$('nav').scrollIntoView({block:'start'})}
+$('skipS').onclick=showTools
+const fail=m=>{throw Error(m)},safe=f=>()=>{err.textContent='';err.className='';try{f()}catch(e){err.className='warn';err.textContent=e.message;err.scrollIntoView({block:'center'})}}
+const signature=()=>JSON.stringify([class36,code35(),scope,input(),data(),page35().profiles,page35().days,items])
+const namesS=['暖身','呈現','機械操練','有意義練習','應用','回饋','課文','語法','綜合活動','檢核與作業']
+function build(){
+ let {n,dist,wish,focus}=input(),d=get35(),T=d.total,a=page35(),pr=a.profiles
+ if(!Number.isInteger(n)||n<1||n>100||!Number.isInteger(T)||T<1)fail('請填寫 1 到 100 堂及每堂的整數分鐘。')
+ if(doc34&&!final34())fail('請先在自訂教材區確認教材。')
+ let words=[...new Set(d.visible)],brief=[d.goal,wish].filter(Boolean).join('。'),review=focus===3
+ if(!words.length&&!review)fail('請選擇有生詞的教材，或選擇複習與活動。')
+ let nums=dist?dist.split(/[，、,＋+\s/]+/).filter(Boolean).map(Number):[]
+ let cn=x=>/^\d+$/.test(x)?+x:x.includes('十')?(cn(x.split('十')[0]||'一')*10+cn(x.split('十')[1]||'零')):'零一二三四五六七八九'.indexOf(x)
+ let hints=Array.from(brief.matchAll(/([零一二三四五六七八九十\d]+)\s*個?\s*(?:生詞|新詞|詞彙)/g),m=>cn(m[1]))
+ let tail=n>1&&/(最後|第[四4])[^。；]*?(活動|作業|複習)/.test(brief)
+ if(!dist&&hints.length<=n&&hints.reduce((a,b)=>a+b,0)<=words.length)nums=hints
+ if(review)nums=Array(n).fill(0)
+ let rest=words.length-nums.reduce((a,b)=>a+b,0)
+ if(!dist&&!review&&rest>=0){let slots=n-nums.length-(tail&&nums.length<n?1:0);while(slots>0){let v=Math.ceil(rest/slots--);nums.push(v);rest-=v}while(nums.length<n)nums.push(0)}
+ if(nums.length!==n||nums.some(v=>!Number.isInteger(v)||v<0)||rest<0)fail('請核對每堂詞數，應有 '+n+' 個非負整數，合計不可超過所選的 '+words.length+' 詞。')
+ let used=0,only=splitWords(val("only")),parts=doc34?[]:[...scope],next=0
+ let speech=/混淆|需加強|未學/.test([pr.聲調辨識,pr.韻母,pr.拼音基礎].join(''))?'先聽辨，以手勢標示音高，再示範口形。':'教師示範後換圖檢核。'
+ let style=pr.基本課堂指令?.includes('手勢')?'配合手勢示範指令。':''
+ let pair=d.people>1?'分 '+Math.ceil(d.people/4)+' 組輪流回應，教師抽聽。':'師生輪替。'
+ let rows=nums.map((count,i)=>{
+ let old=a.days[i+1],fresh=words.slice(used,used+=count),rev=count?[]:words.filter(w=>review||words.indexOf(w)<used)
+ let section=focus===1?[]:parts.filter((k,j)=>Math.min(n-1,Math.max(0,n-(tail?1:0)-parts.length)+j)===i)
+ let teaching=count>0,gram=focus===2&&!!d.grammar&&!!section.length,read=section.length>0
+ let weights=teaching?[1,4,2,2,1,1,read?3:0,gram?2:0,0,1]:[1,0,0,0,0,0,read?4:0,gram?2:0,6,2]
+ let sum=weights.reduce((x,y)=>x+y),times=weights.map(x=>Math.floor(T*x/sum));times[teaching?1:8]+=T-times.reduce((x,y)=>x+y)
+ let depth=Object.create(null),limit=Math.max(1,Math.ceil(count*(d.cefr==='A1'?.35:.55)))
+ for(let w of fresh.concat(rev)){let prior=old?.depth?.[w];depth[w]=only.includes(w)?modes35[4]:modes35.includes(prior)&&prior!==modes35[0]?prior:(!teaching?modes35[3]:next++%count<limit?modes35[1]:modes35[3])}
+ next=0
+ let hasProd=fresh.some(w=>depth[w].includes('產出'))
+ if(teaching&&!hasProd){times[1]+=times[2]+times[3]+times[4];times[2]=times[3]=times[4]=0}
+ let goal=old?.plan?.本堂目標||[teaching?'聽辨 '+count+' 個新詞'+(hasProd?'，依圖說出重點詞':'，換圖指認'):'以情境任務複習，完成同伴互評',section.join('、'),gram?'觀察句型並替換練習':''].filter(Boolean).join(' · ')
+ let tip=style+speech+pair+(teaching?'依詞群用人物、實物或動作呈現。':'同伴輪流抽圖卡，一人示範動作、一人指認，再交換角色。')+'聽到詞語後換圖指認，混淆時縮小選項再試。課後用圖卡自測。'
+ return {goal,fresh,review:rev,parts:section,depth,times,tip,grammar:gram?(section.length?book(activeLesson,section).grammar:d.grammar):'',tasks:[teaching?'生詞教學':'溝通活動',...(read?['課文教學']:[]),...(gram?['語法教學']:[]),'作業安排']}
+ })
+ return {rows,words,only,T,brief,rest:review?0:rest,notes:evidence36(d),parts,review}
+}
+function validate(o,p){
+ if(!Array.isArray(o)||o.length!==p.rows.length)fail('回覆堂數有誤，請依範本貼回。')
+ let seen=new Set()
+ for(let [i,r] of o.entries()){
+ if(!r||!Array.isArray(r.times)||!['goal','tip','grammar'].every(k=>typeof r[k]==='string'&&r[k].length<5000)||!r.goal.trim()||!['fresh','review','parts'].every(k=>Array.isArray(r[k])&&new Set(r[k]).size===r[k].length&&r[k].every(w=>(k==='parts'?p.parts:p.words).includes(w)))||!r.times?.every?.(v=>Number.isInteger(v)&&v>=0)||r.times.length!==10||r.times.reduce((x,y)=>x+y,0)!==p.T)fail('第 '+(i+1)+' 堂格式、教材或時間不符。')
+ for(let w of r.fresh){if(seen.has(w)||p.review)fail('新授詞重複或不符複習設定。');seen.add(w)}
+ for(let w of [...r.fresh,...r.review]){let m=r.depth?.[w];if(!modes35.slice(1).includes(m)||p.only.includes(w)&&m!==modes35[4]||r.review.includes(w)&&r.fresh.includes(w))fail('詞彙深度或理解詞限制不符。')}
+ if(r.review.some(w=>!p.review&&!seen.has(w)))fail('複習詞必須先在前一堂教過。');if(r.fresh.length!==p.rows[i].fresh.length||r.fresh.length&&!r.times[1])fail('請保留每堂新授數量及呈現時間。')
+ if(!r.fresh.length&&r.times.slice(1,6).some(Boolean))fail('無新授堂次請將時間分配給課文、語法、綜合活動或檢核。');r.tasks=[r.fresh.length?'生詞教學':'複習',...(r.times[6]?['課文教學']:[]),...(r.times[7]?['語法教學']:[]),'作業安排']
+ }
+}
+function planPrompt(r,i,p){
+ return ['【Role｜專業角色】臺灣華語教學設計教師','【Context｜本次教學設定】',course(),'第 '+(i+1)+' 堂，'+p.T+' 分鐘',JSON.stringify({...page35().profiles,程度:val('cefr'),人數:val('people'),年齡:val('age'),母語:val('language'),TBCL上限:val('tbcl')}),val('text'),p.brief,'【Task｜教學任務】',r.goal,r.tip,'新授與深度 '+r.fresh.map(w=>w+'（'+r.depth[w]+'）').join('、'),'複習 '+r.review.map(w=>w+'（'+r.depth[w]+'）').join('、'),'課文 '+r.parts.join('、'),'語法 '+(r.grammar||'僅作背景'),r.times.map((v,j)=>v?namesS[j]+v+'分':'').filter(Boolean).join('、'),'【Restrictions｜製作規則】只做有安排時間的內容，轉場計入各段。僅需理解及情境辨識不要求跟讀或產出。延後詞僅留原文。'+visualGuide361(false),'【Format｜輸出格式】逐頁列時間、圖像、教師口述、學生反應、補救、課後作業及分段總計。核查新增詞彙與語法，列來源，未查證標待查。'].join('\n')
+}
+
+function preview(p,externalMode=false){
+ let stamp=signature(),a=page35(),d=get35()
+ box.innerHTML='<h3>'+esc(d.topic)+'　·　'+p.rows.length+' 堂</h3><span class="tag">'+(externalMode?'外部 AI 建議':'本機規劃建議')+'　／　尚未套用</span><p>每堂 '+p.T+' 分鐘 · 選取 '+p.words.length+' 詞 · 待安排 '+p.rest+' 詞。分鐘與深度為規劃假設，請核對特殊需求。勾選要採用的堂次，可直接修改目標與詞彙深度。</p><details><summary>教學條件與建議依據</summary><pre>'+esc(p.brief+'\n'+p.notes)+'</pre></details>'
+ const checks=[]
+ for(let [i,r] of p.rows.entries()){
+ let card=document.createElement('article'),depths=[...r.fresh,...r.review],m=load35({...d,words:depths,only:depths.filter(w=>[modes35[3],modes35[4]].includes(r.depth[w])),phase:0}).minutes
+ let t=r.times.slice(1,6).reduce((a,b)=>a+b,0)
+ card.innerHTML='<label><input type="checkbox" checked> 第 '+(i+1)+' 堂　<span class="tag">新授 '+r.fresh.length+' 詞 · 複習 '+r.review.length+' 詞</span> '+esc(r.parts.join('、'))+'</label><input aria-label="第'+(i+1)+'堂目標" value="'+esc(r.goal)+'"><p>'+esc(r.fresh.join('、')||'本堂無新授')+'</p><b>'+r.times.map((v,j)=>v?namesS[j]+' '+v+' 分':'').filter(Boolean).join('　')+'</b>'+(t&&m>t?'<p class="warn">完整生詞教學估計需 '+m+' 分鐘，已排 '+t+' 分鐘。建議減少產出詞或調整分堂。</p>':'')+'<p>'+esc(r.tip)+'</p><details><summary>調整詞彙深度、活動時間與教法</summary><div class="tiles"></div><hr><div class="tiles"></div><label>教學與檢核<textarea>'+esc(r.tip)+'</textarea></label><label>語法重點<input value="'+esc(r.grammar)+'"></label></details>'
+ let fields=card.querySelectorAll('input');checks.push(fields[0]);fields[1].oninput=e=>r.goal=e.target.value;fields[2].oninput=e=>r.grammar=e.target.value;card.querySelector('textarea').oninput=e=>r.tip=e.target.value
+ let [g,h]=card.querySelectorAll('.tiles')
+ for(let w of depths){let l=document.createElement('label');l.innerHTML=esc(w)+'<select>'+modes35.slice(1).map(opt).join('')+'</select>';let sel=l.lastChild;sel.value=r.depth[w];sel.disabled=p.only.includes(w);sel.onchange=()=>r.depth[w]=sel.value;g.append(l)}
+ namesS.forEach((k,j)=>{let l=document.createElement('label');l.innerHTML=k+'（分）<input type=number min=0 value="'+r.times[j]+'">';l.lastChild.oninput=e=>r.times[j]=+e.target.value;h.append(l)})
+ box.append(card)
+ }
+ let apply=btn36('採用勾選堂次並生成提示詞',safe(()=>{
+ if(stamp!==signature())fail('教材或設定已變更，請重新規劃。')
+ validate(p.rows,p)
+ let ids=checks.flatMap((c,i)=>c.checked?[i]:[]);if(!ids.length)fail('請至少選擇一堂。')
+ let first=ids[0],overlap=new Set(Object.entries(a.days).filter(([n])=>!ids.includes(+n-1)).flatMap(([,b])=>b.alloc?.fresh||[]))
+ if(ids.some(i=>p.rows[i].fresh.some(w=>overlap.has(w))))fail('與保留堂次的新授詞重複，請調整勾選範圍。')
+ saveDays35()
+ if(ids.some(i=>{let b=a.days[i+1];return b?.alloc||b?.activities?.some(x=>x.ok||x.draft)||Object.keys(b?.depth||{}).length})&&!confirm('將更新勾選堂次的目標、分詞、深度和生詞活動。保留成果文字並標記待複核，可撤銷本次套用。'))return
+ undo=structuredClone({days:a.days,no:a.no,total:a.total,smartInput:a.smartInput})
+ for(let i of ids){
+ let r=p.rows[i],b=a.days[i+1]??={depth:{},plan:{},results:{}}
+ b.plan.本堂目標=r.goal;b.plan.後續安排=b.plan.後續安排||p.rows[i+1]?.goal||'完成課後作業'
+ b.alloc={fresh:r.fresh,review:r.review,tasks:r.tasks,parts:r.parts,custom:[p.brief,r.tip,r.grammar].join(' ')}
+ b.smartPlan=structuredClone(r);b.activities??=empty();b.activities.forEach(invalidate)
+ for(let w of [...r.fresh,...r.review])Object.defineProperty(b.depth,w,{value:r.depth[w],enumerable:true,writable:true,configurable:true})
+ let x=b.activities[0],md=(b.meta??={})[x.id]??={}
+ let prod=r.fresh.filter(w=>r.depth[w].includes('產出')),pool=r.fresh.filter(w=>r.depth[w]!==modes35[5])
+ md.rows=phases.slice(1).map((name,j)=>({id:uid(),n:j+1,on:r.times[j+1]>0,t:r.times[j+1],est:r.times[j+1],g:(!j?pool:prod).join('、')||'只做聽辨指認',r:r.goal,c:r.tip}))
+ if(r.times[7])b.activities[1].time=r.times[7]
+ x.phase=md.rows.find(y=>y.on)?.n||0;x.time=sum36(md.rows);x.manualTime=true
+ }
+ a.smartInput=input();a.total=Math.max(p.rows.length,...Object.keys(a.days).map(Number));a.no=String(first+1)
+ function repaint(){items=structuredClone(day35().activities||empty());media=structuredClone(day35().resources||fresh());active35='';render();sync35(true);schedule36()}
+ repaint();reset();body.classList.add('working')
+ done.innerHTML='<h3>已採用 '+ids.length+' 堂 · 備課提示詞</h3><p>選一堂複製完整教學提示詞，或往下用各項工具生成教材，貼回後比較版本。</p>'
+ for(let i of ids){let r=p.rows[i],el=document.createElement('details');el.innerHTML='<summary>第 '+(i+1)+' 堂　'+esc(r.goal)+'</summary><textarea rows="7" readonly></textarea>';let area=el.querySelector('textarea');area.value=planPrompt(r,i,p);el.append(btn36('複製本堂提示詞',()=>safeCopy361(area.value)),btn36('編輯本堂教材',()=>{switchDay35(String(i+1));showTools()}));done.append(el)}
+ done.append(btn36('撤銷本次套用',()=>{if(a!==page35()||!undo||!confirm('還原套用前的堂次與教案？套用後的編修也會撤銷。'))return;Object.assign(a,undo);undo=null;repaint();done.textContent='已還原套用前的規劃。'}))
+ done.scrollIntoView({block:'center'})
+ }));apply.className='primary';box.append(apply,btn36('重新規劃',()=>$('runS').click()),btn36('維持原設定',()=>{reset();showTools()}));box.scrollIntoView({block:'start'})
+}
+$('runS').onclick=safe(()=>preview(build()))
+$('genS').onclick=safe(()=>{let p=build();external={p,key:signature()};$('askS').value=['請以臺灣華語教師身分，依班級和課文修訂以下分堂草案，只回傳 JSON 陣列。保留每堂新授數、整課目標、課時及教師指定理解詞，不新增詞或重複新授。每堂 times 依序為 '+namesS.join('、')+'，合計 '+p.T+' 分。depth 限 '+modes35.slice(1).join('、')+'。tip 寫具體圖像、活動、語音、檢核與補救。',JSON.stringify({...page35().profiles,人數:val('people'),年齡:val('age'),母語:val('language'),程度:val('cefr'),指定理解:p.only}),p.brief,val('text'),JSON.stringify(p.rows)].join('\n')})
+$('copyS').onclick=()=>{if(val('askS'))safeCopy361(val('askS'));else $('genS').click()}
+$('readS').onclick=safe(()=>{if(!external||external.key!==signature())fail('請依目前設定重新建立規劃提示詞。');let rows=JSON.parse(val('pasteS').replace(/^```(?:json)?|```$/gi,''));validate(rows,external.p);preview({...external.p,rows},true)})
+
+function comparePanel(){
+ const draft=$('draft');if(!draft||$('proof'))return
+ let x=items[idx],memo=meta36(x),panel=document.createElement('details');panel.id='proof'
+ panel.innerHTML='<summary>比較原稿與 AI 新版 · 逐段取捨</summary><p>原稿保留在上方。把另一版貼到這裡，勾選想替換的段落，確認後才會更新原稿。加入教案仍需另按「加入課堂活動」。</p><textarea rows=6 aria-label="AI 新版" placeholder="貼上 ChatGPT 或 Gemini 回覆"></textarea><button>比對兩版</button><div></div><p role=status></p>'
+ draft.parentElement.after(panel)
+ let input=panel.querySelector('textarea'),out=panel.querySelector('div'),notice=panel.lastChild
+ draft.addEventListener('paste',e=>{
+ let v=e.clipboardData?.getData('text/plain')
+ if(!draft.value.trim()||!v||!(draft.selectionStart===0&&draft.selectionEnd===draft.value.length||v.includes('\n')&&draft.selectionStart===draft.selectionEnd))return
+ e.preventDefault();panel.open=true;input.value=v;input.oninput();panel.querySelector('button').click();panel.scrollIntoView({block:'center'})
+ })
+ input.value=memo.alternative||''
+ input.oninput=()=>{memo.alternative=input.value;out.replaceChildren();notice.textContent='';schedule36()}
+ function set(v){draft.value=v;draft.oninput();out.replaceChildren();schedule36()}
+ let revert=btn36('復原上次合併',()=>{if(memo.beforeMerge!==undefined&&confirm('回到上次合併前的原稿？')){set(memo.beforeMerge);delete memo.beforeMerge;revert.hidden=true;notice.textContent='原稿已還原。'}})
+ revert.hidden=memo.beforeMerge===undefined;panel.append(revert)
+ panel.querySelector('button').onclick=()=>{
+ let base=draft.value,alt=input.value;out.replaceChildren()
+ if(!alt.trim()||alt===base){notice.textContent=alt===base?'兩版相同。':'請先貼入新版。';return}
+ let a=base?base.split('\n'):[],b=alt.split('\n'),n=a.length,m=b.length,parts=[],i=0,j=0
+ if(n*m>1500000||n+m>10000){notice.textContent='內容過長，請分段比對。';return}
+ let l=Array.from({length:n+1},()=>new Uint16Array(m+1))
+ for(let u=n-1;u>=0;u--)for(let v=m-1;v>=0;v--)l[u][v]=a[u]===b[v]?1+l[u+1][v+1]:Math.max(l[u+1][v],l[u][v+1])
+ while(i<n||j<m){
+ if(i<n&&j<m&&a[i]===b[j]){parts.push({old:[a[i++]]});j++;continue}
+ let old=[],neo=[]
+ while(i<n||j<m){
+ if(i<n&&j<m&&a[i]===b[j])break
+ if(j===m||i<n&&l[i+1][j]>=l[i][j+1])old.push(a[i++]);else neo.push(b[j++])
+ }
+ let card=document.createElement('article');card.innerHTML='<label><input type=checkbox> 使用新版'+(!neo.length?'（刪除此段）':'')+'</label><div class=pair><pre></pre><pre></pre></div>'
+ let [left,right]=card.querySelectorAll('pre');left.textContent='原稿\n'+(old.join('\n')||'（空白）');right.textContent='AI 新版\n'+(neo.join('\n')||'（空白）')
+ parts.push({old,neo,check:card.querySelector('input')});out.append(card)
+ }
+ let checks=parts.filter(x=>x.check);notice.textContent='共 '+checks.length+' 處差異，未勾選處保留原稿。'
+ let full=document.createElement('textarea');full.readOnly=true;full.setAttribute('aria-label','合併預覽')
+ function update(){full.value=parts.flatMap(x=>x.check?.checked?x.neo:x.old).join('\n')}
+ out.onchange=update;update()
+ const merge=btn36('確認寫回編輯區',()=>{if(draft.value!==base||input.value!==alt){notice.textContent='原稿或新版已更改，請重新比對。';return}update();if(full.value===base){notice.textContent='尚未選取變更。';return}memo.beforeMerge=base;revert.hidden=false;set(full.value);notice.textContent='已合併，請複核後再加入教案。'})
+ merge.className='primary';out.append(btn36('全選新版',()=>{checks.forEach(x=>x.check.checked=true);update()}),btn36('全部保留原稿',()=>{checks.forEach(x=>x.check.checked=false);update()}),'合併預覽',full,merge)
+ }
+}
+const zbtn=btn36('依先備能力試排本堂入門單元',()=>{
+ let b=day35(),u=b.unit,pr=page35().profiles,t=+(b.plan.全課分鐘||val('minutes'))-+(b.plan.檢核補救??5)
+ let arr=u.list.map((o,i)=>({o,i,rank:/求助|課堂/.test(o.名稱)&&pr.基本課堂指令!=='已掌握'?0:/聲調/.test(o.名稱)&&/混淆|未/.test(pr.聲調辨識)?1:2})).sort((a,b)=>a.rank-b.rank)
+ let picks=arr.filter(({o})=>{if(+o.分鐘>0&&+o.分鐘<=t){t-=+o.分鐘;return true}return false})
+ if(!picks.length)return alert('目前時間不足，請先調整入門單元分鐘。')
+ if(confirm('建議本堂選用以下單元，取代目前勾選並保留各單元編修。\n'+picks.map(({o})=>o.名稱+' '+o.分鐘+' 分').join('\n'))){u.checked=picks.map(x=>x.i);changed35();schedule36()}
+})
+zbtn.id='quickZero';$('lessons35').before(zbtn)
+new MutationObserver(comparePanel).observe($('panel'),{childList:true});comparePanel()
+})()
 
 </script></html>
