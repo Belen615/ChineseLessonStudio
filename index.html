@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: blob:; media-src blob:; base-uri 'none'; form-action 'none'"><link rel="icon" href="data:,"><title>華語備課室 V3.6.2 Web</title>
+<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'; img-src 'self' data: blob:; media-src blob:; base-uri 'none'; form-action 'none'"><link rel="icon" href="data:,"><title>華語備課室 V3.6.3 Web</title>
 <style>
 *{box-sizing:border-box}body{background:#f6f5ee;color:#183f39;margin:0;font:16px/1.7 system-ui}main{max-width:1150px;margin:auto;padding:22px}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}h1{font: bold 28px serif;letter-spacing:3px}h2{margin:0 0 12px}p,summary{color:#506962;font-size:15px}summary{cursor:pointer}section,details{background:white;border:1px solid #dce1d9;border-radius:18px;padding:20px;margin:16px 0}nav{margin:20px 0}button,a{color:#195c50;font:inherit;cursor:pointer;border:1px solid #cad9cf;border-radius:10px;padding:8px 13px;background:white;text-decoration:none}a.active,button.primary,button:hover,a:hover{color:white;background:#195747}label{display:block;font-size:14px;font-weight:600;margin:7px 0}input,select,textarea{background:#fdfdf9;color:#213e39;width:100%;font:16px/1.55 system-ui;border:1px solid #c8d6d0;border-radius:8px;padding:9px;display:block;margin:4px 0}textarea{resize:vertical}input[type=checkbox]{display:inline;width:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}.hero{background:#143f37;color:#fff;padding:26px;border-radius:18px}.hero small{color:#f4d08b;letter-spacing:3px}.hero h2{margin:5px 0}.hero p{color:#e2efe9}.hero a{display:inline-block;background:#f4dba5;color:#28463c}article{border-top:1px solid #dedfd8;padding:15px 0;overflow-wrap:anywhere}pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}#notice,#warning{color:#904820;background:#fff1d7;padding:8px;border-radius:8px}#notice:empty,#warning:empty{display:none}#notice{position:static}#review:not(:empty){margin:10px 0;color:#904820;background:#fff1d7;padding:8px;border-radius:8px}small{font-weight:600}details details{padding:10px}button:disabled{opacity:.5}@media print{header,nav,details,.hero,.row,#notice,button,#settings{display:none!important}body,section{background:white;color:black;border:0;padding:0}article{break-inside:avoid}main{padding:0}}
 .grid>*{min-width:0}main{overflow-wrap:anywhere}select,textarea,input{max-width:100%}</style>
@@ -25,7 +25,7 @@
 #manual361{width:min(90vw,560px);border-radius:14px;border:1px solid tan}
 @media print{body.print361>*:not(#print361){display:none!important}body.print361{display:block!important;overflow:visible!important;background:white!important}#print361{display:block!important;white-space:pre-wrap;line-height:1.6;color:black;font-size:13pt}#print361 section{break-inside:avoid;margin-bottom:15px}#print361 section.slide{break-after:page;font-size:24pt}}
 </style>
-<style>#welcomeWeb{background:#fffcf2;color:#194837;max-width:min(580px,88vw);padding:clamp(15px,4vw,36px);border:1px solid #b89b59;border-radius:20px}#welcomeWeb::backdrop{background:#102d25bb}.choices{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.choices a{background:#194837;color:#fff6d9;text-decoration:none;padding:16px;border-radius:10px}.choices a:hover{background:#35684e}#welcomeWeb button{margin:4px 0}#welcomeWeb p{line-height:1.7;font-size:14px}</style><header><h1>華語備課室 V3.6.2 Web</h1><div class=row><button id=save>儲存專案</button><small>JSON 包含原文與草稿，請妥善保管</small><button onclick="$('file').click()">開啟專案</button><input hidden style="display:none" type=file id=file accept=".json"></div></header>
+<style>#welcomeWeb{background:#fffcf2;color:#194837;max-width:min(580px,88vw);padding:clamp(15px,4vw,36px);border:1px solid #b89b59;border-radius:20px}#welcomeWeb::backdrop{background:#102d25bb}.choices{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.choices a{background:#194837;color:#fff6d9;text-decoration:none;padding:16px;border-radius:10px}.choices a:hover{background:#35684e}#welcomeWeb button{margin:4px 0}#welcomeWeb p{line-height:1.7;font-size:14px}</style><header><h1>華語備課室 V3.6.3 Web</h1><div class=row><button id=save>儲存專案</button><small>JSON 包含原文與草稿，請妥善保管</small><button onclick="$('file').click()">開啟專案</button><input hidden style="display:none" type=file id=file accept=".json"></div></header>
 <style>
 body{background:#f5f5ef;color:#173f38}main{max-width:1140px;margin:auto}header h1{font-size:clamp(21px,3vw,30px)}
 #switcher,#smart,#first362,#settings,#bar36,#proof{box-sizing:border-box;border-radius:18px}
@@ -100,7 +100,7 @@ body.easy #smart article>label{display:flex;align-items:center;gap:9px;flex-wrap
 <div class="tiles"><label>預計總堂數<input id="numS" type="number" min="1" max="100" value="1"></label><label>教學重點<select id="focusS"><option>生詞與課文</option><option>生詞教學</option><option>生詞、課文與語法</option><option>複習與活動</option></select></label><label>每堂新授詞數（選填）<input id="distS" placeholder="例 17、10、10、0"></label></div>
 <label>教學需求與後續安排（選填）<textarea id="wishS" rows="2" placeholder="例　第一堂先教17個生詞，第二堂對話一與10個生詞，第三堂對話二與10個生詞，最後一堂活動及作業。"></textarea></label>
 <button class="primary" id="runS">自動規劃本課教學</button><button id="skipS">沿用現有設定，直接備課</button>
-<p>本機試排 · 免登入，不自動外送。依所選教材順序分詞，複雜需求可交由外部 AI 處理。</p>
+<p>本機試排 · 免登入，不自動外送。依教材與教學規則產生的規劃建議，依語意詞群、段落與交際任務分堂，複雜需求可交由外部 AI 處理。</p>
 <details id="extS"><summary>使用 ChatGPT 或 Gemini 規劃（選用）</summary><p>先生成並檢查內容，再複製給 AI。請勿包含學生個資。</p><button id="genS">建立規劃提示詞</button><textarea id="askS" readonly aria-label="規劃提示詞"></textarea><button id="copyS">複製規劃提示詞</button><textarea id="pasteS" placeholder="貼回 AI 的 JSON 規劃"></textarea><button id="readS">檢查並預覽</button></details>
 <div id="errS" role="alert"></div><div id="previewS"></div><div id="doneS" role="status"></div></section><section id=hub35>
 <h2>教學規劃與診斷</h2>
@@ -162,7 +162,7 @@ body.easy #smart article>label{display:flex;align-items:center;gap:9px;flex-wrap
 }
 
 </script><script>
-const webParam=new URLSearchParams(location.search),demoWeb=null,cardsWeb=Promise.resolve([{"id": "W01", "tags": ["課堂指令", "課堂用語", "零起點", "A1"], "tip": "先配手勢示範「請拿起筆」，再撤掉動作。", "check": "只聽口令能拿對物品", "fix": "縮至兩件物品重新示範", "limit": "只支持理解判斷，不證明會說。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W02", "tags": ["資訊差", "多人分組", "雙人", "口說", "家人"], "tip": "兩張家人圖各缺一種資料，不能互看。輪流問答補齊。", "check": "兩人都得向對方取資料", "fix": "先示範一輪問答", "limit": "改編自英語師訓，未驗證班級人數門檻。", "author": "British Council", "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/pub_Starter%20Teachers%20A%20methodology%20course%20for%20the%20classroom.pdf#page=39"}, {"id": "W03", "tags": ["生詞", "理解檢核", "呈現", "短課"], "tip": "先用圖帶出詞義，理解詞只請指圖。", "check": "換圖仍能選對", "fix": "用實物重做一次", "limit": "不能代替口說評量。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W04", "tags": ["語法", "練習", "A2"], "tip": "用兩個日常場景呈現句意差別，先選場景再換角色。", "check": "能將句子配對場景", "fix": "縮短示例，對照關鍵線索", "limit": "不表示句型級別已核實。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W05", "tags": ["求助", "非華語環境", "確認", "互動"], "tip": "把請求重說放進聽不清名字的對話。", "check": "能主動請對方再說一次", "fix": "提供求助句卡", "limit": "需先建立安全互動氣氛。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W06", "tags": ["聲調", "拼音", "語音", "聲母", "韻母"], "tip": "先聽再用手勢表示差別，再交換示範。", "check": "換說話者再辨認", "fix": "減少選項並重播", "limit": "視覺支持的延伸設計，無語音成效數據。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}]);
+const webParam=new URLSearchParams(location.search),demoWeb=null,cardsWebList=[{"id": "W01", "tags": ["課堂指令", "課堂用語", "零起點", "A1"], "tip": "先配手勢示範「請拿起筆」，再撤掉動作。", "check": "只聽口令能拿對物品", "fix": "縮至兩件物品重新示範", "limit": "只支持理解判斷，不證明會說。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W02", "tags": ["資訊差", "多人分組", "雙人", "口說", "家人"], "tip": "兩張家人圖各缺一種資料，不能互看。輪流問答補齊。", "check": "兩人都得向對方取資料", "fix": "先示範一輪問答", "limit": "改編自英語師訓，未驗證班級人數門檻。", "author": "British Council", "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/pub_Starter%20Teachers%20A%20methodology%20course%20for%20the%20classroom.pdf#page=39"}, {"id": "W03", "tags": ["生詞", "理解檢核", "呈現", "短課"], "tip": "先用圖帶出詞義，理解詞只請指圖。", "check": "換圖仍能選對", "fix": "用實物重做一次", "limit": "不能代替口說評量。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W04", "tags": ["語法", "練習", "A2"], "tip": "用兩個日常場景呈現句意差別，先選場景再換角色。", "check": "能將句子配對場景", "fix": "縮短示例，對照關鍵線索", "limit": "不表示句型級別已核實。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W05", "tags": ["求助", "非華語環境", "確認", "互動"], "tip": "把請求重說放進聽不清名字的對話。", "check": "能主動請對方再說一次", "fix": "提供求助句卡", "limit": "需先建立安全互動氣氛。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W06", "tags": ["聲調", "拼音", "語音", "聲母", "韻母"], "tip": "先聽再用手勢表示差別，再交換示範。", "check": "換說話者再辨認", "fix": "減少選項並重播", "limit": "視覺支持的延伸設計，無語音成效數據。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}],cardsWeb=Promise.resolve(cardsWebList);
 
 
 
@@ -694,7 +694,7 @@ function prompt(i){
  'CEFR：'+d.cefr+'。TBCL 查核上限：'+d.tbcl+'，兩者不換算。','目標生詞：'+w.join('、'),'目標語法：'+d.grammar,
  '<教材>'+esc(d.text)+'</教材>','【任務】'+rules,
  m>0?'本活動限 '+m+' 分鐘，附步驟、可觀察理解檢核及補救。':'',
- '【限制】繁體臺灣華語。初級短句，不循環定義。B1以上釋義優先按教育部相應義項。教材進度與官方分級分開；查國教院詞語及語法，列來源、星號與日期，無可靠資料標待查。','【格式】教師與學生材料分開，按任務分項列出。',
+ '【限制】繁體臺灣華語。CEFR教學與TBCL查核分開，不直接換算；詞義讀音與語法分查；原文與自編分離；新增例句、指令、題目、預期反應與答案皆須查核，超綱詞優先改用已學詞。初級短句，不循環定義。B1以上釋義優先按教育部相應義項。保留官方星號、來源與日期，無據標待查不捏造。保留全/單/多階段設定；零起點圖像優先、先實物與聲音後字音，不全用兩圖對照，禁止純文字，教師備註與學生頁分離。','【格式】教師與學生材料分開，按任務分項列出。',
  !doc34&&i===4&&x.draft?'前輪草稿（僅依教師明示確認才出卷）：'+x.draft:''].filter(Boolean).join('\n')
  }
  return shape35(i,[body,doc34&&tool34(i,d,{...final34(),words:[],only:[]},origin34(final34())),compare(d.text),x.note.trim()&&'本次補充：'+x.note].filter(Boolean).join('\n').trim())
@@ -763,7 +763,7 @@ $('print').onclick=()=>window.print();$('word').onclick=()=>download('<html><met
 function download(s,n,t){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(t==='application/json'?[s]:['\ufeff',s],{type:t}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
 
 $('settings').oninput=e=>{if(e?.target?.closest('#only-picks'))return;if(doc34){doc34.settings=common34();touch34()}items.forEach(invalidate);if(['words','goal'].includes(e?.target?.id)){tabs36();targets35()}sync35(true);version++;if(idx===8){status();plan()}else{if($('report'))$('report').textContent='';refresh()}$('review').textContent='設定已更新，原稿保留，請重新審核後採用。'};
-function book34(){return structuredClone({version:'3.6',data:capture([...Object.keys(labels),'text','notes']),items,media,selection:snapshot(),history:historyData()})}
+function book34(){return structuredClone({version:'3.6.3',data:capture([...Object.keys(labels),'text','notes']),items,media,selection:snapshot(),history:historyData()})}
 $('file').onchange=async()=>{
  try{
  const o=sanitize34(JSON.parse((await $('file').files[0].text()).replace(/^\uFEFF/,'')));import34(o,true)}catch{msg('請選擇本工具匯出的有效專案 JSON。')}finally{$('file').value=''}};function import34(o,file){
@@ -774,10 +774,10 @@ $('file').onchange=async()=>{
  try{if(!load361(o,file)){rebuild(prev);return}epoch361++;pending=null;$('changes361').hidden=true;status361('已開啟專案快照')}catch(e){rebuild(prev);throw e}
 }
 function load361(o,file){
- const old=!['3.3','3.4','3.5','3.6'].includes(o.version);
+ const old=!['3.3','3.4','3.5','3.6','3.6.3'].includes(o.version);
  if(!o.data||!/^\d+$/.test(o.data.lesson)||!(db[+o.data.lesson]||+o.data.lesson===legacyCount))throw Error();
   for(const k of Object.keys(data())){
-   if(old&&['known','choices','sources','people','age','language','environment'].includes(k))o.data[k]??='';
+   if(old&&['known','choices','sources','people','age','language','environment','audience'].includes(k))o.data[k]??='';
    if(typeof o.data[k]!=='string')throw Error();
   }
   const history=validateHistory(o.history,old),restored=parseItems(o.items,old,'');
@@ -4243,7 +4243,11 @@ function allocation362(){
 }
 function context362(d){
  let b=day35(),x=b.alloc
- return ['第'+page35().no+'堂',b.plan.本堂目標,x?.tasks.join('、'),x?.parts.join('、'),x?.custom,'新授 '+d.sessionWords.length+' 詞：'+d.sessionWords.filter(w=>depth36(w)!=='延後教學').join('、'),'複習（不計新授）：'+(d.reviewWords.filter(w=>depth36(w)!=='延後教學').join('、')||'無'),d.pending?'分配待確認，請先選取具體詞項。':'不得將其他課文用詞自行增列為教學目標。',b.plan.後續安排&&'後續安排：'+b.plan.後續安排].filter(Boolean).join(' ｜ ')
+ let sp=b.smartPlan
+ let gInfo=sp?.grammarPlan?.length?'語法分層：'+sp.grammarPlan.map(g=>g.point+'（'+g.depth+'）').join('、'):''
+ let genreInfo=sp?.genres?.length?'文本類型：'+sp.genres.map(g=>g.label).join('＋'):''
+ let masteryInfo='習得狀態區分：出現／已教／接觸／理解／獨立產出／熟練（不依冊別推定掌握）'
+ return ['第'+page35().no+'堂',b.plan.本堂目標,genreInfo,x?.tasks.join('、'),x?.parts.join('、'),gInfo,x?.custom,'新授 '+d.sessionWords.length+' 詞：'+d.sessionWords.filter(w=>depth36(w)!=='延後教學').join('、'),'複習（不計新授）：'+(d.reviewWords.filter(w=>depth36(w)!=='延後教學').join('、')||'無'),sp?.reviewReason&&'複習依據：'+sp.reviewReason,masteryInfo,d.pending?'分配待確認，請先選取具體詞項。':'不得將其他課文用詞自行增列為教學目標。',b.plan.後續安排&&'後續安排：'+b.plan.後續安排].filter(Boolean).join(' ｜ ')
 }
 function planner362(n){
  if(prep36)return
@@ -4485,7 +4489,7 @@ function shape35(i,raw){
  if(pin.includes('揭示'))sections[3].push('靜態輸出分頁揭示。')
  sections[3].push('標音政策：'+pin+'。詞典本調、語流變調和拼音書寫分列，地域差異不判錯。'+(batch?'分批生成，列進度與未完成項，總時間只計一次。':'一次生成。'),'延後詞僅保留原文。理解詞'+(d.only.length?'（'+d.only.join('、')+'）':'')+'不強迫跟讀、說寫、應用、參考答案或評量產出。每個重要步驟列檢核位置、目標、預期反應、成功標準與補救，可詞群共用。')
  if([0,1,2].includes(+i))sections[3].push(visualGuide361(false))
- if(i===0||i===1){sections[1].unshift(course());sections[3].push('核查目標義項、讀音及新增語料含教師用語，詞彙與語法分列。CEFR 與 TBCL 不直接等同。保留原文，超綱自編語料優先替換。附真實來源及日期，未核實列待查。');sections[4].push('逐頁列秒數含轉場，核算各階段和總時間。教學取捨與未達標項目另列。')}
+ if(i===0||i===1){sections[1].unshift(course());sections[3].push('核查目標義項、讀音及所有新增語料（含例句、指令、題目、預期反應、答案），詞義讀音與語法分查。CEFR教學與TBCL查核分開不直接等同。原文與自編分離，超綱自編語料優先改用已學詞。保留官方星號、真實來源及日期，無據標待查不捏造。');sections[4].push('逐頁列秒數含轉場，核算各階段和總時間。教學取捨與未達標項目另列。')}else{sections[3].push('CEFR教學與TBCL查核分開；詞義讀音與語法分查；原文與自編分離；新增例句、指令、題目、預期反應、答案須查核，超綱改已學，保留官方星號，無據待查不捏造。')}
  sections[1].push(context362(d)); return headers.map((h,n)=>'【'+h+'】\n'+[...new Set(sections[n])].join('\n')).join('\n\n').replaceAll(mark,()=>text)
 }
 
@@ -5038,6 +5042,38 @@ function groups36(words, goal) {
 
   var categories = [
     {
+      id: 'reference',
+      name: '指涉代詞',
+      defaultOrder: 1,
+      desc: '用於指稱說話者、對象與人稱指示的語塊詞彙',
+      goalPrimary: ['指涉', '代詞', '介紹', '自我介紹', '認識', '招呼'],
+      goalSecondary: ['問候', '見面', '身分', '對話']
+    },
+    {
+      id: 'identity',
+      name: '姓名身分',
+      defaultOrder: 2,
+      desc: '用於詢問與介紹姓氏、名字、稱謂與確認身分的詞彙',
+      goalPrimary: ['姓名', '身分', '名字', '姓', '自我介紹', '稱謂', '介紹', '認識'],
+      goalSecondary: ['見面', '問候', '招呼', '國籍']
+    },
+    {
+      id: 'beverage_food',
+      name: '飲品喜好',
+      defaultOrder: 3,
+      desc: '用於招待飲品飲食、表達喜好與點選意願的詞彙',
+      goalPrimary: ['飲品', '飲料', '茶', '咖啡', '點餐', '飲食', '喜好', '喜歡', '喝', '吃', '招待'],
+      goalSecondary: ['聚會', '生活', '食物', '請客', '味道']
+    },
+    {
+      id: 'nationality_place',
+      name: '國籍地點',
+      defaultOrder: 4,
+      desc: '用於詢問與說明國籍「哪國人」、國家與地點的詞彙',
+      goalPrimary: ['國籍', '哪國人', '國家', '地點', '來自', '台灣', '臺灣', '文化'],
+      goalSecondary: ['自我介紹', '認識', '旅遊', '生活']
+    },
+    {
       id: 'greeting',
       name: '招呼',
       defaultOrder: 1,
@@ -5104,6 +5140,24 @@ function groups36(words, goal) {
   ];
 
   var exactSets = {
+    reference: [
+      '我', '你', '您', '他', '她', '它', '我們', '你們', '他們', '她們',
+      '這', '那', '這裡', '那裡', '這兒', '那兒', '哪裡', '哪兒', '誰', '自己', '大家', '各位'
+    ],
+    identity: [
+      '姓', '叫', '貴姓', '名字', '姓名', '是', '是的', '不是', '先生', '小姐', '女士',
+      '老師', '學生', '同學', '朋友', '室友', '同事', '鄰居', '介紹', '認識', '位', '身分'
+    ],
+    beverage_food: [
+      '喝', '吃', '茶', '烏龍茶', '紅茶', '綠茶', '奶茶', '珍珠奶茶', '咖啡', '水', '熱水', '冰水',
+      '果汁', '飲料', '可樂', '牛奶', '豆漿', '湯', '飯', '麵', '菜', '水果', '點心', '麵包',
+      '好喝', '好吃', '喜歡', '愛', '要', '不要', '想', '什麼', '很', '太', '點', '買', '杯', '碗', '甜', '辣', '熱', '冰'
+    ],
+    nationality_place: [
+      '哪', '國', '人', '哪國', '哪國人', '國籍', '國家', '地方', '城市',
+      '台灣', '臺灣', '台北', '臺北', '美國', '越南', '日本', '韓國', '中國', '英國', '法國', '德國',
+      '加拿大', '澳洲', '泰國', '印尼', '新加坡', '馬來西亞', '香港', '菲律賓', '印度', '西班牙', '義大利'
+    ],
     greeting: [
       '你好', '您好', '早安', '午安', '晚安', '早上好', '下午好', '晚上好', '早',
       '哈囉', '嗨', '再見', '掰掰', '拜拜', '謝謝', '感謝', '多謝', '不客氣',
@@ -5111,7 +5165,7 @@ function groups36(words, goal) {
       '勞駕', '麻煩', '久仰', '幸會', '好久不見', '歡迎', '歡迎光臨', '慢走',
       '路上小心', '保重', '打招呼', '問候', '客氣', '禮貌', '你好嗎', '最近好嗎',
       '還好嗎', '過得好嗎', '認識你很高興', '很高興認識你', '初次見面', '請多指教',
-      '多多指教', '失陪', '告辭', '晚點見', '明天見', '下次見', '回頭見', '下週見'
+      '多多指教', '失陪', '告辭', '晚點見', '明天見', '下次見', '回頭見', '下週見', '來', '接'
     ],
     family: [
       '爸爸', '媽媽', '爸', '媽', '父親', '母親', '爹地', '媽咪', '爸媽', '父母',
@@ -5197,7 +5251,7 @@ function groups36(words, goal) {
   };
 
   var exactMap = Object.create(null);
-  var exactOrder = ['greeting', 'family', 'photo', 'invitation', 'time', 'quantity', 'interview'];
+  var exactOrder = ['reference', 'greeting', 'identity', 'beverage_food', 'nationality_place', 'family', 'photo', 'invitation', 'time', 'quantity', 'interview'];
   for (var i = 0; i < exactOrder.length; i++) {
     var catKey = exactOrder[i];
     var list = exactSets[catKey];
@@ -5966,7 +6020,7 @@ let active,token,undo,external
 function mode(on){if(on)$('profile35').open=true;body.classList.toggle('easy',on);$('ez').setAttribute('aria-pressed',on);$('pro').setAttribute('aria-pressed',!on)}
 $('ez').onclick=()=>mode(true);$('pro').onclick=()=>mode(false)
 mode(!location.hash);$('profile35').open=true
-function reset(){box.replaceChildren();err.textContent='';$('askS').value='';$('pasteS').value='';external=null}
+function reset(){box.replaceChildren();err.textContent='';$('askS').value='';$('pasteS').value='';external=null;window.__lastSmartPlan363=null}
 function setupS(){
  if(prep36)return
  let a=page35(),k=scope.join('|')
@@ -5987,105 +6041,940 @@ $('skipS').onclick=showTools
 const fail=m=>{throw Error(m)},safe=f=>()=>{err.textContent='';err.className='';try{f()}catch(e){err.className='warn';err.textContent=e.message;err.scrollIntoView({block:'center'})}}
 const signature=()=>JSON.stringify([class36,code35(),scope,input(),data(),page35().profiles,page35().days,items])
 const namesS=['暖身','呈現','機械操練','有意義練習','應用','回饋','課文','語法','綜合活動','檢核與作業']
+const FUNC_WORDS_363=new Set(['很','不','沒','沒有','嗎','呢','吧','啊','的','得','地','了','著','過','也','都','就','才','還','再','又','太','真','最','把','被','跟','和','對','給','在','從','到','向','比','因為','所以','但是','可是','雖然','如果','只要','不但','而且','或者','還是','什麼','怎麼','為什麼','哪','幾','多少','要','不要','可以','會','能','應該'])
+const PROPER_OR_CULTURE_363=/^(?:台灣|臺灣|台北|臺北|美國|越南|日本|韓國|中國|英國|法國|德國|加拿大|澳洲|泰國|印尼|新加坡|馬來西亞|香港|烏龍茶|鳳梨酥|珍珠奶茶|孔子|故宮)$/
+function parseCnNum363(x){
+ if(/^\d+$/.test(x))return +x
+ if(x==='零')return 0
+ if(x.includes('十')){let [a,b]=x.split('十');return (a?parseCnNum363(a):1)*10+(b?parseCnNum363(b):0)}
+ return '零一二三四五六七八九'.indexOf(x)
+}
+function parseLocks363(n,dist,wish,reviewFocus,activeCount){
+ let locks=Array(n).fill(null),lockSources=Array(n).fill('system'),ambiguityNotes=[],tailReview=false
+ if(reviewFocus){locks.fill(0);lockSources.fill('teacher');return {locks,lockSources,ambiguityNotes,tailReview}}
+ if(dist&&dist.trim()){
+  let nums=dist.trim().split(/[，、,＋+\s/]+/).filter(Boolean).map(Number)
+  if(nums.length!==n||nums.some(v=>!Number.isInteger(v)||v<0)||nums.reduce((a,b)=>a+b,0)>activeCount){
+   fail('請核對每堂詞數，應有 '+n+' 個非負整數，合計不可超過待新授的 '+activeCount+' 詞。')
+  }
+  return {locks:nums,lockSources:Array(n).fill('teacher'),ambiguityNotes,tailReview:nums[n-1]===0}
+ }
+ let text=String(wish||'').trim()
+ if(!text)return {locks,lockSources,ambiguityNotes,tailReview}
+ let discretionary=/酌情安排|由系統安排|其餘由系統|彈性安排|自行安排|依課文.*安排/.test(text)
+ tailReview=n>1&&/(?:最後一堂|最後|第[四4]堂)[^。；\n]*?(?:活動|作業|複習)/.test(text)
+ let matchedSpans=[]
+ for(let m of text.matchAll(/(?:第([零一二三四五六七八九十\d]+)堂|首堂)[^。；，,\n]*?([零一二三四五六七八九十\d]+)\s*個?\s*(?:生詞|新詞|詞彙)/g)){
+  let idx=m[1]?parseCnNum363(m[1])-1:0,cnt=parseCnNum363(m[2])
+  matchedSpans.push(m[0])
+  if(!Number.isInteger(idx)||idx<0||idx>=n||!Number.isInteger(cnt)||cnt<0){
+   ambiguityNotes.push('保留原文（堂次或詞數超出範圍，未自動鎖定）：'+m[0])
+  }else if(locks[idx]!==null&&locks[idx]!==cnt){
+   ambiguityNotes.push('保留原文（第'+(idx+1)+'堂出現衝突詞數，未覆蓋原鎖定）：'+m[0])
+  }else{
+   locks[idx]=cnt;lockSources[idx]='teacher'
+  }
+ }
+ let zeroLast=text.match(/最後一堂[^。；\n]*?(?:0\s*個?\s*(?:生詞|新詞|詞彙)|不教新詞|無新授)/)
+ if(zeroLast){locks[n-1]=0;lockSources[n-1]='teacher';matchedSpans.push(zeroLast[0])}
+ for(let m of text.matchAll(/([零一二三四五六七八九十\d]+)\s*個?\s*(?:生詞|新詞|詞彙)/g)){
+  if(!matchedSpans.some(s=>s.includes(m[0]))){
+   ambiguityNotes.push('保留原文（未明確指定對應堂次，不自動鎖定）：'+m[0])
+  }
+ }
+ let lockedSum=locks.reduce((s,v)=>s+(v||0),0)
+ if(lockedSum>activeCount){
+  ambiguityNotes.push('保留原文（指定詞數合計 '+lockedSum+' 超過待新授 '+activeCount+' 詞，已解除自動鎖定）：'+text)
+  locks.fill(null);lockSources.fill('system')
+ }
+ if(discretionary&&locks.every(v=>v===null))ambiguityNotes.push('教師指示酌情／系統安排（全部堂次保持未鎖定，可由系統或外部 AI 依語意詞群重排）：'+text)
+ return {locks,lockSources,ambiguityNotes,tailReview}
+}
+function extractSpeakers363(text){
+ let names=[],seen=new Set()
+ for(let line of String(text||'').split(/\r?\n/)){
+  let m=line.trim().match(/^([\u4e00-\u9fffA-Za-z]{1,6})[：:]/)
+  if(m&&!seen.has(m[1])){seen.add(m[1]);names.push(m[1])}
+ }
+ return names
+}
+function extractSentences363(text){
+ return String(text||'').split(/[。！？!?\n]+/).map(s=>s.trim()).filter(Boolean)
+}
+function buildChunks363(activeWords,secInfos,goal){
+ let g36=groups36(activeWords,goal)
+ let assigned=new Set(),chunks=[],cid=0
+ for(let sec of secInfos){
+  let secWords=sec.words.filter(w=>activeWords.includes(w)&&!assigned.has(w))
+  if(!secWords.length)continue
+  secWords.forEach(w=>assigned.add(w))
+  let sents=extractSentences363(sec.text)
+  let contentWords=secWords.filter(w=>!FUNC_WORDS_363.has(w))
+  let funcWords=secWords.filter(w=>FUNC_WORDS_363.has(w))
+  let grouped=groups36(contentWords,goal+' '+sec.name)
+  let secChunks=[]
+  for(let g of grouped){
+   if(g.name==='待教師分類'&&g.words.length>7){
+    // For articles / custom texts with domain vocabulary, split by text order into cohesive contextual chunks
+    let ordered=[...g.words].sort((a,b)=>{let ia=sec.text.indexOf(a),ib=sec.text.indexOf(b);return (ia<0?99999:ia)-(ib<0?99999:ib)})
+    let step=Math.ceil(ordered.length/Math.ceil(ordered.length/6))
+    for(let k=0;k<ordered.length;k+=step){
+     let slice=ordered.slice(k,k+step)
+     secChunks.push({id:'c'+(++cid),section:sec.name,name:'語境詞群（'+sec.name+'-'+(Math.floor(k/step)+1)+'）',words:slice,why:'依原文「'+sec.name+'」段落出現脈絡聚類',functionNotes:[]})
+    }
+   }else{
+    let nm=g.name==='待教師分類'?'語境詞群（'+sec.name+'）':g.name
+    secChunks.push({id:'c'+(++cid),section:sec.name,name:nm,words:[...g.words],why:g.why,functionNotes:[]})
+   }
+  }
+  if(!secChunks.length&&funcWords.length){
+   secChunks.push({id:'c'+(++cid),section:sec.name,name:'功能語塊（'+sec.name+'）',words:[],why:'本段以功能詞與句型搭配為主',functionNotes:[]})
+  }
+  // Attach function words to the chunk they co-occur with in the same sentence
+  for(let fw of funcWords){
+   let host=secChunks[0],bestScore=-1,sampleSent=''
+   for(let s of sents){
+    if(!s.includes(fw))continue
+    for(let ch of secChunks){
+     let sc=ch.words.reduce((acc,w)=>acc+(s.includes(w)?1:0),0)
+     if(sc>bestScore){bestScore=sc;host=ch;sampleSent=s}
+    }
+   }
+   host.words.push(fw)
+   host.functionNotes.push('功能詞「'+fw+'」結合「'+host.name+'」語塊'+(sampleSent?'（原句：「'+sampleSent.slice(0,22)+'」）':''))
+  }
+  // Merge tiny 1-2 word orphan chunks into neighboring chunk within the SAME section to preserve communicative task cohesion
+  for(let k=secChunks.length-1;k>=0;k--){
+   if(secChunks.length>1&&secChunks[k].words.length<=2){
+    let target=k>0?secChunks[k-1]:secChunks[k+1]
+    target.words.push(...secChunks[k].words)
+    target.functionNotes.push(...secChunks[k].functionNotes,'併入「'+secChunks[k].name+'」（'+secChunks[k].words.join('、')+'）以維持同段交際任務完整')
+    secChunks.splice(k,1)
+   }
+  }
+  // Order chunks within section by earliest appearance in section text
+  secChunks.forEach(ch=>{
+   let pos=ch.words.map(w=>sec.text.indexOf(w)).filter(p=>p>=0)
+   ch.firstPos=pos.length?Math.min(...pos):99999
+   ch.collocations=sents.filter(s=>ch.words.some(w=>s.includes(w))).slice(0,2)
+  })
+  secChunks.sort((a,b)=>a.firstPos-b.firstPos)
+  chunks.push(...secChunks)
+ }
+ // Any remaining activeWords not found in any section list
+ let leftover=activeWords.filter(w=>!assigned.has(w))
+ if(leftover.length){
+  let lg=groups36(leftover,goal)
+  for(let g of lg)chunks.push({id:'c'+(++cid),section:secInfos[0]?.name||'全文',name:g.name==='待教師分類'?'補充詞群':g.name,words:[...g.words],why:g.why,functionNotes:[],collocations:[]})
+ }
+ return {chunks,groups36Summary:g36}
+}
+function dpPartitionChunks363(chunks,slots,T,d,only,allowSmallTailMix=false){
+ let M=chunks.length
+ if(M<=slots){
+  let out=Array.from({length:slots},(_,i)=>i<M?[chunks[i]]:[])
+  return out
+ }
+ let avg=chunks.reduce((s,c)=>s+c.words.length,0)/slots
+ let memo=new Map()
+ function segCost(a,b){
+  let key=a+':'+b;if(memo.has(key))return memo.get(key)
+  let grp=chunks.slice(a,b+1),ws=grp.flatMap(c=>c.words)
+  let secCounts=new Map()
+  for(let c of grp)secCounts.set(c.section,(secCounts.get(c.section)||0)+c.words.length)
+  let cost=0
+  // Priority 1: keep textbook dialogue/article sections coherent (soften only for tiny <=3-word leftover tails from a locked split)
+  if(secCounts.size>1){
+   let minSecWords=Math.min(...secCounts.values())
+   cost+=(allowSmallTailMix&&minSecWords<=3?20:1000)*(secCounts.size-1)
+  }
+  // Avoid stranding a tiny <=3-word session when average is much larger
+  if(allowSmallTailMix&&ws.length<=3&&avg>=8)cost+=120
+  // Priority 2: avoid severe overload via load35, load balance is last consideration
+  let est=load35({...d,words:ws,only:ws.filter(w=>only.includes(w)),phase:0}).minutes
+  if(est>T*1.2)cost+=(est-T)*12
+  else if(est>T*0.95)cost+=(est-T*0.95)*4
+  cost+=Math.abs(ws.length-avg)*0.6
+  memo.set(key,cost);return cost
+ }
+ let dp=Array.from({length:slots+1},()=>Array(M+1).fill(Infinity))
+ let back=Array.from({length:slots+1},()=>Array(M+1).fill(-1))
+ dp[0][0]=0
+ for(let s=1;s<=slots;s++){
+  for(let end=s;end<=M;end++){
+   for(let start=s-1;start<end;start++){
+    let c=dp[s-1][start]+segCost(start,end-1)
+    if(c<dp[s][end]){dp[s][end]=c;back[s][end]=start}
+   }
+  }
+ }
+ let res=Array(slots),cur=M
+ for(let s=slots;s>=1;s--){let prev=back[s][cur];res[s-1]=chunks.slice(prev,cur);cur=prev}
+ return res
+}
+function packChunks363(chunks,n,locks,tailReview,T,d,only){
+ let sessionFresh=Array.from({length:n},()=>[]),sessionChunks=Array.from({length:n},()=>[]),splitReasons=Array.from({length:n},()=>[]),deferred=[]
+ let allWords=chunks.flatMap(c=>c.words)
+ if(!allWords.length)return {sessionFresh,sessionChunks,splitReasons,deferred}
+ if(locks.every(v=>v===null)){
+  let slots=(tailReview&&n>1)?n-1:n
+  let parts=dpPartitionChunks363(chunks,slots,T,d,only)
+  for(let i=0;i<slots;i++){
+   sessionChunks[i]=parts[i]||[]
+   sessionFresh[i]=sessionChunks[i].flatMap(c=>c.words)
+  }
+  return {sessionFresh,sessionChunks,splitReasons,deferred}
+ }
+ // Locked or partially locked: preserve chunk order, track any split chunks with explicit rationale
+ let stream=chunks.flatMap(c=>c.words.map(w=>({w,chunk:c})))
+ let pos=0,chunkSessions=new Map()
+ let i=0
+ while(i<n){
+  if(locks[i]!==null){
+   let cnt=locks[i],taken=stream.slice(pos,pos+cnt);pos+=taken.length
+   sessionFresh[i]=taken.map(x=>x.w)
+   let map=new Map()
+   for(let x of taken){
+    if(!map.has(x.chunk.id))map.set(x.chunk.id,{...x.chunk,words:[]})
+    map.get(x.chunk.id).words.push(x.w)
+    if(!chunkSessions.has(x.chunk.id))chunkSessions.set(x.chunk.id,new Set())
+    chunkSessions.get(x.chunk.id).add(i)
+   }
+   sessionChunks[i]=[...map.values()]
+   i++
+  }else{
+   let j=i;while(j<n&&locks[j]===null)j++
+   let futureLocked=locks.slice(j).reduce((s,v)=>s+(v||0),0)
+   let availCount=Math.max(0,stream.length-pos-futureLocked)
+   let runStream=stream.slice(pos,pos+availCount);pos+=runStream.length
+   // Rebuild sub-chunks for this unlocked run
+   let subMap=new Map(),subChunks=[]
+   for(let x of runStream){
+    if(!subMap.has(x.chunk.id)){let sc={...x.chunk,words:[]};subMap.set(x.chunk.id,sc);subChunks.push(sc)}
+    subMap.get(x.chunk.id).words.push(x.w)
+   }
+   let runLen=j-i,runSlots=(tailReview&&j===n&&runLen>1)?runLen-1:runLen
+   let parts=dpPartitionChunks363(subChunks,runSlots,T,d,only,true)
+   for(let k=0;k<runSlots;k++){
+    let si=i+k
+    sessionChunks[si]=parts[k]||[]
+    sessionFresh[si]=sessionChunks[si].flatMap(c=>c.words)
+    for(let c of sessionChunks[si]){
+     if(!chunkSessions.has(c.id))chunkSessions.set(c.id,new Set())
+     chunkSessions.get(c.id).add(si)
+    }
+   }
+   i=j
+  }
+ }
+ if(pos<stream.length)deferred=stream.slice(pos).map(x=>x.w)
+ for(let [cid,sSet] of chunkSessions.entries()){
+  if(sSet.size>1){
+   let arr=[...sSet].sort((a,b)=>a-b),ch=chunks.find(c=>c.id===cid)
+   let msg='拆群理由：因教師指定詞數限制或課時負荷，將「'+ch.name+'」拆至第 '+arr.map(x=>x+1).join('、')+' 堂銜接，次堂先複習前段再延續。'
+   for(let si of arr)splitReasons[si].push(msg)
+  }
+ }
+ return {sessionFresh,sessionChunks,splitReasons,deferred}
+}
+function buildPhonetics363(pr,fresh){
+ let issues=[]
+ if(/混淆|尚未|無基礎|需加強/.test(pr.聲調辨識||''))issues.push({k:'聲調辨識（'+pr.聲調辨識+'）',act:'以手勢音高線對比本堂新詞聲調（如「'+fresh.slice(0,4).join('／')+'」），先聽辨再領讀'})
+ if(/混淆|尚未|需加強/.test(pr.韻母||''))issues.push({k:'韻母（'+pr.韻母+'）',act:'放大口形示範與聽辨對照（聚焦「'+fresh.slice(0,4).join('、')+'」韻母收尾與唇形），不單獨講語音學名詞'})
+ if(/混淆|尚未|需加強/.test(pr.聲母||''))issues.push({k:'聲母（'+pr.聲母+'）',act:'以最小對立詞組聽辨送氣／舌位差異'})
+ if(/無基礎|零基礎|無法|需分段/.test((pr.拼音基礎||'')+' '+(pr.基本拼讀||'')))issues.push({k:'拼音與拼讀（'+(pr.拼音基礎||pr.基本拼讀)+'）',act:'先聽音與實物圖卡連結，不依賴獨立拼讀完成任務'})
+ if(!issues.length)return '未明示特定語音困難，採隨課自然示範與即時回饋（僅依教師填報困難安排，不依國籍預判偏誤）。'
+ let mode=pr.語音教學&&pr.語音教學!=='未確認'?'（'+pr.語音教學+'）':''
+ return '僅依明示困難選語音'+mode+'（不依國籍預判）：'+issues.map(x=>x.k+'→'+x.act).join('；')+'。'
+}
+const POLYSEMOUS_HETERONYM_363=new Set(['長','行','樂','重','好','為','得','地','著','還','覺','發','要','會','想','打','看','來','去','過','上','下','分','中','教','便','難','相','都','差','乾','空','種','處'])
+const PRONOUN_363=new Set(['我','你','您','他','她','它','我們','你們','他們','她們','這','那','這裡','那裡','這兒','那兒','哪裡','哪兒','誰','什麼','哪','自己','大家','各位'])
+const PREP_363=new Set(['在','從','到','向','對','給','跟','和','把','被','比','為','關於','離','往','替','幫'])
+const ADV_363=new Set(['很','太','真','最','不','沒','沒有','也','都','就','才','還','再','又','常','常常','已經','正在','快','只','非常','一起','先','剛','剛才','一定','大概','可能','特別','比較'])
+const CONJ_363=new Set(['因為','所以','但是','可是','雖然','如果','只要','不但','而且','或者','還是','然後','於是','因此','不過','否則','既然','無論','儘管'])
+const PARTICLE_363=new Set(['的','得','地','了','著','過','嗎','呢','吧','啊','呀','嘛','哪','罷了'])
+const MEASURE_363=new Set(['個','位','名','張','本','支','條','件','雙','隻','輛','台','臺','間','杯','碗','盤','瓶','份','次','遍','塊','元','歲','種','句','家','堂','課','段','篇','頁'])
+const ABSTRACT_363=/(?:經驗|機會|問題|壓力|文化|習慣|影響|選擇|成就|夢想|自由|責任|觀念|關係|原因|結果|意見|方法|態度|環境|經濟|科技|歷史|社會|思想|價值|目標|能力|效率|品質|教育|傳統|發展|制度|政策|現象|情緒|感受|想法|立場|理由|證據)/
+const IDIOM_FORMULA_363=/^(?:你好|您好|早安|午安|晚安|請問|謝謝|不客氣|對不起|不好意思|沒關係|歡迎|再見|是的|當然|沒問題)$/
+const VERB_STATE_363=/^(?:喝|吃|來|接|去|看|聽|說|寫|買|賣|做|學|教|喜歡|愛|要|不要|想|會|能|可以|是|姓|叫|住|穿|戴|站|坐|笑|走|跑|開|關|玩|找|問|答|給|送|拿|帶|等|進|出|回|到|開始|結束|準備|決定|覺得|認為|希望|需要|知道|認識|介紹|邀請|參加|討論|比較|了解|關心|支持|反對|好喝|好吃|漂亮|高興|開心|忙|累|難|容易|重要|特別|方便|舒服|快樂|熱鬧|安靜|清楚|簡單|複雜|嚴格|緊張|安全|健康|有趣|有名|年輕|便宜|貴)/
+function detectGenres363(text,secName){
+ let t=String(text||''),sn=String(secName||''),out=[]
+ let speakerLines=(t.match(/^[\u4e00-\u9fffA-Za-z]{1,6}[：:]/gm)||[]).length
+ if(speakerLines>=2||/對話/.test(sn))out.push({id:'dialogue',label:'對話輪次與角色',focus:'角色輪流與話輪銜接'})
+ if(/(?:以前|後來|結果|那天|那時候|當時|突然|終於|於是|從小|長大|經歷|故事|因為[\s\S]{0,18}所以)/.test(t))out.push({id:'narrative',label:'敘事時序因果',focus:'事件時間軸與因果轉折'})
+ if(/(?:例如|比如|包括|分為|特色|優點|缺點|一方面|另一方面|主要|方式|原理|介紹|過程|功能)/.test(t))out.push({id:'exposition',label:'說明分類例證',focus:'分類架構與例證對應'})
+ if(/(?:認為|主張|反對|支持|觀點|立場|然而|證據|調查|研究|應該|值得|爭議|看法|反思)/.test(t))out.push({id:'argument',label:'議論立場理由證據',focus:'立場判別與論據支撐'})
+ if(/(?:報導|指出|宣布|表示|記者會|統計|百分比|%|％|\d+(?:萬|億|年|月|日)|日前|根據)/.test(t))out.push({id:'news',label:'新聞人物數字與事實',focus:'人物時間數字與事實核對'})
+ if(/(?:時間[：:]|地點[：:]|費用|報名|注意事項|電話|地址|菜單|價錢|營業時間|規則|步驟)/.test(t))out.push({id:'practical',label:'實用文本生活任務',focus:'生活資訊檢索與任務執行'})
+ if(!out.length)out.push({id:'general',label:'通用語境文本',focus:'語境理解與交際表達'})
+ return out
+}
+function classifyLexeme363(w,secText,grammar){
+ let sents=extractSentences363(secText),hitSents=sents.filter(s=>s.includes(w))
+ let clue=hitSents[0]?hitSents[0].slice(0,26):''
+ let polysemy=POLYSEMOUS_HETERONYM_363.has(w)?('多義／多音線索：依原句'+(clue?'「'+clue+'」':'（原文未明示）')+'判讀，未實查辭典待教師確認'):''
+ if(PRONOUN_363.has(w))return {kind:'代詞',isFunc:true,isContent:false,confidence:'高',clue,polysemy}
+ if(PREP_363.has(w))return {kind:'介詞',isFunc:true,isFuncOnly:true,isContent:false,confidence:'高',clue,polysemy}
+ if(ADV_363.has(w))return {kind:'副詞',isFunc:true,isContent:false,confidence:'高',clue,polysemy}
+ if(CONJ_363.has(w))return {kind:'連詞',isFunc:true,isContent:false,confidence:'高',clue,polysemy}
+ if(PARTICLE_363.has(w))return {kind:'助詞／語氣詞',isFunc:true,isContent:false,confidence:'高',clue,polysemy}
+ if(MEASURE_363.has(w))return {kind:'量詞',isFunc:false,isContent:true,confidence:'高',clue,polysemy}
+ if(IDIOM_FORMULA_363.test(w)||(/^[\u4e00-\u9fff]{4}$/.test(w)&&!hitSents.length))return {kind:'慣用語／成語',isFunc:false,isContent:true,confidence:'高',clue,polysemy}
+ if(PROPER_OR_CULTURE_363.test(w))return {kind:'專名／文化詞',isFunc:false,isContent:false,isProper:true,confidence:'高',clue,polysemy}
+ if(/(?:今天|明天|昨天|星期|禮拜|週末|早上|下午|晚上|時候|以前|以後|年|月|日|號|點|分|這裡|那裡|裡面|外面|旁邊|前面|後面|學校|公司|家裡|醫院|車站|餐廳)/.test(w))return {kind:'時間／地點',isFunc:false,isContent:true,confidence:'高',clue,polysemy}
+ if(ABSTRACT_363.test(w))return {kind:'抽象詞',isFunc:false,isContent:true,isAbstract:true,confidence:'中',clue,polysemy}
+ if(VERB_STATE_363.test(w))return {kind:'動作／狀態',isFunc:false,isContent:true,isCoreAction:true,confidence:'高',clue,polysemy}
+ if(/(?:茶|咖啡|水|飯|麵|菜|書|筆|手機|電腦|照片|衣服|眼鏡|房子|車|狗|貓|爸爸|媽媽|哥哥|姐姐|姊姊|弟弟|妹妹|先生|小姐|老師|學生|朋友|人|國|家)/.test(w))return {kind:'具象名詞',isFunc:false,isContent:true,confidence:'高',clue,polysemy}
+ return {kind:'語境未知詞（推估）',isFunc:false,isContent:true,isUnknown:true,confidence:'低（依同句與段落推估，無詞典實查，待教師確認）',clue,polysemy}
+}
+function allocateGrammar363(n,secInfos,sessionFresh,sessionParts,focus,cefr,T){
+ // Empty grammar MUST NOT invent or add grammar points
+ let allPts=[]
+ for(let sec of secInfos){
+  let pts=splitWords(sec.grammar||'')
+  for(let pt of pts){
+   if(!allPts.some(x=>x.point===pt&&x.section===sec.name))allPts.push({point:pt,section:sec.name})
+  }
+ }
+ let perSession=Array.from({length:n},()=>[])
+ if(!allPts.length)return perSession
+ let defaultDepth=focus===2?(T<30?'理解':(['A1','A2'].includes(cefr)?'控制':'有意義')):focus===3?'交際':'背景'
+ for(let item of allPts){
+  // Match session by section AND vocabulary dependency (NEVER even slicing!)
+  let bestIdx=-1,bestScore=-1
+  for(let i=0;i<n;i++){
+   let sc=0
+   if(sessionParts[i].includes(item.section))sc+=10
+   let depHits=sessionFresh[i].filter(w=>item.point.includes(w)).length
+   sc+=depHits*5
+   if(sessionFresh[i].length>0)sc+=1
+   if(sc>bestScore){bestScore=sc;bestIdx=i}
+  }
+  if(bestIdx<0)bestIdx=0
+  let depWords=sessionFresh[bestIdx].filter(w=>item.point.includes(w))
+  let depth=defaultDepth
+  if(focus===2&&sessionFresh[bestIdx].length===0)depth='交際'
+  else if(focus===0&&depWords.length>0)depth='理解'
+  perSession[bestIdx].push({
+   point:item.point,
+   section:item.section,
+   depth,
+   why:'依原文「'+item.section+'」位置'+(depWords.length?'及詞群依賴（'+depWords.join('、')+'）':'')+'配入第 '+(bestIdx+1)+' 堂，設定為「'+depth+'」層次。'
+  })
+ }
+ return perSession
+}
 function build(){
  let {n,dist,wish,focus}=input(),d=get35(),T=d.total,a=page35(),pr=a.profiles
  if(!Number.isInteger(n)||n<1||n>100||!Number.isInteger(T)||T<1)fail('請填寫 1 到 100 堂及每堂的整數分鐘。')
  if(doc34&&!final34())fail('請先在自訂教材區確認教材。')
- let words=[...new Set(d.visible)],brief=[d.goal,wish].filter(Boolean).join('。'),review=focus===3
- if(!words.length&&!review)fail('請選擇有生詞的教材，或選擇複習與活動。')
- let nums=dist?dist.split(/[，、,＋+\s/]+/).filter(Boolean).map(Number):[]
- let cn=x=>/^\d+$/.test(x)?+x:x.includes('十')?(cn(x.split('十')[0]||'一')*10+cn(x.split('十')[1]||'零')):'零一二三四五六七八九'.indexOf(x)
- let hints=Array.from(brief.matchAll(/([零一二三四五六七八九十\d]+)\s*個?\s*(?:生詞|新詞|詞彙)/g),m=>cn(m[1]))
- let tail=n>1&&/(最後|第[四4])[^。；]*?(活動|作業|複習)/.test(brief)
- if(!dist&&hints.length<=n&&hints.reduce((a,b)=>a+b,0)<=words.length)nums=hints
- if(review)nums=Array(n).fill(0)
- let rest=words.length-nums.reduce((a,b)=>a+b,0)
- if(!dist&&!review&&rest>=0){let slots=n-nums.length-(tail&&nums.length<n?1:0);while(slots>0){let v=Math.ceil(rest/slots--);nums.push(v);rest-=v}while(nums.length<n)nums.push(0)}
- if(nums.length!==n||nums.some(v=>!Number.isInteger(v)||v<0)||rest<0)fail('請核對每堂詞數，應有 '+n+' 個非負整數，合計不可超過所選的 '+words.length+' 詞。')
- let used=0,only=splitWords(val("only")),parts=doc34?[]:[...scope],next=0
- let speech=/混淆|需加強|未學/.test([pr.聲調辨識,pr.韻母,pr.拼音基礎].join(''))?'先聽辨，以手勢標示音高，再示範口形。':'教師示範後換圖檢核。'
- let style=pr.基本課堂指令?.includes('手勢')?'配合手勢示範指令。':''
- let pair=d.people>1?'分 '+Math.ceil(d.people/4)+' 組輪流回應，教師抽聽。':'師生輪替。'
- let rows=nums.map((count,i)=>{
- let old=a.days[i+1],fresh=words.slice(used,used+=count),rev=count?[]:words.filter(w=>review||words.indexOf(w)<used)
- let section=focus===1?[]:parts.filter((k,j)=>Math.min(n-1,Math.max(0,n-(tail?1:0)-parts.length)+j)===i)
- let teaching=count>0,gram=focus===2&&!!d.grammar&&!!section.length,read=section.length>0
- let weights=teaching?[1,4,2,2,1,1,read?3:0,gram?2:0,0,1]:[1,0,0,0,0,0,read?4:0,gram?2:0,6,2]
- let sum=weights.reduce((x,y)=>x+y),times=weights.map(x=>Math.floor(T*x/sum));times[teaching?1:8]+=T-times.reduce((x,y)=>x+y)
- let depth=Object.create(null),limit=Math.max(1,Math.ceil(count*(d.cefr==='A1'?.35:.55)))
- for(let w of fresh.concat(rev)){let prior=old?.depth?.[w];depth[w]=only.includes(w)?modes35[4]:modes35.includes(prior)&&prior!==modes35[0]?prior:(!teaching?modes35[3]:next++%count<limit?modes35[1]:modes35[3])}
- next=0
- let hasProd=fresh.some(w=>depth[w].includes('產出'))
- if(teaching&&!hasProd){times[1]+=times[2]+times[3]+times[4];times[2]=times[3]=times[4]=0}
- let goal=old?.plan?.本堂目標||[teaching?'聽辨 '+count+' 個新詞'+(hasProd?'，依圖說出重點詞':'，換圖指認'):'以情境任務複習，完成同伴互評',section.join('、'),gram?'觀察句型並替換練習':''].filter(Boolean).join(' · ')
- let tip=style+speech+pair+(teaching?'依詞群用人物、實物或動作呈現。':'同伴輪流抽圖卡，一人示範動作、一人指認，再交換角色。')+'聽到詞語後換圖指認，混淆時縮小選項再試。課後用圖卡自測。'
- return {goal,fresh,review:rev,parts:section,depth,times,tip,grammar:gram?(section.length?book(activeLesson,section).grammar:d.grammar):'',tasks:[teaching?'生詞教學':'溝通活動',...(read?['課文教學']:[]),...(gram?['語法教學']:[]),'作業安排']}
+ let words=[...new Set(d.visible)],brief=[d.goal,wish].filter(Boolean).join('。'),reviewFocus=focus===3
+ let rawText=String(val('text')||'').trim(),rawGram=String(val('grammar')||'').trim()
+ if(!words.length&&!reviewFocus&&!rawText&&!rawGram)fail('請選擇有生詞、課文或語法的教材，或選擇複習與活動。')
+ let only=splitWords(val('only')),parts=doc34?[]:[...scope]
+ // Identify already-learned words (mastered -> review only, never fresh) & teacher-deferred words
+ let knownSet=new Set(splitWords(val('known')))
+ let learnedMastered=new Set([...knownSet]),reviewPriority=new Set()
+ for(let [k,v] of Object.entries(a.learned||{})){
+  try{let w=JSON.parse(k).at(-1);if(v==='已掌握')learnedMastered.add(w);if(v==='尚需複習'||v==='曾教過，未確認掌握')reviewPriority.add(w)}catch{}
+ }
+ let learnedWords=words.filter(w=>learnedMastered.has(w))
+ // Collect lesson-wide teacher-explicit depths (NEVER treat system/ai drafts as teacher locks!)
+ let teacherDepths=Object.create(null)
+ for(let w of only)teacherDepths[w]=modes35[4]
+ for(let day of Object.values(a.days||{})){
+  if(!day?.depth)continue
+  let dSrcMap=day.smartPlan?.provenance?.depthSources
+  for(let [w,dv] of Object.entries(day.depth)){
+   if(!words.includes(w)||!modes35.slice(1).includes(dv))continue
+   let isExplicitTeacher=dSrcMap?dSrcMap[w]==='teacher':!day.smartPlan
+   if(isExplicitTeacher&&!only.includes(w))teacherDepths[w]=dv
+  }
+ }
+ let teacherDeferred=[]
+ for(let w of words){
+  if(learnedMastered.has(w))continue
+  if(teacherDepths[w]===modes35[5]&&!only.includes(w))teacherDeferred.push(w)
+ }
+ let activeWords=words.filter(w=>!learnedMastered.has(w)&&!teacherDeferred.includes(w))
+ // Build section info: ALWAYS prioritize teacher-edited #text and #grammar over unedited book()!
+ let baseFull=parts.length?book(activeLesson,parts):{text:'',grammar:''}
+ let textEdited=parts.length&&rawText!==String(baseFull.text||'').trim()
+ let gramEdited=parts.length&&rawGram!==String(baseFull.grammar||'').trim()
+ function extractEditedSectionText363(fullTxt,secName){
+  let rx=new RegExp('【'+secName.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'】\\s*([\\s\\S]*?)(?=\\n【|$)')
+  let m=fullTxt.match(rx)
+  return m?m[1].trim():fullTxt
+ }
+ let secInfos=parts.length?parts.map((k,idx)=>{
+  let b=variants[k]||book(activeLesson,[k])
+  let sTxt=textEdited?extractEditedSectionText363(rawText,k):(b.text||'')
+  let sGram=gramEdited?(rawGram?(idx===0?rawGram:''):''):(b.grammar||'')
+  return {name:k,text:sTxt,words:splitWords(b.words||''),grammar:sGram,speakers:extractSpeakers363(sTxt),genres:detectGenres363(sTxt,k)}
+ }):[{name:doc34?'自訂教材':'全文',text:rawText,words:[...words],grammar:rawGram,speakers:extractSpeakers363(rawText),genres:detectGenres363(rawText,'全文')}]
+ let allSpeakers=[...new Set(secInfos.flatMap(s=>s.speakers))]
+ // Parse teacher locks (ONLY lock explicit counts, including 0; blank/discretionary unlocked)
+ let lockInfo=parseLocks363(n,dist,wish,reviewFocus,activeWords.length)
+ let {locks,lockSources,ambiguityNotes,tailReview}=lockInfo
+ // Build semantic chunks via groups36 + contextual/function-word attachment
+ let {chunks,groups36Summary}=buildChunks363(activeWords,secInfos,brief)
+ // Pack chunks into sessions (section & task coherence first, load balance last)
+ let packed=packChunks363(chunks,n,locks,tailReview,T,d,only)
+ let deferred=[...new Set([...teacherDeferred,...packed.deferred])]
+ // Precompute session sections for grammar allocation (never evenly slicing grammar!)
+ let sessionSections=Array.from({length:n},(_,i)=>{
+  let sChunks=packed.sessionChunks[i]||[],fresh=packed.sessionFresh[i]||[]
+  let secNames=[...new Set(sChunks.map(c=>c.section).filter(k=>parts.includes(k)))]
+  if(!secNames.length&&parts.length){
+   secNames=fresh.length?[parts[Math.min(parts.length-1,Math.floor(i*parts.length/n))]]:[...parts]
+  }
+  return focus===1?[]:secNames
  })
- return {rows,words,only,T,brief,rest:review?0:rest,notes:evidence36(d),parts,review}
+ let grammarBySession=allocateGrammar363(n,secInfos,packed.sessionFresh,sessionSections,focus,d.cefr,T)
+ let taughtBySession=[],taughtSoFar=[]
+ let rows=Array.from({length:n},(_,i)=>{
+  let old=a.days[i+1],fresh=packed.sessionFresh[i]||[],sChunks=packed.sessionChunks[i]||[],sSplits=packed.splitReasons[i]||[]
+  let teaching=fresh.length>0
+  let section=sessionSections[i]
+  let secText=section.length?section.map(k=>secInfos.find(s=>s.name===k)?.text||'').filter(Boolean).join('\n\n'):rawText
+  if(!secText)secText=rawText||''
+  let gPlan=grammarBySession[i]||[]
+  let secGram=gPlan.map(x=>x.point).join('；')
+  let gram=(focus===2||gPlan.some(x=>['控制','有意義','交際'].includes(x.depth)))&&!!secGram
+  let read=section.length>0||(!parts.length&&!!rawText)
+  let sessionSpeakers=extractSpeakers363(secText)
+  let sessionGenres=detectGenres363(secText,section.join('、')||'全文')
+  let primaryGenre=sessionGenres[0]
+  let sents=extractSentences363(secText)
+  // Review words: task-dependency priority (NOT naive first-N!)
+  let reviewPool=[...new Set([...taughtSoFar,...learnedWords])].filter(w=>!fresh.includes(w)&&!deferred.includes(w))
+  let rev=[],reviewReason='',reviewDeps=[]
+  if(!teaching){
+   rev=reviewPool.slice(0,Math.max(12,reviewPool.length))
+   reviewReason=rev.length?(learnedWords.length===words.length&&words.length>0?'本課生詞皆已標記已學，本堂專注複習與情境應用（計入活動時間，不重計新授）。':'本堂無新授，統整先前已教與已學詞彙（'+rev.length+' 詞）進行情境任務複習與互評。'):'目前無前堂新授或已學重疊詞彙，本堂改以課文／語法或情境任務演練為主。'
+  }else if(reviewPool.length){
+   let prevSessionSet=new Set(taughtBySession[i-1]||[])
+   let scored=reviewPool.map(w=>{
+    let reasons=[],sc=0
+    if(secText.includes(w)){sc+=8;reasons.push('本堂課文直接復現')}
+    if(sents.some(s=>s.includes(w)&&fresh.some(fw=>s.includes(fw)))){sc+=6;reasons.push('與本堂新詞同句搭配')}
+    if(secGram.includes(w)){sc+=6;reasons.push('本堂語法直接依賴')}
+    if(reviewPriority.has(w)){sc+=5;reasons.push('先備紀錄標記尚需複習')}
+    if(prevSessionSet.has(w)&&!PROPER_OR_CULTURE_363.test(w)){sc+=3;reasons.push('銜接前一堂核心詞')}
+    if(PRONOUN_363.has(w)||IDIOM_FORMULA_363.test(w))sc+=2
+    return {w,sc,reasons}
+   }).filter(x=>x.sc>0).sort((x,y)=>y.sc-x.sc)
+   let picked=scored.slice(0,Math.min(6,scored.length))
+   rev=picked.map(x=>x.w)
+   reviewDeps=picked.map(x=>x.w+'（'+(x.reasons[0]||'跨堂任務銜接')+'）')
+   reviewReason=rev.length?'依前堂任務與本堂課文依賴選取 '+rev.length+' 個複習詞（計入暖身時間，不重計新授）：'+reviewDeps.slice(0,4).join('、')+'。':'前堂詞彙與本堂語境無直接依賴，暖身僅快速口頭帶過。'
+  }else{
+   reviewReason='第 '+(i+1)+' 堂尚無前堂已教詞彙且無與本課重疊之已學詞，故不另排前置複習，直接情境導入新授。'
+  }
+  // Classify every fresh word linguistically & identify grammar-host pairs (chunk-whole teaching!)
+  let lexInfo=Object.create(null)
+  for(let w of fresh)lexInfo[w]=classifyLexeme363(w,secText,secGram)
+  // Find content words that host function/grammar words in the same sentence so hosts are NEVER crushed below function words
+  let hostProtected=new Set()
+  let gramTriggers=fresh.filter(w=>secGram.includes(w)||(lexInfo[w]?.isFunc&&sents.some(s=>s.includes(w))))
+  for(let gw of gramTriggers){
+   for(let s of sents){
+    if(!s.includes(gw))continue
+    for(let fw of fresh){
+     if(fw!==gw&&!only.includes(fw)&&!lexInfo[fw]?.isProper&&s.includes(fw))hostProtected.add(fw)
+    }
+   }
+  }
+  // Recommend per-word depth + explicit rationale (NO fixed 35%/55%, chunk-whole balanced output!)
+  let depth=Object.create(null),depthReasons=Object.create(null),depthSources=Object.create(null)
+  let wordFreq=w=>(secText.split(w).length-1)
+  for(let w of fresh){
+   let tLock=teacherDepths[w],lx=lexInfo[w]
+   let extraNote=[lx.kind,lx.polysemy,lx.isUnknown?lx.confidence:''].filter(Boolean).join('；')
+   if(only.includes(w)){
+    depth[w]=modes35[4];depthSources[w]='teacher';depthReasons[w]='教師指定「只需理解的詞」，嚴守僅需理解（聽辨／指認，不要求產出）。['+extraNote+']'
+   }else if(tLock&&modes35.slice(1).includes(tLock)){
+    depth[w]=tLock;depthSources[w]='teacher';depthReasons[w]='全課保留教師先前明確指定的深度「'+tLock+'」。['+extraNote+']'
+   }else if(lx.isProper&&!secGram.includes(w)){
+    depth[w]=modes35[3];depthSources[w]='system';depthReasons[w]='專名／文化背景詞，依原文交際任務達情境理解與辨識，保留產出時間給高遷移語塊。['+extraNote+']'
+   }else if(lx.isFunc){
+    let hasGramOrHost=secGram.includes(w)||hostProtected.size>0
+    depth[w]=hasGramOrHost?modes35[2]:modes35[3];depthSources[w]='system'
+    depthReasons[w]='功能詞結合本堂語塊整體教學'+(hasGramOrHost?'，搭配實詞句框進行引導式產出':'，於語塊中理解辨識，不孤立講解')+'。['+extraNote+']'
+   }else if(lx.isCoreAction||IDIOM_FORMULA_363.test(w)||PRONOUN_363.has(w)||secGram.includes(w)||wordFreq(w)>=2){
+    depth[w]=modes35[1];depthSources[w]='system'
+    depthReasons[w]='本堂語塊核心交際表達'+(secGram.includes(w)?'（具語法依賴）':wordFreq(w)>=2?'（課文高頻復現）':'（任務必備動詞／問答詞）')+'，建議核心產出。['+extraNote+']'
+   }else{
+    depth[w]=modes35[2];depthSources[w]='system'
+    depthReasons[w]='本堂語塊關鍵實詞／搭配詞，隨語塊句框進行引導式產出。['+extraNote+']'
+   }
+  }
+  for(let w of rev){
+   if(only.includes(w)){depth[w]=modes35[4];depthSources[w]='teacher';depthReasons[w]='教師指定理解詞，複習時僅做聽辨指認，不要求產出。'}
+   else{depth[w]=teaching?modes35[3]:modes35[2];depthSources[w]='system';depthReasons[w]=teaching?'前堂任務依賴複習詞，以情境喚起與快速辨識銜接本堂新授。':'複習堂核心活化詞彙，透過任務引導式產出確認保留度。'}
+  }
+  // Compute time allocation (10 slots summing to T, guaranteed non-negative integers, no NaN)
+  let hasProd=fresh.some(w=>depth[w]===modes35[1]||depth[w]===modes35[2])
+  let weights
+  if(teaching){
+   let warm=rev.length?2:1
+   weights=hasProd?[warm,4,2,2,1,1,read?3:0,gram?2:0,0,1]:[warm,6,0,0,0,2,read?3:0,gram?2:0,0,2]
+  }else{
+   weights=[rev.length?2:1,0,0,0,0,0,read?4:0,gram?3:0,5,2]
+  }
+  let wSum=weights.reduce((x,y)=>x+y,0)||1,times=weights.map(x=>Math.floor(T*x/wSum))
+  if(teaching&&times[1]===0)times[1]=1
+  if(times[9]===0&&T>=10)times[9]=1
+  let diffT=T-times.reduce((x,y)=>x+y,0)
+  let primarySlot=teaching?1:8
+  times[primarySlot]=Math.max(0,times[primarySlot]+diffT)
+  // Final safety normalization so sum === T and no negative/NaN values even for tiny T (e.g. T=1..5)
+  while(times.reduce((x,y)=>x+y,0)>T){
+   let idxMax=times.findIndex((v,k)=>v>0&&!(teaching&&k===1&&v===1))
+   if(idxMax<0)idxMax=times.findIndex(v=>v>0)
+   if(idxMax<0)break
+   times[idxMax]--
+  }
+  while(times.reduce((x,y)=>x+y,0)<T)times[primarySlot]++
+  // Use load35 for realistic load check; step down gently without crushing chunk-essential content words!
+  let vocabBudget=times.slice(1,6).reduce((x,y)=>x+y,0)+(rev.length?Math.max(0,times[0]-2):0)
+  let calcLoad=()=>{
+   let allW=[...fresh,...rev]
+   if(!allW.length)return {minutes:0}
+   return load35({...d,words:allW,only:allW.filter(w=>[modes35[3],modes35[4]].includes(depth[w])),phase:0})
+  }
+  let loadEst=calcLoad()
+  if(teaching&&loadEst.minutes>vocabBudget){
+   // Step 1: Soften unlocked non-top-core 核心產出 -> 引導式產出 (keeps communicative chunk output alive!)
+   let chunkCoreKeep=new Set()
+   for(let ch of sChunks){
+    let cands=ch.words.filter(w=>!only.includes(w)&&!lexInfo[w]?.isProper&&!lexInfo[w]?.isFunc)
+    cands.slice(0,2).forEach(w=>chunkCoreKeep.add(w))
+   }
+   for(let w of [...fresh].reverse()){
+    if(loadEst.minutes<=vocabBudget)break
+    if(depthSources[w]==='teacher'||only.includes(w)||chunkCoreKeep.has(w))continue
+    if(depth[w]===modes35[1]){depth[w]=modes35[2];depthReasons[w]+='（依 load35 課時負荷調整為句框引導式產出，維持語塊完整）';loadEst=calcLoad()}
+   }
+   // Step 2: Only if still severely overloaded (>1.45x budget), step down truly peripheral non-host non-core words
+   let maxFuncTier=fresh.some(w=>lexInfo[w]?.isFunc&&(depth[w]===modes35[1]||depth[w]===modes35[2]))
+   if(loadEst.minutes>vocabBudget*1.45){
+    for(let w of [...fresh].reverse()){
+     if(loadEst.minutes<=vocabBudget*1.2)break
+     if(depthSources[w]==='teacher'||only.includes(w)||chunkCoreKeep.has(w)||hostProtected.has(w)||lexInfo[w]?.isCoreAction||IDIOM_FORMULA_363.test(w))continue
+     if(maxFuncTier&&lexInfo[w]?.isContent&&wordFreq(w)>=1)continue
+     if(depth[w]===modes35[2]){depth[w]=modes35[3];depthReasons[w]+='（嚴重超載時將次要詞暫降為情境理解與辨識）';loadEst=calcLoad()}
+    }
+   }
+   hasProd=fresh.some(w=>depth[w]===modes35[1]||depth[w]===modes35[2])
+   if(!hasProd&&(times[2]+times[3]+times[4]>0)){times[1]+=times[2]+times[3]+times[4];times[2]=times[3]=times[4]=0}
+  }
+  let overloaded=teaching&&loadEst.minutes>vocabBudget
+  let altCandidates=fresh.filter(w=>depthSources[w]!=='teacher'&&!only.includes(w)&&!hostProtected.has(w)).slice(-Math.min(4,fresh.length))
+  let overloadAlt=overloaded
+   ?'超載警示（load35 估算 '+loadEst.minutes+' 分 ＞ 生詞可用 '+vocabBudget+' 分）：①保留語塊核心表達採引導式產出，將次要詞（'+(altCandidates.join('、')||'周邊詞')+'）改情境理解或延後；②以語塊配對檢核取代逐詞口說；③課前提供錄音預習。'
+   :'目前負荷於課時內（load35 估算 '+loadEst.minutes+' 分／可用 '+vocabBudget+' 分）；若實作延遲，可將「'+(altCandidates.slice(0,2).join('、')||'次要詞')+'」改指認檢核並縮減機械操練 2 分鐘。'
+  // Retrieve public teaching cards via publicSearch(cardsWebList, ...)
+  let cardQuery={
+   目標:[sChunks.map(c=>c.name).join(' '),primaryGenre.label,teaching?(i===0?'生詞 呈現 理解檢核':'生詞 互動 口說 資訊差'):'口說 互動 資訊差 雙人',gram?'語法':'',i===0&&pr.基本課堂指令?.includes('手勢')?'課堂指令':'',i>0&&pr.求助用語&&pr.求助用語!=='未確認'?'求助 確認':'',/混淆|尚未/.test((pr.聲調辨識||'')+(pr.韻母||''))?'聲調 韻母 語音':''].join(' '),
+   人數:d.people>=10?'多人分組':(d.people>=2?'雙人':'一對一'),
+   程度:d.cefr,
+   環境:[pr.沉浸環境,pr.國家地區,pr.上課形式].join(' '),
+   先備:[pr.拼音基礎,i===0?pr.基本課堂指令:'',i>0?pr.求助用語:''].join(' '),
+   全課時間:T<=50?'短課':String(T)
+  }
+  let matchedCards=publicSearch(cardsWebList,cardQuery).slice(0,3)
+  let cardNotes=matchedCards.map(c=>c.id+'（'+c.author+'｜限制：'+c.limit+'）')
+  // Individualized per-session pedagogical elements driven by THIS session's genre, speakers, chunks & lexemes
+  let chunkNames=sChunks.map(c=>c.name).join('、')||(teaching?'本堂詞群':(secGram?'語法與課文統整':'整課綜合複習'))
+  let theme='第 '+(i+1)+' 堂：'+(section.length?section.join('、')+'｜':'')+chunkNames+'（'+primaryGenre.label+'）'
+  let prodWords=fresh.filter(w=>depth[w]===modes35[1]||depth[w]===modes35[2])
+  let compWords=fresh.filter(w=>depth[w]===modes35[3]||depth[w]===modes35[4])
+  let outcomes=[]
+  if(teaching){
+   if(prodWords.length)outcomes.push('能在「'+chunkNames+'」語塊中說出並回應關鍵表達（'+prodWords.slice(0,5).join('、')+(prodWords.length>5?'等'+prodWords.length+'詞':'')+'）')
+   if(compWords.length)outcomes.push('能聽辨並換圖指認理解詞（'+compWords.slice(0,5).join('、')+'），不強迫產出')
+  }else if(rev.length){
+   outcomes.push('能綜合運用已學詞彙（'+rev.slice(0,6).join('、')+'）完成「'+primaryGenre.focus+'」任務與同伴互評')
+  }else{
+   outcomes.push('能依「'+primaryGenre.label+'」脈絡完成課文理解與語用回應')
+  }
+  if(read)outcomes.push('能依「'+(section.join('、')||'本文')+'」'+primaryGenre.focus+(sessionSpeakers.length?'（人物：'+sessionSpeakers.slice(0,4).join('、')+'）':'')+'理解核心訊息')
+  if(gPlan.length)outcomes.push('能就「'+gPlan.map(x=>x.point+'（'+x.depth+'）').join('、')+'」完成對應層次語用練習')
+  let goal=old?.plan?.本堂目標||outcomes.slice(0,2).join('；')
+  let isLowLit=/零識字|少量|未確認/.test(pr.漢字認讀||'')
+  let hasAbstract=fresh.some(w=>lexInfo[w]?.isAbstract)
+  let genreMedia={
+   dialogue:'以人物關係圖、輪次對話氣泡卡與實物道具呈現語塊；',
+   narrative:'以時間軸連續圖卡與因果箭頭卡串連情節；',
+   exposition:'以分類比較表、實例圖卡與特徵標示呈現概念；',
+   argument:'以正反立場卡、理由條列圖與關鍵證據摘錄引導對照；',
+   news:'以人事時地物事實卡與數據視覺圖卡協助快速抓重點；',
+   practical:'以真實生活表單／菜單／公告擷圖與任務清單引導操作；',
+   general:'依詞義選用情境圖、連續動作圖或資料卡呈現；'
+  }[primaryGenre.id]
+  let materials='【'+chunkNames+'｜'+primaryGenre.label+'】'+genreMedia+(isLowLit?'零／初識字階段先實物聲音後字音，依標音設定（'+(pr.投影片標音||'選擇性')+'）逐步揭示，不全用兩圖對照、禁止純文字頁。':'結合情境圖與關鍵句框逐步揭示，教師備註與學生畫面分離。')+(hasAbstract?'抽象詞以人物經歷對照情境呈現。':'')+(pr.漢字書寫?.includes('描紅')?' 課後附高頻字描紅單。':'')
+  let instrHint=pr.基本課堂指令?.includes('手勢')?'配手勢示範指令（W01原則：先手勢再撤動作）':'以簡短指令配示範'
+  let medHint=pr.媒介語&&pr.媒介語!=='未確認'?'；媒介語（'+pr.媒介語+(pr.自訂媒介語?'：'+pr.自訂媒介語:'')+'）僅釐清規則，主線維持華語':''
+  let helpHint=pr.求助用語&&!/不會|未確認/.test(pr.求助用語)?'；引導學生主動使用求助句':'；提供課堂求助句卡'
+  let modelingStyle={
+   dialogue:(sessionSpeakers.length?'由教師分飾「'+sessionSpeakers.slice(0,2).join('／')+'」示範本段「'+chunkNames+'」話輪互動，再邀學生接話完成第 2 輪':'教師以雙角色手偶／站位切換示範「'+chunkNames+'」問答話輪'),
+   narrative:'教師沿時間軸逐格口述「'+chunkNames+'」事件順序，停頓請學生預測因果接續',
+   exposition:'教師先展示兩組「'+chunkNames+'」實例分類對照，引導學生歸納關鍵特徵',
+   argument:'教師並排呈現「'+chunkNames+'」不同立場例句，示範如何抓主張與理由線索',
+   news:'教師領讀「'+chunkNames+'」核心事實句，先標出人物與關鍵數字再核對事件',
+   practical:'教師以真實生活任務情境操作「'+chunkNames+'」表單／點選步驟，示範一次即交由學生演練',
+   general:'教師以本堂「'+chunkNames+'」核心語塊示範完整語境句，確認理解後再逐步放手'
+  }[primaryGenre.id]
+  let modeling=modelingStyle+'；'+instrHint+medHint+helpHint+'。'
+  let ppl=+d.people||0
+  let groupCount=ppl>2?Math.max(2,Math.ceil(ppl/4)):1
+  let ageHint=/11|12|13|14|國中|青少年/.test(d.age||'')?'青少年（'+d.age+'）採計時任務卡與角色輪換':'依年齡（'+(d.age||'未指定')+'）調整輪替節奏'
+  let envHint=/非華語|非沉浸|母語/.test(pr.沉浸環境||'')?'非沉浸環境於課內最大化真實互動，課後附錄音自測':'結合日常接觸環境延伸任務'
+  let modeHint=pr.上課形式&&pr.上課形式!=='未確認'?pr.上課形式:'一般課室'
+  let previewHint=pr.預習==='已預習'?'先 2 分鐘抽查預習再聚焦產出':'預設零預習，由教師完整帶入'
+  let groupDesc=ppl<=1?'一對一教學（師生輪替互動與即時口頭回饋）':ppl===2?'雙人配對（1 組 2 人輪替互動，教師全程聽辨回饋）':(ppl+'人分 '+groupCount+' 組（每組約 '+Math.max(2,Math.round(ppl/groupCount))+' 人輪替，教師巡堂抽聽）')
+  let grouping=modeHint+' · '+groupDesc+'，'+ageHint+'；'+envHint+'；'+previewHint+'。'
+  let practiceByGenre={
+   dialogue:'雙人／小組分角色進行「'+chunkNames+'」情境對話輪替與資訊差提問',
+   narrative:'小組將打亂的情節圖卡依時序重組並接力重述「'+chunkNames+'」',
+   exposition:'小組將實例卡歸類並口頭說明「'+chunkNames+'」分類依據',
+   argument:'正反兩組依提示句框輪流說出「'+chunkNames+'」立場與一項理由',
+   news:'小組完成 5W 事實快問快答，核對「'+chunkNames+'」人物與數字訊息',
+   practical:'雙人模擬真實生活任務（點選／詢問／確認），依「'+chunkNames+'」完成任務卡',
+   general:'小組依「'+chunkNames+'」語塊任務卡兩兩輪替演練'
+  }[primaryGenre.id]
+  let studentPractice=teaching
+   ?(hasProd?'先全班聽辨指圖（含理解詞 '+(compWords.slice(0,3).join('、')||'無')+'），再進行'+practiceByGenre+'，教師巡迴抽聽並記錄表現。':'以換圖指認、動作回應與配對卡為主，不強迫口頭產出。')
+   :practiceByGenre+'，完成同伴互評表並交換角色。'
+  let phonetics=buildPhonetics363(pr,fresh.length?fresh:rev)
+  let check=(teaching
+   ?'【可觀察檢核｜'+primaryGenre.label+'】①理解詞（'+(compWords.slice(0,4).join('、')||'本堂詞')+'）：換新情境圖卡聽詞指認達 80% 正確；'+(hasProd?'②語塊產出（'+prodWords.slice(0,4).join('、')+'）：不看提示依「'+chunkNames+'」任務卡完成可理解回應，教師抽檢至少 1/3 學生。':'②全班以手勢／舉卡完成情境配對。')
+   :'【可觀察檢核｜'+primaryGenre.label+'】小組完成「'+primaryGenre.focus+'」互動任務並互評，教師以檢核表勾記可觀察表現。')+'（禁止以「懂了嗎」代替檢核）'
+  let remediation='【具體補救】若「'+chunkNames+'」聽辨混淆，縮小為二選一圖卡並放慢語速重播；若語塊產出卡頓，退回教師手勢＋句框提示（先齊說核心表達再單人回應）'+(matchedCards[0]?'；參考 '+matchedCards[0].id+'：'+matchedCards[0].fix:'')+'。'
+  let prevTopic=i===0?'課程起點（承接班級先備設定'+(learnedWords.length?'與已學詞 '+learnedWords.slice(0,4).join('、'):'')+'）':'承接第 '+i+' 堂「'+(packed.sessionChunks[i-1]?.map(c=>c.name).join('、')||'前堂任務')+'」'
+  let nextTopic=i===n-1?'整課收束與課後錄音／圖卡自測作業':'銜接第 '+(i+2)+' 堂「'+(packed.sessionChunks[i+1]?.map(c=>c.name).join('、')||'後續綜合應用')+'」'
+  let bridge='前接：'+prevTopic+' → 後續：'+nextTopic+'。'
+  let tip=[theme,modeling,grouping,phonetics,check,remediation,bridge].join(' ')
+  taughtBySession.push([...fresh])
+  taughtSoFar.push(...fresh)
+  let insufficient=[]
+  if(!matchedCards.length)insufficient.push('無直接命中公開教學卡')
+  if(fresh.some(w=>lexInfo[w]?.isUnknown))insufficient.push('含語境推估未知詞（無詞典實查，待教師確認）')
+  if(fresh.some(w=>lexInfo[w]?.polysemy))insufficient.push('含多義／多音候選詞（義項讀音待教師依原句確認）')
+  insufficient.push('公開教學卡為自編原則轉用（實測 0 筆），年齡／母語遷移與 TBCL 級別未即時核實，均列待查')
+  return {
+   theme,goal,outcomes,fresh,review:rev,reviewReason,reviewDeps,parts:section,depth,depthReasons,times,tip,
+   grammar:secGram,
+   grammarPlan:gPlan,
+   genres:sessionGenres,
+   speakers:sessionSpeakers,
+   lexemes:lexInfo,
+   masteryStates:['出現','已教','接觸','理解','獨立產出','熟練'],
+   tasks:[teaching?'生詞教學':(rev.length?'溝通活動':'課文與任務'),...(read?['課文教學']:[]),...(gram?['語法教學']:[]),'作業安排'],
+   groups:sChunks.map(c=>({name:c.name,section:c.section,words:c.words,why:c.why,functionNotes:c.functionNotes,collocations:c.collocations})),
+   splitReasons:sSplits,
+   materials,modeling,studentPractice,phonetics,grouping,check,remediation,bridge,overloadAlt,
+   loadEstimate:{minutes:loadEst.minutes,budget:vocabBudget,overloaded},
+   cardsUsed:matchedCards.map(c=>({id:c.id,tip:c.tip,check:c.check,fix:c.fix,limit:c.limit,author:c.author})),
+   source:'system',
+   provenance:{
+    countSource:lockSources[i],
+    lockedCount:locks[i],
+    depthSources,
+    cardIds:matchedCards.map(c=>c.id),
+    cardNotes,
+    insufficientEvidence:insufficient
+   }
+  }
+ })
+ let planObj={
+  version:'3.6.3',
+  disclaimer:'依教材與教學規則產生的規劃建議',
+  rows,words,activeWords,learnedWords,deferred,teacherDeferred,teacherDepths,only,T,brief,
+  rest:deferred.length,
+  locks,lockSources,ambiguityNotes,
+  speakers:allSpeakers,
+  groups36Summary,
+  notes:evidence36(d),
+  parts,review:reviewFocus,
+  source:'system'
+ }
+ window.__lastSmartPlan363=structuredClone(planObj)
+ return planObj
 }
 function validate(o,p){
- if(!Array.isArray(o)||o.length!==p.rows.length)fail('回覆堂數有誤，請依範本貼回。')
- let seen=new Set()
+ if(!Array.isArray(o)||o.length!==p.rows.length)fail('回覆堂數有誤（應為 '+p.rows.length+' 堂），請依範本貼回 JSON 陣列。')
+ let seenFresh=new Set(),seenReview=new Set(),seenDeferred=new Set(),learnedSet=new Set(p.learnedWords||[]),priorFresh=new Set()
+ let teacherDepths=p.teacherDepths||Object.create(null)
+ let teacherDeferredSet=new Set(p.teacherDeferred||[])
+ for(let [w,dv] of Object.entries(teacherDepths)){if(dv===modes35[5])teacherDeferredSet.add(w)}
+ let allowedDepths=modes35.slice(1)
  for(let [i,r] of o.entries()){
- if(!r||!Array.isArray(r.times)||!['goal','tip','grammar'].every(k=>typeof r[k]==='string'&&r[k].length<5000)||!r.goal.trim()||!['fresh','review','parts'].every(k=>Array.isArray(r[k])&&new Set(r[k]).size===r[k].length&&r[k].every(w=>(k==='parts'?p.parts:p.words).includes(w)))||!r.times?.every?.(v=>Number.isInteger(v)&&v>=0)||r.times.length!==10||r.times.reduce((x,y)=>x+y,0)!==p.T)fail('第 '+(i+1)+' 堂格式、教材或時間不符。')
- for(let w of r.fresh){if(seen.has(w)||p.review)fail('新授詞重複或不符複習設定。');seen.add(w)}
- for(let w of [...r.fresh,...r.review]){let m=r.depth?.[w];if(!modes35.slice(1).includes(m)||p.only.includes(w)&&m!==modes35[4]||r.review.includes(w)&&r.fresh.includes(w))fail('詞彙深度或理解詞限制不符。')}
- if(r.review.some(w=>!p.review&&!seen.has(w)))fail('複習詞必須先在前一堂教過。');if(r.fresh.length!==p.rows[i].fresh.length||r.fresh.length&&!r.times[1])fail('請保留每堂新授數量及呈現時間。')
- if(!r.fresh.length&&r.times.slice(1,6).some(Boolean))fail('無新授堂次請將時間分配給課文、語法、綜合活動或檢核。');r.tasks=[r.fresh.length?'生詞教學':'複習',...(r.times[6]?['課文教學']:[]),...(r.times[7]?['語法教學']:[]),'作業安排']
+  if(!r||typeof r!=='object'||Array.isArray(r))fail('第 '+(i+1)+' 堂必須為 JSON 物件。')
+  if(!['goal','tip','grammar'].every(k=>typeof r[k]==='string'&&r[k].length<8000)||!r.goal.trim())fail('第 '+(i+1)+' 堂缺少必填字串欄位 goal／tip／grammar。')
+  if(!['fresh','review','parts'].every(k=>Array.isArray(r[k])&&r[k].every(w=>typeof w==='string')&&new Set(r[k]).size===r[k].length&&r[k].every(w=>(k==='parts'?p.parts:p.words).includes(w))))fail('第 '+(i+1)+' 堂 fresh／review／parts 型別錯誤、重複或包含非本課詞彙／段落。')
+  if(r.deferred!==undefined){
+   if(!Array.isArray(r.deferred)||!r.deferred.every(w=>typeof w==='string'&&p.words.includes(w)))fail('第 '+(i+1)+' 堂 deferred 格式或詞彙不符。')
+   r.deferred.forEach(w=>seenDeferred.add(w))
+  }
+  if(!Array.isArray(r.times)||r.times.length!==10||!r.times.every(v=>Number.isInteger(v)&&v>=0)||r.times.reduce((x,y)=>x+y,0)!==p.T)fail('第 '+(i+1)+' 堂時間分配必須為 10 個非負整數且合計等於 '+p.T+' 分鐘。')
+  if(!r.depth||typeof r.depth!=='object'||Array.isArray(r.depth))fail('第 '+(i+1)+' 堂缺少 depth 物件。')
+  for(let w of r.fresh){
+   if(p.review)fail('目前為複習與活動模式，不可安排新授詞「'+w+'」。')
+   if(seenFresh.has(w))fail('新授詞「'+w+'」跨堂重複。')
+   if(learnedSet.has(w))fail('「'+w+'」為已學詞，只能放複習不可列為新授。')
+   if(teacherDeferredSet.has(w))fail('「'+w+'」為教師鎖定延後詞，不得出現在新授清單。')
+   seenFresh.add(w)
+  }
+  for(let w of r.review){
+   if(r.fresh.includes(w))fail('第 '+(i+1)+' 堂「'+w+'」同時出現在新授與複習。')
+   if(teacherDeferredSet.has(w))fail('「'+w+'」為教師鎖定延後詞，不得出現在複習清單。')
+   if(!p.review&&!priorFresh.has(w)&&!learnedSet.has(w))fail('第 '+(i+1)+' 堂複習詞「'+w+'」未在先前堂次教過，也非已學詞。')
+   seenReview.add(w)
+  }
+  for(let w of [...r.fresh,...r.review]){
+   let m=r.depth[w]
+   if(!allowedDepths.includes(m))fail('第 '+(i+1)+' 堂「'+w+'」深度「'+m+'」不在允許清單內。')
+   if(p.only.includes(w)&&m!==modes35[4])fail('第 '+(i+1)+' 堂「'+w+'」為教師指定僅需理解詞，禁止提升為「'+m+'」。')
+   // Lesson-wide teacher depth protection (holds even when AI moves a word across sessions; ignores system draft!)
+   let tVal=teacherDepths[w]
+   if(tVal&&m!==tVal)fail('第 '+(i+1)+' 堂「'+w+'」為教師全課鎖定深度「'+tVal+'」，跨堂移動亦不可變更為「'+m+'」。')
+   if(m===modes35[5])fail('第 '+(i+1)+' 堂「'+w+'」標記為延後教學，不得同時列於新授或複習。')
+  }
+  // ONLY enforce count lock when teacher explicitly locked that session! Unlocked sessions allow AI rearrangement!
+  if(p.locks&&p.locks[i]!==null&&r.fresh.length!==p.locks[i])fail('第 '+(i+1)+' 堂教師已明確鎖定新授 '+p.locks[i]+' 詞，不可改為 '+r.fresh.length+' 詞。')
+  if(r.fresh.length&&!r.times[1])fail('第 '+(i+1)+' 堂有新授詞，呈現時間（times[1]）不可為 0。')
+  if(!r.fresh.length&&r.times.slice(1,6).some(Boolean))fail('第 '+(i+1)+' 堂無新授詞，請將時間分配給暖身、課文、語法、綜合活動或檢核。')
+  r.tasks=Array.isArray(r.tasks)&&r.tasks.every(x=>typeof x==='string')&&r.tasks.length?r.tasks:[r.fresh.length?'生詞教學':'複習',...(r.times[6]?['課文教學']:[]),...(r.times[7]?['語法教學']:[]),'作業安排']
+  r.fresh.forEach(w=>priorFresh.add(w))
  }
+ // Reject any word simultaneously in deferred AND fresh/review across the whole lesson
+ for(let w of seenDeferred){
+  if(seenFresh.has(w)||seenReview.has(w))fail('「'+w+'」不得同時出現在延後（deferred）與新授／複習清單。')
+ }
+ // Verify completeness: no lesson word silently dropped (must be in fresh, learnedWords, or deferred)
+ if(!p.review){
+  let pDef=new Set(p.deferred||[])
+  let missing=p.activeWords.filter(w=>!seenFresh.has(w)&&!seenDeferred.has(w)&&!pDef.has(w))
+  if(missing.length)fail('漏詞拒絕：以下本課待新授詞未安排於任何堂次，亦未標記延後：'+missing.join('、'))
+ }
+}
+function diffPlans363(baseRows,newRows){
+ let out=[]
+ let baseMap=new Map(),newMap=new Map()
+ baseRows.forEach((r,i)=>r.fresh.forEach(w=>baseMap.set(w,i+1)))
+ newRows.forEach((r,i)=>r.fresh.forEach(w=>newMap.set(w,i+1)))
+ let moved=[]
+ for(let [w,from] of baseMap.entries()){let to=newMap.get(w);if(to&&to!==from)moved.push(w+'（第'+from+'堂→第'+to+'堂）')}
+ out.push('【詞彙移動】'+(moved.length?moved.join('、'):'無'))
+ for(let i=0;i<newRows.length;i++){
+  let b=baseRows[i]||{},r=newRows[i]||{},lines=[]
+  if((b.fresh?.length||0)!==(r.fresh?.length||0))lines.push('新授數量：'+(b.fresh?.length||0)+' → '+(r.fresh?.length||0)+' 詞')
+  if((b.parts||[]).join('、')!==(r.parts||[]).join('、'))lines.push('課文段落：'+((b.parts||[]).join('、')||'無')+' → '+((r.parts||[]).join('、')||'無'))
+  if((b.review||[]).join('、')!==(r.review||[]).join('、'))lines.push('複習詞：'+((b.review||[]).join('、')||'無')+' → '+((r.review||[]).join('、')||'無'))
+  let dCh=[]
+  for(let w of [...new Set([...(b.fresh||[]),...(r.fresh||[]),...(r.review||[])])]){
+   if(b.depth?.[w]&&r.depth?.[w]&&b.depth[w]!==r.depth[w])dCh.push(w+'：'+b.depth[w]+'→'+r.depth[w])
+  }
+  if(dCh.length)lines.push('深度調整：'+dCh.join('；'))
+  if((b.times||[]).join(',')!==(r.times||[]).join(',')){
+   let tDiff=namesS.map((k,j)=>(b.times?.[j]||0)!==(r.times?.[j]||0)?k+' '+(b.times?.[j]||0)+'→'+(r.times?.[j]||0)+'分':'').filter(Boolean)
+   if(tDiff.length)lines.push('時間變化：'+tDiff.join('、'))
+  }
+  if((b.tasks||[]).join('、')!==(r.tasks||[]).join('、'))lines.push('活動任務：'+((b.tasks||[]).join('、')||'無')+' → '+((r.tasks||[]).join('、')||'無'))
+  if(b.goal!==r.goal)lines.push('目標更新：'+r.goal)
+  let reasonTxt=Array.isArray(r.reasons)?r.reasons.join('；'):(r.reasons||r.bridge||'')
+  if(reasonTxt)lines.push('理由／銜接：'+reasonTxt)
+  if(lines.length)out.push('第 '+(i+1)+' 堂差異：\n  · '+lines.join('\n  · '))
+ }
+ return out.length>1?out.join('\n'):'與系統草案完全一致，無異動。'
+}
+function externalPrompt363(p){
+ let a=page35(),pr=a.profiles,d=get35()
+ let lockedDesc=p.locks.map((v,i)=>v!==null?('第'+(i+1)+'堂鎖定 '+v+' 詞（教師指定）'):('第'+(i+1)+'堂未鎖定（允許依語意與任務重排）')).join('；')
+ let teacherConstraints={
+  總堂數:p.rows.length,
+  每堂分鐘:p.T,
+  教師鎖定堂次詞數:p.locks,
+  教師指定僅需理解詞:p.only,
+  教師全課鎖定深度:p.teacherDepths||{},
+  教師延後詞_禁止排入新授或複習:p.teacherDeferred||[],
+  已學詞_僅可複習不可新授:p.learnedWords,
+  教師補充與歧義原文:[p.brief,...p.ambiguityNotes].filter(Boolean)
+ }
+ let classContext={
+  教材冊課:course(),
+  課名:val('topic'),
+  選取範圍:p.parts.length?p.parts:['自訂／全文'],
+  原文人物姓名_禁止更改:p.speakers,
+  班級資料:{人數:val('people'),年齡:val('age'),母語:val('language'),程度CEFR:val('cefr'),TBCL查核上限:val('tbcl'),已學詞:val('known')},
+  先備與教學環境:pr,
+  全課生詞:p.words,
+  目標語法:d.grammar
+ }
+ return [
+  '【Role｜專業角色】',
+  '你是臺灣華語教學與二語習得（SLA）顧問，熟悉《當代中文課程》、CEFR 教學設計與國教院 TBCL 分級查核規範。',
+  '',
+  '【Context｜本次教學設定】',
+  '1. 班級、先備與教材設定：'+JSON.stringify(classContext),
+  '2. 課文原文（不可改寫或更換人物姓名）：\n'+(val('text')||'（未提供課文）'),
+  '3. 教師明示限制（不可違反）：'+JSON.stringify(teacherConstraints)+'｜'+lockedDesc,
+  '4. 系統本機草案（僅供參考，依教材與教學規則產生，未鎖定堂次可重排）：\n'+JSON.stringify(p.rows.map(r=>({theme:r.theme,goal:r.goal,fresh:r.fresh,review:r.review,parts:r.parts,depth:r.depth,times:r.times,tip:r.tip,grammar:r.grammar,tasks:r.tasks,bridge:r.bridge,check:r.check,remediation:r.remediation}))),
+  '',
+  '【Task｜教學任務】',
+  '1. 先獨立分析課文段落、人物關係、原義搭配、語意詞群、功能詞語塊與班級先備，不盲從系統草案。',
+  '2. 在嚴格遵守「教師明示限制」的前提下，允許對未鎖定堂次重新安排新授分詞、詞群組合、活動節奏與深度（可排 0 新授之複習／綜合堂）。',
+  '3. 逐堂提供個別化的主題、可觀察成果、詞群與拆群理由、素材示範、學生操作、語音（僅依明示困難，不按國籍）、分組、可觀察檢核、補救、前後銜接與超載替代。',
+  '',
+  '【Restrictions｜製作規則】',
+  '- 禁止更改原文人物姓名（如 '+((p.speakers||[]).join('、')||'課文專名')+'），禁止虛構研究來源、網址或數據。',
+  '- 禁止超時：每堂 times（10 欄非負整數）合計必須嚴格等於 '+p.T+' 分鐘。',
+  '- 禁止假設學生已識字或會拼音；零起點圖像優先、先實物與聲音後字音，不全用兩圖對照，禁止純文字投影片，教師備註與學生畫面分離，保留全／單／多階段彈性。',
+  '- 禁止強迫「僅需理解」詞產出或提升深度；已學詞只放 review 不列 fresh；fresh 全課唯一不重複不遺漏不新增；review 僅能來自前堂已教或已學詞，不重計新授但計入時間。',
+  '- CEFR 教學設定與 TBCL 查核分開，不直接換算；詞義讀音與語法分查；原文與自編分離；新增例句、指令、題目、預期反應與答案皆須查核，超綱詞優先改已學詞；保留官方星號；無據一律標「待查」不捏造。',
+  '',
+  '【Format｜輸出格式】',
+  '只回傳一個合法 JSON 陣列（長度嚴格為 '+p.rows.length+'），不含多餘前後說明。每堂物件型別與允許值如下：',
+  '- goal: string（必填，本堂可觀察目標）',
+  '- fresh: string[]（必填，從全課生詞選取，跨堂唯一不重複不新增；已鎖定堂次須符合鎖定數）',
+  '- review: string[]（必填，僅限先前堂次 fresh 或已學詞，不可與本堂 fresh 重疊）',
+  '- parts: string[]（必填，允許值：'+JSON.stringify(p.parts)+'）',
+  '- depth: Record<string, string>（必填，涵蓋本堂 fresh 與 review 每詞；允許值限：'+JSON.stringify(modes35.slice(1))+'；教師指定理解詞須為「僅需理解」）',
+  '- times: number[10]（必填，10 個非負整數依序為 '+namesS.join('、')+'，總和嚴格等於 '+p.T+'；有新授時 times[1]>0；無新授時 times[1..5] 全為 0）',
+  '- tip: string（必填，具體教學、素材、語音、檢核與補救摘要）',
+  '- grammar: string（必填，本堂語法重點，無則空字串）',
+  '- tasks: string[]（必填，如 ["生詞教學","課文教學","作業安排"]）',
+  '- 選填擴充欄位：theme (string)、outcomes (string[])、reasons (string|string[])、groups (array)、bridge (string)、check (string)、remediation (string)、materials (string)、modeling (string)、studentPractice (string)、phonetics (string)、grouping (string)、overloadAlt (string)、reviewReason (string)、depthReasons (object)、deferred (string[])'
+ ].join('\n')
 }
 function planPrompt(r,i,p){
- return ['【Role｜專業角色】臺灣華語教學設計教師','【Context｜本次教學設定】',course(),'第 '+(i+1)+' 堂，'+p.T+' 分鐘',JSON.stringify({...page35().profiles,程度:val('cefr'),人數:val('people'),年齡:val('age'),母語:val('language'),TBCL上限:val('tbcl')}),val('text'),p.brief,'【Task｜教學任務】',r.goal,r.tip,'新授與深度 '+r.fresh.map(w=>w+'（'+r.depth[w]+'）').join('、'),'複習 '+r.review.map(w=>w+'（'+r.depth[w]+'）').join('、'),'課文 '+r.parts.join('、'),'語法 '+(r.grammar||'僅作背景'),r.times.map((v,j)=>v?namesS[j]+v+'分':'').filter(Boolean).join('、'),'【Restrictions｜製作規則】只做有安排時間的內容，轉場計入各段。僅需理解及情境辨識不要求跟讀或產出。延後詞僅留原文。'+visualGuide361(false),'【Format｜輸出格式】逐頁列時間、圖像、教師口述、學生反應、補救、課後作業及分段總計。核查新增詞彙與語法，列來源，未查證標待查。'].join('\n')
+ return [
+  '【Role｜專業角色】臺灣華語教學設計教師與二語習得實務顧問',
+  '【Context｜本次教學設定】',
+  course()+'｜第 '+(i+1)+' 堂，'+p.T+' 分鐘｜主題：'+(r.theme||r.goal),
+  JSON.stringify({...page35().profiles,程度CEFR:val('cefr'),TBCL上限:val('tbcl'),人數:val('people'),年齡:val('age'),母語:val('language'),已學詞:val('known')}),
+  '課文原文（不可改人物姓名）：\n'+val('text'),
+  '教師需求與備註：'+p.brief,
+  '【Task｜教學任務】',
+  '本堂目標：'+r.goal,
+  r.outcomes?.length?'可觀察成果：'+r.outcomes.join('；'):'',
+  r.groups?.length?'詞群與任務：'+r.groups.map(g=>g.name+'（'+g.words.join('、')+'）').join('；'):'',
+  '新授與深度：'+(r.fresh.map(w=>w+'（'+r.depth[w]+'）').join('、')||'無新授'),
+  '複習與深度：'+(r.review.map(w=>w+'（'+r.depth[w]+'）').join('、')||'無（'+(r.reviewReason||'無需複習')+'）'),
+  '課文段落：'+(r.parts.join('、')||'無'),
+  '語法重點：'+(r.grammar||'僅作背景'),
+  '時間配置：'+r.times.map((v,j)=>v?namesS[j]+v+'分':'').filter(Boolean).join('、'),
+  '示範與分組：'+(r.modeling||'')+' '+(r.grouping||''),
+  '語音安排：'+(r.phonetics||''),
+  '檢核與補救：'+(r.check||'')+' '+(r.remediation||''),
+  '前後銜接：'+(r.bridge||''),
+  '超載替代：'+(r.overloadAlt||''),
+  '【Restrictions｜製作規則】',
+  '只做有安排時間的內容，轉場計入各段。保留全／單／多階段設定。僅需理解及情境辨識不要求跟讀或產出，延後詞僅留原文。不改原文人物姓名。',
+  'CEFR 教學與 TBCL 查核分開不直接換算；詞義讀音與語法分查；原文與自編分離；新增例句、教師指令、題目、預期反應與答案皆須查核，超綱詞優先改用已學詞；保留官方星號；無據標待查不捏造。',
+  visualGuide361(false),
+  '【Format｜輸出格式】',
+  '逐頁列時間（含轉場）、學生畫面（圖像優先、非純文字、不全用兩圖）、教師備註（口述、操作、製圖指令與答案分離）、預期反應、可觀察檢核、補救、課後作業、分段總計與新增語料查核表（列來源與待查項）。'
+ ].filter(Boolean).join('\n')
 }
-
-function preview(p,externalMode=false){
+function preview(p,externalMode=false,diffText=''){
  let stamp=signature(),a=page35(),d=get35()
- box.innerHTML='<h3>'+esc(d.topic)+'　·　'+p.rows.length+' 堂</h3><span class="tag">'+(externalMode?'外部 AI 建議':'本機規劃建議')+'　／　尚未套用</span><p>每堂 '+p.T+' 分鐘 · 選取 '+p.words.length+' 詞 · 待安排 '+p.rest+' 詞。分鐘與深度為規劃假設，請核對特殊需求。勾選要採用的堂次，可直接修改目標與詞彙深度。</p><details><summary>教學條件與建議依據</summary><pre>'+esc(p.brief+'\n'+p.notes)+'</pre></details>'
+ window.__lastSmartPlan363=structuredClone(p)
+ let srcBadge=externalMode?'ai｜外部 AI 建議':'system｜本機規劃建議'
+ let lockSummary=p.locks.map((v,i)=>'第'+(i+1)+'堂'+(v!==null?'鎖定'+v+'詞(teacher)':'彈性(system)')).join(' · ')
+ box.innerHTML='<h3>'+esc(d.topic)+'　·　'+p.rows.length+' 堂</h3><span class="tag">'+esc(srcBadge)+'　／　尚未套用</span> <span class="tag">依教材與教學規則產生的規劃建議</span><p>每堂 '+p.T+' 分鐘 · 全課 '+p.words.length+' 詞（待新授 '+p.activeWords.length+' · 已學僅複習 '+p.learnedWords.length+' · 延後追蹤 '+p.deferred.length+'）。'+esc(lockSummary)+'。勾選要採用的堂次，可直接修改目標、詞彙深度與時間。</p>'+(p.ambiguityNotes?.length?'<p class="warn">'+esc(p.ambiguityNotes.join('｜'))+'</p>':'')+(diffText?'<details open id="diffPanelS"><summary>教師可讀差異比對（系統草案 vs AI 新版）</summary><pre>'+esc(diffText)+'</pre></details>':'')+'<details><summary>教學條件、依據來源與證據區分</summary><pre>'+esc(['【規劃聲明】'+p.disclaimer,'【教師指定】鎖定堂次：'+lockSummary+'；僅理解詞：'+(p.only.join('、')||'無')+'；已學詞：'+(p.learnedWords.join('、')||'無')+(p.brief?'；需求：'+p.brief:''),'【規則推估】groups36 語意群：'+(p.groups36Summary||[]).map(g=>g.name+'('+g.words.length+')').join('、')+'；load35 負荷估算已套用於每堂','【延後追蹤】'+(p.deferred.join('、')||'無'),'【本機診斷與卡片限制】'+p.notes].join('\n'))+'</pre></details>'
  const checks=[]
  for(let [i,r] of p.rows.entries()){
- let card=document.createElement('article'),depths=[...r.fresh,...r.review],m=load35({...d,words:depths,only:depths.filter(w=>[modes35[3],modes35[4]].includes(r.depth[w])),phase:0}).minutes
- let t=r.times.slice(1,6).reduce((a,b)=>a+b,0)
- card.innerHTML='<label><input type="checkbox" checked> 第 '+(i+1)+' 堂　<span class="tag">新授 '+r.fresh.length+' 詞 · 複習 '+r.review.length+' 詞</span> '+esc(r.parts.join('、'))+'</label><input aria-label="第'+(i+1)+'堂目標" value="'+esc(r.goal)+'"><p>'+esc(r.fresh.join('、')||'本堂無新授')+'</p><b>'+r.times.map((v,j)=>v?namesS[j]+' '+v+' 分':'').filter(Boolean).join('　')+'</b>'+(t&&m>t?'<p class="warn">完整生詞教學估計需 '+m+' 分鐘，已排 '+t+' 分鐘。建議減少產出詞或調整分堂。</p>':'')+'<p>'+esc(r.tip)+'</p><details><summary>調整詞彙深度、活動時間與教法</summary><div class="tiles"></div><hr><div class="tiles"></div><label>教學與檢核<textarea>'+esc(r.tip)+'</textarea></label><label>語法重點<input value="'+esc(r.grammar)+'"></label></details>'
- let fields=card.querySelectorAll('input');checks.push(fields[0]);fields[1].oninput=e=>r.goal=e.target.value;fields[2].oninput=e=>r.grammar=e.target.value;card.querySelector('textarea').oninput=e=>r.tip=e.target.value
- let [g,h]=card.querySelectorAll('.tiles')
- for(let w of depths){let l=document.createElement('label');l.innerHTML=esc(w)+'<select>'+modes35.slice(1).map(opt).join('')+'</select>';let sel=l.lastChild;sel.value=r.depth[w];sel.disabled=p.only.includes(w);sel.onchange=()=>r.depth[w]=sel.value;g.append(l)}
- namesS.forEach((k,j)=>{let l=document.createElement('label');l.innerHTML=k+'（分）<input type=number min=0 value="'+r.times[j]+'">';l.lastChild.oninput=e=>r.times[j]=+e.target.value;h.append(l)})
- box.append(card)
+  let card=document.createElement('article'),depths=[...r.fresh,...r.review],m=load35({...d,words:depths,only:depths.filter(w=>[modes35[3],modes35[4]].includes(r.depth[w])),phase:0}).minutes
+  let t=r.times.slice(1,6).reduce((a,b)=>a+b,0)+(r.review.length?Math.max(0,r.times[0]-2):0)
+  let srcTag=r.source==='ai'?'ai':(r.provenance?.countSource==='teacher'?'teacher鎖定數':'system')
+  let grpHtml=(r.groups||[]).map(g=>'<b>'+esc(g.name)+'</b>：'+esc(g.words.join('、'))).join(' ／ ')
+  card.innerHTML='<label><input type="checkbox" checked> 第 '+(i+1)+' 堂　<span class="tag">'+esc(srcTag)+'</span> <span class="tag">新授 '+r.fresh.length+' 詞 · 複習 '+r.review.length+' 詞</span> '+esc(r.parts.join('、'))+'</label><input aria-label="第'+(i+1)+'堂目標" value="'+esc(r.goal)+'"><p><b>主題與詞群：</b>'+esc(r.theme||'')+(grpHtml?'<br>'+grpHtml:'')+'</p><p><b>新授：</b>'+esc(r.fresh.join('、')||'本堂無新授')+(r.review.length?'<br><b>複習（不重計新授，計入時間）：</b>'+esc(r.review.join('、')):'<br><b>複習說明：</b>'+esc(r.reviewReason||'無前置複習'))+'</p><b>'+r.times.map((v,j)=>v?namesS[j]+' '+v+' 分':'').filter(Boolean).join('　')+'</b>'+(r.splitReasons?.length?'<p class="warn">'+esc(r.splitReasons.join('；'))+'</p>':'')+(t&&m>t?'<p class="warn">load35 估算約 '+m+' 分鐘，高於本堂生詞可用 '+t+' 分鐘。'+esc(r.overloadAlt||'')+'</p>':'')+'<p>'+esc(r.tip)+'</p><details><summary>展開本堂個別化細節、深度理由、時間與卡片依據</summary><p><b>素材：</b>'+esc(r.materials||'')+'<br><b>示範：</b>'+esc(r.modeling||'')+'<br><b>分組與學生操作：</b>'+esc((r.grouping||'')+' '+(r.studentPractice||''))+'<br><b>語音（僅依明示困難）：</b>'+esc(r.phonetics||'')+'<br><b>檢核與補救：</b>'+esc((r.check||'')+' '+(r.remediation||''))+'<br><b>前後銜接：</b>'+esc(r.bridge||'')+'<br><b>超載替代：</b>'+esc(r.overloadAlt||'')+'<br><b>卡片轉用／證據不足：</b>'+esc(((r.provenance?.cardNotes||[]).join('；')||'無直接命中卡片')+'｜'+((r.provenance?.insufficientEvidence||[]).join('；')))+'</p><div class="tiles"></div><hr><div class="tiles"></div><label>教學與檢核摘要<textarea>'+esc(r.tip)+'</textarea></label><label>語法重點<input value="'+esc(r.grammar)+'"></label></details>'
+  let fields=card.querySelectorAll('input');checks.push(fields[0]);fields[1].oninput=e=>r.goal=e.target.value;fields[2].oninput=e=>r.grammar=e.target.value;card.querySelector('textarea').oninput=e=>r.tip=e.target.value
+  let [g,h]=card.querySelectorAll('.tiles')
+  for(let w of depths){
+   let l=document.createElement('label'),wSrc=r.provenance?.depthSources?.[w]||(r.source==='ai'?'ai':'system'),wWhy=r.depthReasons?.[w]||''
+   l.innerHTML=esc(w)+' <small>['+esc(wSrc)+']</small><select>'+modes35.slice(1).map(opt).join('')+'</select>'+(wWhy?'<small>'+esc(wWhy)+'</small>':'')
+   let sel=l.querySelector('select');sel.value=r.depth[w];sel.disabled=p.only.includes(w);sel.onchange=()=>{r.depth[w]=sel.value;if(r.provenance?.depthSources)r.provenance.depthSources[w]='teacher';if(p.teacherDepths)p.teacherDepths[w]=sel.value};g.append(l)
+  }
+  namesS.forEach((k,j)=>{let l=document.createElement('label');l.innerHTML=k+'（分）<input type=number min=0 value="'+r.times[j]+'">';l.lastChild.oninput=e=>r.times[j]=+e.target.value;h.append(l)})
+  box.append(card)
  }
  let apply=btn36('採用勾選堂次並生成提示詞',safe(()=>{
- if(stamp!==signature())fail('教材或設定已變更，請重新規劃。')
- validate(p.rows,p)
- let ids=checks.flatMap((c,i)=>c.checked?[i]:[]);if(!ids.length)fail('請至少選擇一堂。')
- let first=ids[0],overlap=new Set(Object.entries(a.days).filter(([n])=>!ids.includes(+n-1)).flatMap(([,b])=>b.alloc?.fresh||[]))
- if(ids.some(i=>p.rows[i].fresh.some(w=>overlap.has(w))))fail('與保留堂次的新授詞重複，請調整勾選範圍。')
- saveDays35()
- if(ids.some(i=>{let b=a.days[i+1];return b?.alloc||b?.activities?.some(x=>x.ok||x.draft)||Object.keys(b?.depth||{}).length})&&!confirm('將更新勾選堂次的目標、分詞、深度和生詞活動。保留成果文字並標記待複核，可撤銷本次套用。'))return
- undo=structuredClone({days:a.days,no:a.no,total:a.total,smartInput:a.smartInput})
- for(let i of ids){
- let r=p.rows[i],b=a.days[i+1]??={depth:{},plan:{},results:{}}
- b.plan.本堂目標=r.goal;b.plan.後續安排=b.plan.後續安排||p.rows[i+1]?.goal||'完成課後作業'
- b.alloc={fresh:r.fresh,review:r.review,tasks:r.tasks,parts:r.parts,custom:[p.brief,r.tip,r.grammar].join(' ')}
- b.smartPlan=structuredClone(r);b.activities??=empty();b.activities.forEach(invalidate)
- for(let w of [...r.fresh,...r.review])Object.defineProperty(b.depth,w,{value:r.depth[w],enumerable:true,writable:true,configurable:true})
- let x=b.activities[0],md=(b.meta??={})[x.id]??={}
- let prod=r.fresh.filter(w=>r.depth[w].includes('產出')),pool=r.fresh.filter(w=>r.depth[w]!==modes35[5])
- md.rows=phases.slice(1).map((name,j)=>({id:uid(),n:j+1,on:r.times[j+1]>0,t:r.times[j+1],est:r.times[j+1],g:(!j?pool:prod).join('、')||'只做聽辨指認',r:r.goal,c:r.tip}))
- if(r.times[7])b.activities[1].time=r.times[7]
- x.phase=md.rows.find(y=>y.on)?.n||0;x.time=sum36(md.rows);x.manualTime=true
- }
- a.smartInput=input();a.total=Math.max(p.rows.length,...Object.keys(a.days).map(Number));a.no=String(first+1)
- function repaint(){items=structuredClone(day35().activities||empty());media=structuredClone(day35().resources||fresh());active35='';render();sync35(true);schedule36()}
- repaint();reset();body.classList.add('working')
- done.innerHTML='<h3>已採用 '+ids.length+' 堂 · 備課提示詞</h3><p>選一堂複製完整教學提示詞，或往下用各項工具生成教材，貼回後比較版本。</p>'
- for(let i of ids){let r=p.rows[i],el=document.createElement('details');el.innerHTML='<summary>第 '+(i+1)+' 堂　'+esc(r.goal)+'</summary><textarea rows="7" readonly></textarea>';let area=el.querySelector('textarea');area.value=planPrompt(r,i,p);el.append(btn36('複製本堂提示詞',()=>safeCopy361(area.value)),btn36('編輯本堂教材',()=>{switchDay35(String(i+1));showTools()}));done.append(el)}
- done.append(btn36('撤銷本次套用',()=>{if(a!==page35()||!undo||!confirm('還原套用前的堂次與教案？套用後的編修也會撤銷。'))return;Object.assign(a,undo);undo=null;repaint();done.textContent='已還原套用前的規劃。'}))
- done.scrollIntoView({block:'center'})
+  if(stamp!==signature())fail('教材或設定已變更，請重新規劃。')
+  validate(p.rows,p)
+  let ids=checks.flatMap((c,i)=>c.checked?[i]:[]);if(!ids.length)fail('請至少選擇一堂。')
+  let first=ids[0],keptDays=Object.entries(a.days).filter(([n])=>!ids.includes(+n-1))
+  let overlap=new Set(keptDays.flatMap(([,b])=>b.alloc?.fresh||[]))
+  if(ids.some(i=>p.rows[i].fresh.some(w=>overlap.has(w))))fail('部分採用拒絕：勾選堂次的新授詞與未勾選保留堂次重複，請調整勾選範圍或全選採用。')
+  // Check overall post-adoption legality: every adopted review word must exist in earlier sessions (kept or adopted) or learnedWords
+  let combinedTotal=Math.max(p.rows.length,...Object.keys(a.days).map(Number))
+  let combinedSeen=new Set(p.learnedWords||[])
+  for(let dayIdx=0;dayIdx<combinedTotal;dayIdx++){
+   let r=ids.includes(dayIdx)?p.rows[dayIdx]:a.days[dayIdx+1]?.alloc
+   if(!r)continue
+   let fList=r.fresh||[],rvList=r.review||[]
+   if(!p.review&&rvList.some(w=>!combinedSeen.has(w)&&!fList.includes(w))){
+    if(ids.includes(dayIdx))fail('部分採用拒絕：第 '+(dayIdx+1)+' 堂複習詞在合併後的保留堂次中尚未出現，請一併勾選前序堂次。')
+   }
+   fList.forEach(w=>combinedSeen.add(w))
+  }
+  saveDays35()
+  if(ids.some(i=>{let b=a.days[i+1];return b?.alloc||b?.activities?.some(x=>x.ok||x.draft)||Object.keys(b?.depth||{}).length})&&!confirm('將更新勾選堂次的目標、分詞、深度和生詞活動。保留成果文字並標記待複核，可撤銷本次套用。'))return
+  undo=structuredClone({days:a.days,no:a.no,total:a.total,smartInput:a.smartInput})
+  for(let i of ids){
+   let r=structuredClone(p.rows[i]),b=a.days[i+1]??={depth:{},plan:{},results:{}}
+   r.source='confirmed'
+   b.plan.本堂目標=r.goal;b.plan.後續安排=b.plan.後續安排||p.rows[i+1]?.goal||'完成課後作業'
+   b.alloc={fresh:r.fresh,review:r.review,tasks:r.tasks,parts:r.parts,deferred:p.deferred,custom:[p.brief,r.tip,r.grammar].join(' ')}
+   b.smartPlan=r;b.activities??=empty();b.activities.forEach(invalidate)
+   for(let w of [...r.fresh,...r.review])Object.defineProperty(b.depth,w,{value:r.depth[w],enumerable:true,writable:true,configurable:true})
+   let x=b.activities[0],md=(b.meta??={})[x.id]??={}
+   let prod=r.fresh.filter(w=>r.depth[w].includes('產出')),pool=r.fresh.filter(w=>r.depth[w]!==modes35[5])
+   md.rows=phases.slice(1).map((name,j)=>({id:uid(),n:j+1,on:r.times[j+1]>0,t:r.times[j+1],est:r.times[j+1],g:(!j?pool:prod).join('、')||'只做聽辨指認',r:r.goal,c:r.tip}))
+   if(r.times[7])b.activities[1].time=r.times[7]
+   x.phase=md.rows.find(y=>y.on)?.n||0;x.time=sum36(md.rows);x.manualTime=true
+  }
+  a.smartInput=input();a.total=Math.max(p.rows.length,...Object.keys(a.days).map(Number));a.no=String(first+1)
+  function repaint(){items=structuredClone(day35().activities||empty());media=structuredClone(day35().resources||fresh());active35='';render();sync35(true);schedule36()}
+  repaint();reset();body.classList.add('working')
+  done.innerHTML='<h3>已採用 '+ids.length+' 堂（confirmed） · 備課提示詞</h3><p>選一堂複製完整教學提示詞，或往下用各項工具生成教材，貼回後比較版本。</p>'
+  for(let i of ids){let r=p.rows[i],el=document.createElement('details');el.innerHTML='<summary>第 '+(i+1)+' 堂　'+esc(r.goal)+'</summary><textarea rows="7" readonly></textarea>';let area=el.querySelector('textarea');area.value=planPrompt(r,i,p);el.append(btn36('複製本堂提示詞',()=>safeCopy361(area.value)),btn36('編輯本堂教材',()=>{switchDay35(String(i+1));showTools()}));done.append(el)}
+  done.append(btn36('撤銷本次套用',()=>{if(a!==page35()||!undo||!confirm('還原套用前的堂次與教案？套用後的編修也會撤銷。'))return;Object.assign(a,undo);undo=null;repaint();done.textContent='已還原套用前的規劃。'}))
+  done.scrollIntoView({block:'center'})
  }));apply.className='primary';box.append(apply,btn36('重新規劃',()=>$('runS').click()),btn36('維持原設定',()=>{reset();showTools()}));box.scrollIntoView({block:'start'})
 }
 $('runS').onclick=safe(()=>preview(build()))
-$('genS').onclick=safe(()=>{let p=build();external={p,key:signature()};$('askS').value=['請以臺灣華語教師身分，依班級和課文修訂以下分堂草案，只回傳 JSON 陣列。保留每堂新授數、整課目標、課時及教師指定理解詞，不新增詞或重複新授。每堂 times 依序為 '+namesS.join('、')+'，合計 '+p.T+' 分。depth 限 '+modes35.slice(1).join('、')+'。tip 寫具體圖像、活動、語音、檢核與補救。',JSON.stringify({...page35().profiles,人數:val('people'),年齡:val('age'),母語:val('language'),程度:val('cefr'),指定理解:p.only}),p.brief,val('text'),JSON.stringify(p.rows)].join('\n')})
+$('genS').onclick=safe(()=>{let p=build();external={p,key:signature()};$('askS').value=externalPrompt363(p)})
 $('copyS').onclick=()=>{if(val('askS'))safeCopy361(val('askS'));else $('genS').click()}
-$('readS').onclick=safe(()=>{if(!external||external.key!==signature())fail('請依目前設定重新建立規劃提示詞。');let rows=JSON.parse(val('pasteS').replace(/^```(?:json)?|```$/gi,''));validate(rows,external.p);preview({...external.p,rows},true)})
+$('readS').onclick=safe(()=>{
+ if(!external||external.key!==signature())fail('請依目前設定重新建立規劃提示詞。')
+ let raw=val('pasteS').trim().replace(/^```(?:json)?\s*/i,'').replace(/\s*```$/,'')
+ let rows
+ try{rows=JSON.parse(raw)}catch{fail('貼回內容不是合法的 JSON 格式，請確認只貼回 JSON 陣列。')}
+ validate(rows,external.p)
+ rows.forEach((r,i)=>{
+  r.source='ai'
+  let base=external.p.rows[i]||{}
+  r.theme=r.theme||base.theme||('第 '+(i+1)+' 堂')
+  r.groups=Array.isArray(r.groups)?r.groups:base.groups
+  r.materials=r.materials||base.materials
+  r.modeling=r.modeling||base.modeling
+  r.studentPractice=r.studentPractice||base.studentPractice
+  r.phonetics=r.phonetics||base.phonetics
+  r.grouping=r.grouping||base.grouping
+  r.check=r.check||base.check
+  r.remediation=r.remediation||base.remediation
+  r.bridge=r.bridge||base.bridge
+  r.overloadAlt=r.overloadAlt||base.overloadAlt
+  r.reviewReason=r.reviewReason||base.reviewReason
+  r.provenance={...(base.provenance||{}),countSource:external.p.locks[i]!==null?'teacher':'ai',depthSources:Object.fromEntries([...r.fresh,...r.review].map(w=>[w,external.p.only.includes(w)?'teacher':'ai']))}
+ })
+ let diffText=diffPlans363(external.p.rows,rows)
+ preview({...external.p,rows,source:'ai'},true,diffText)
+})
 
 function comparePanel(){
  const draft=$('draft');if(!draft||$('proof'))return
