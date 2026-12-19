@@ -2,7 +2,7 @@
 <style>
 *{box-sizing:border-box}body{background:#f6f5ee;color:#183f39;margin:0;font:16px/1.7 system-ui}main{max-width:1150px;margin:auto;padding:22px}header,nav,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}h1{font: bold 28px serif;letter-spacing:3px}h2{margin:0 0 12px}p,summary{color:#506962;font-size:15px}summary{cursor:pointer}section,details{background:white;border:1px solid #dce1d9;border-radius:18px;padding:20px;margin:16px 0}nav{margin:20px 0}button,a{color:#195c50;font:inherit;cursor:pointer;border:1px solid #cad9cf;border-radius:10px;padding:8px 13px;background:white;text-decoration:none}a.active,button.primary,button:hover,a:hover{color:white;background:#195747}label{display:block;font-size:14px;font-weight:600;margin:7px 0}input,select,textarea{background:#fdfdf9;color:#213e39;width:100%;font:16px/1.55 system-ui;border:1px solid #c8d6d0;border-radius:8px;padding:9px;display:block;margin:4px 0}textarea{resize:vertical}input[type=checkbox]{display:inline;width:auto}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}.hero{background:#143f37;color:#fff;padding:26px;border-radius:18px}.hero small{color:#f4d08b;letter-spacing:3px}.hero h2{margin:5px 0}.hero p{color:#e2efe9}.hero a{display:inline-block;background:#f4dba5;color:#28463c}article{border-top:1px solid #dedfd8;padding:15px 0;overflow-wrap:anywhere}pre{white-space:pre-wrap;font:inherit;overflow-wrap:anywhere}#notice,#warning{color:#904820;background:#fff1d7;padding:8px;border-radius:8px}#notice:empty,#warning:empty{display:none}#notice{position:static}#review:not(:empty){margin:10px 0;color:#904820;background:#fff1d7;padding:8px;border-radius:8px}small{font-weight:600}details details{padding:10px}button:disabled{opacity:.5}@media print{header,nav,details,.hero,.row,#notice,button,#settings{display:none!important}body,section{background:white;color:black;border:0;padding:0}article{break-inside:avoid}main{padding:0}}
 .grid>*{min-width:0}main{overflow-wrap:anywhere}select,textarea,input{max-width:100%}</style>
-<main><dialog id="welcomeWeb" class="studioTour"><div id="home361"><small>多媒體與華語教學　 /　 期末作品　 ·　 V3.6.1</small><h1>華語備課室</h1><b>AI輔助華語教學設計與備課系統</b><p>從一句對話到一堂課。選教材、安排練習，再把投影片與工作單帶進教室。</p><button id="walk">3分鐘快速體驗　→</button><button id="gallery">直接查看教學成品　↗</button><button id="startWeb">開始建立自己的教案 · 選擇冊課</button><p><button id="openWeb">開啟既有專案</button> <button id="backWeb">返回工作區</button></p><small>免登入 · 範例可編修 · 不自動外送資料<br>內建《當代中文課程》 · 4 冊 57 課<br>課程指定教材，供《多媒體與華語教學》期末競賽使用。</small></div><div id="show361" hidden></div></dialog>
+<main>
 <dialog id="manual361"><h3>無法自動複製，請手動複製</h3><textarea readonly rows="10"></textarea><button onclick="this.previousElementSibling.select()">全選</button><button onclick="this.parentElement.close()">關閉</button></dialog>
 <style>
 #welcomeWeb.studioTour{box-sizing:border-box;width:94vw;max-width:650px;max-height:94dvh;background:#fffaf0;color:#173f33;padding:clamp(17px,4vw,38px);border:1px solid #b4904d;overflow-wrap:anywhere;line-height:1.65}
@@ -25,14 +25,14 @@
 #manual361{width:min(90vw,560px);border-radius:14px;border:1px solid tan}
 @media print{body.print361>*:not(#print361){display:none!important}body.print361{display:block!important;overflow:visible!important;background:white!important}#print361{display:block!important;white-space:pre-wrap;line-height:1.6;color:black;font-size:13pt}#print361 section{break-inside:avoid;margin-bottom:15px}#print361 section.slide{break-after:page;font-size:24pt}}
 </style>
-<style>#welcomeWeb{background:#fffcf2;color:#194837;max-width:min(580px,88vw);padding:clamp(15px,4vw,36px);border:1px solid #b89b59;border-radius:20px}#welcomeWeb::backdrop{background:#102d25bb}.choices{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.choices a{background:#194837;color:#fff6d9;text-decoration:none;padding:16px;border-radius:10px}.choices a:hover{background:#35684e}#welcomeWeb button{margin:4px 0}#welcomeWeb p{line-height:1.7;font-size:14px}</style><header><h1>華語備課室 V3.6.1 Web 候選版</h1><div class=row><button id=demo>體驗選單</button><button id=save>儲存專案</button><small>JSON 包含原文與草稿，請妥善保管</small><button onclick="$('file').click()">開啟專案</button><input hidden style="display:none" type=file id=file accept=".json"></div></header>
+<style>#welcomeWeb{background:#fffcf2;color:#194837;max-width:min(580px,88vw);padding:clamp(15px,4vw,36px);border:1px solid #b89b59;border-radius:20px}#welcomeWeb::backdrop{background:#102d25bb}.choices{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.choices a{background:#194837;color:#fff6d9;text-decoration:none;padding:16px;border-radius:10px}.choices a:hover{background:#35684e}#welcomeWeb button{margin:4px 0}#welcomeWeb p{line-height:1.7;font-size:14px}</style><header><h1>華語備課室 V3.6.1 Web</h1><div class=row><button id=save>儲存專案</button><small>JSON 包含原文與草稿，請妥善保管</small><button onclick="$('file').click()">開啟專案</button><input hidden style="display:none" type=file id=file accept=".json"></div></header>
 <details id=source361 open><summary>當代中文課程 · 教材來源與版本</summary>
 <a href="https://teaching-gbcp8gbarwxa5az7nmzbdz.streamlit.app/" target="_blank" rel="noopener noreferrer">教材來源｜華語教學簡報離線工作站</a>
 <details id="issues361" hidden><summary>教材異常提醒</summary><div style="white-space:pre-line"></div></details><p id=anchorPrivate></p><p id=stats361></p><span id=last361>《多媒體與華語教學》期末競賽 · 內建教材</span> <button id=sync361 hidden>重新同步教材</button>
 <p role=status id=status361></p><label>匯入有權使用的教材 JSON（僅在本機使用，專案匯出與暫存會包含教材，請勿公開）<input type=file id=file361 accept=".json"></label>
 <div id=changes361 hidden><details open><summary>查看更新差異</summary><pre id=diff361 style="max-height:15em;overflow:auto;white-space:pre-wrap"></pre></details><button id=use361>採用新版教材</button><button id=keep361>保留教師編修版本</button></div>
 <label>教材版本<select id=version361></select></label><button id=restore361>還原所選版本</button></details><div class=hero><small>LESSON STUDIO　／　備課專案</small><h2 id=title></h2><p id=stat></p><a href="#8">查看教案 →</a></div>
-<details id=settings open><summary>共用教學設定　·　修改後，已採用成果需重新審核</summary><div style="margin:12px 0">選課即帶入教材，可直接增刪。切換課次會暫存本頁的教材編修，儲存專案會包含已編修的各課、各範圍與草稿。切換後需重新審核。 <button type="button" id="restoreBook">還原目前範圍</button></div><div class=grid><label>教材<select id=series><option value="dd">當代中文課程</option><option disabled aria-disabled=true>其他教材（暫不開放）</option><option value="custom">自訂教材</option><option value="demo">原創示範教材</option></select><small id=seriesHint>本課程目前使用《原創示範與自填教材》</small></label><label>冊別<select id=volume><option>第一冊</option><option>第二冊</option></select></label></div><div id=review role=status></div><div id=fields class=grid></div><label>課文／真實素材<textarea rows=5 id=text></textarea></label><label>舊版備註（待分類）<textarea id=notes></textarea></label><p>離開前請儲存專案。JSON 含全部原文、候選、歷次回覆與成果，不含金鑰。</p></details><style>[hidden]{display:none!important}#custom34{background:white;padding:16px;border-radius:14px;overflow-wrap:anywhere}#custom34 *{min-width:0;max-width:100%}#custom34 pre{white-space:pre-wrap}#custom34 textarea{min-height:90px}#custom34 input[type=checkbox]{width:auto}#custom34 button{margin:4px 2px;min-height:40px}#custom34 .pair34{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px;border-top:1px solid #ccc;padding-block:12px}#err34{color:#983613;font-weight:bold} @media(max-width:680px){#custom34 .pair34,#custom34 .grid{grid-template-columns:1fr!important}}</style>
+<details id=settings open><summary>共用教學設定　·　修改後，已採用成果需重新審核</summary><div style="margin:12px 0">選課即帶入教材，可直接增刪。切換課次會暫存本頁的教材編修，儲存專案會包含已編修的各課、各範圍與草稿。切換後需重新審核。 <button type="button" id="restoreBook">還原目前範圍</button></div><div class=grid><label>教材<select id=series><option value="dd">當代中文課程</option><option disabled aria-disabled=true>其他教材（暫不開放）</option><option value="custom">自訂教材</option></select><small id=seriesHint>本課程目前使用《當代中文課程》</small></label><label>冊別<select id=volume><option>第一冊</option><option>第二冊</option></select></label></div><div id=review role=status></div><div id=fields class=grid></div><label>課文／真實素材<textarea rows=5 id=text></textarea></label><label>舊版備註（待分類）<textarea id=notes></textarea></label><p>離開前請儲存專案。JSON 含全部原文、候選、歷次回覆與成果，不含金鑰。</p></details><style>[hidden]{display:none!important}#custom34{background:white;padding:16px;border-radius:14px;overflow-wrap:anywhere}#custom34 *{min-width:0;max-width:100%}#custom34 pre{white-space:pre-wrap}#custom34 textarea{min-height:90px}#custom34 input[type=checkbox]{width:auto}#custom34 button{margin:4px 2px;min-height:40px}#custom34 .pair34{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px;border-top:1px solid #ccc;padding-block:12px}#err34{color:#983613;font-weight:bold} @media(max-width:680px){#custom34 .pair34,#custom34 .grid{grid-template-columns:1fr!important}}</style>
 <section id=custom34 hidden><h2>自訂教材</h2><label>本頁素材<select id=choose34></select></label><button id=new34>新增素材</button><div id=form34></div>
 <label><input type=checkbox id=continue34>從現稿續改（仍核對原文，預設從原文開始）</label>
 <p id=err34 role=alert></p><div id=req34></div><details><summary>分析與歷次回覆（僅供複核）</summary><pre id=log34></pre></details>
@@ -101,7 +101,7 @@
 }
 
 </script><script>
-const webParam=new URLSearchParams(location.search),demoWeb=webParam.get('try'),cardsWeb=Promise.resolve([{"id": "W01", "tags": ["課堂指令", "課堂用語", "零起點", "A1"], "tip": "先配手勢示範「請拿起筆」，再撤掉動作。", "check": "只聽口令能拿對物品", "fix": "縮至兩件物品重新示範", "limit": "只支持理解判斷，不證明會說。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W02", "tags": ["資訊差", "多人分組", "雙人", "口說", "家人"], "tip": "兩張家人圖各缺一種資料，不能互看。輪流問答補齊。", "check": "兩人都得向對方取資料", "fix": "先示範一輪問答", "limit": "改編自英語師訓，未驗證班級人數門檻。", "author": "British Council", "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/pub_Starter%20Teachers%20A%20methodology%20course%20for%20the%20classroom.pdf#page=39"}, {"id": "W03", "tags": ["生詞", "理解檢核", "呈現", "短課"], "tip": "先用圖帶出詞義，理解詞只請指圖。", "check": "換圖仍能選對", "fix": "用實物重做一次", "limit": "不能代替口說評量。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W04", "tags": ["語法", "練習", "A2"], "tip": "用兩個日常場景呈現句意差別，先選場景再換角色。", "check": "能將句子配對場景", "fix": "縮短示例，對照關鍵線索", "limit": "不表示句型級別已核實。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W05", "tags": ["求助", "非華語環境", "確認", "互動"], "tip": "把請求重說放進聽不清名字的對話。", "check": "能主動請對方再說一次", "fix": "提供求助句卡", "limit": "需先建立安全互動氣氛。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W06", "tags": ["聲調", "拼音", "語音", "聲母", "韻母"], "tip": "先聽再用手勢表示差別，再交換示範。", "check": "換說話者再辨認", "fix": "減少選項並重播", "limit": "視覺支持的延伸設計，無語音成效數據。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}]);
+const webParam=new URLSearchParams(location.search),demoWeb=null,cardsWeb=Promise.resolve([{"id": "W01", "tags": ["課堂指令", "課堂用語", "零起點", "A1"], "tip": "先配手勢示範「請拿起筆」，再撤掉動作。", "check": "只聽口令能拿對物品", "fix": "縮至兩件物品重新示範", "limit": "只支持理解判斷，不證明會說。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W02", "tags": ["資訊差", "多人分組", "雙人", "口說", "家人"], "tip": "兩張家人圖各缺一種資料，不能互看。輪流問答補齊。", "check": "兩人都得向對方取資料", "fix": "先示範一輪問答", "limit": "改編自英語師訓，未驗證班級人數門檻。", "author": "British Council", "url": "https://www.teachingenglish.org.uk/sites/teacheng/files/pub_Starter%20Teachers%20A%20methodology%20course%20for%20the%20classroom.pdf#page=39"}, {"id": "W03", "tags": ["生詞", "理解檢核", "呈現", "短課"], "tip": "先用圖帶出詞義，理解詞只請指圖。", "check": "換圖仍能選對", "fix": "用實物重做一次", "limit": "不能代替口說評量。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W04", "tags": ["語法", "練習", "A2"], "tip": "用兩個日常場景呈現句意差別，先選場景再換角色。", "check": "能將句子配對場景", "fix": "縮短示例，對照關鍵線索", "limit": "不表示句型級別已核實。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W05", "tags": ["求助", "非華語環境", "確認", "互動"], "tip": "把請求重說放進聽不清名字的對話。", "check": "能主動請對方再說一次", "fix": "提供求助句卡", "limit": "需先建立安全互動氣氛。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}, {"id": "W06", "tags": ["聲調", "拼音", "語音", "聲母", "韻母"], "tip": "先聽再用手勢表示差別，再交換示範。", "check": "換說話者再辨認", "fix": "減少選項並重播", "limit": "視覺支持的延伸設計，無語音成效數據。", "author": "ACTFL", "url": "https://www.actfl.org/news/use-of-the-target-language-in-the-classroom"}]);
 
 
 
@@ -326,7 +326,7 @@ ${d.phase?"":"逐詞或依相關詞群安排呈現、操練與檢核，再整合
 - 全部學生需讀、聽或使用的語料都需查：目標詞、解釋、例句、對話、題目、預期回應、參考答案與可照讀指導語；專業教師備註及圖片製作說明可用術語，不能混到學生頁。
 - 不以漢字等級或組成詞等級推定整詞級別；無獨立詞條則列組成詞／官方搭配依據。詞級與語法級別分列，也確認學生是否已學。詞條存在不代表該例句所有用法均符合分級。
 三、版面與活動
-- 每頁一個主要目的與視覺焦點。新詞原則上一頁一詞；複習、配對或整合活動可同頁多詞。初級漢字建議楷體、中高級可用黑體；漢字60–80pt作視覺主體，拼音28–36pt在對應詞上方或下方，詞性與解釋24–28pt。例句32–36pt，原則上每頁1–2句。這些是製作建議，依投影、畫面和學習需求調整，不宣稱官方標準。
+- 每頁一個主要目的與視覺焦點。新詞原則上一頁一詞；複習、配對或整合活動可同頁多詞。初級漢字建議楷體、中高級可用黑體；揭示漢字時可用60–80pt，拼音28–36pt在對應詞上方或下方，詞性與解釋24–28pt。例句32–36pt，原則上每頁1–2句。這些是製作建議，依投影、畫面和學習需求調整，不宣稱官方標準。
 - 拼音用可正確顯示聲調的字型；目標詞讀音正確，輕聲、多音詞依情境。標音範圍遵守本次設定，熟詞不機械重複標音。有限一致的色彩搭配加粗、標籤或底線，不只靠顏色傳意。
 - 字形、拼音、解釋、例句及素材按教學時機逐步揭示。詳細解釋、操作、偏誤、檢核標準和答案放教師備註，學生頁維持精簡。
 
@@ -342,7 +342,7 @@ B. 逐頁投影片：
 目標生詞／詞群：
 階段：${d.phase?phases[d.phase]:"按五段標記分列"}
 課內時間：列秒數
-【學生文字】實際顯示的生詞、拼音（依設定）、簡短解釋、例句、題目／任務。
+【學生畫面】以圖像呈現情境，必要時才揭示極短文字。
 【版面規格】本頁目的、主要視覺焦點、字型／字級、拼音範圍、色彩與其他標記、素材位置及逐步揭示順序。
 【引導素材】適用的圖片、人物對照、資料卡或影片構想與用法；無需素材時註明。
 【教師備註】可照讀指導語、預期反應、步驟、參考答案及偏誤提醒。
@@ -3710,7 +3710,8 @@ function zeroUI35(){
  let rounds=Math.max(0,+(zp.聽辨及發音回合??2)),count=Math.max(0,+(zp.學生人數??val('people'))),tasks=chosen.some(o=>/用語|求助/.test(o.名稱))?Math.max(0,+(zp.指令數??2))+Math.max(0,+(zp.求助用語數??1)):0
  let assess=Math.max(0,+(zp.檢核補救??5)),load=chosen.length?n+assess:0
  $('zeroBudget35').textContent='預估 '+load+' 分鐘（單元 '+n+'、另留檢核補救 '+(chosen.length?assess:0)+'）。課堂語句 '+tasks+' 項，'+count+' 人、'+rounds+' 回，若逐一檢核共 '+count*rounds+' 人次。'+(load>+(zp.全課分鐘||val('minutes'))?'建議分堂。先選指令、求助及一組聽辨。':'依檢核再決定進度。')
- $('zeroPrompt35').value=chosen.length?'【Role｜專業角色】華語入門教師\n【Context｜本次教學設定】'+z.path+' '+Object.entries(zp).map(p=>p.join('：')).join('、')+'，本堂'+(zp.全課分鐘||val('minutes'))+'分鐘 '+JSON.stringify(a.profiles)+'\n【Task｜教學任務】'+chosen.map(o=>Object.entries(o).map(([k,v])=>k+'：'+v).join('\n')).join('\n\n')+'\n【Restrictions｜製作規則】依各項先備及目標選擇步驟；不預考未教內容。超時留至後堂。\n【Format｜輸出格式】示範、學生反應、檢核標準與補救。':''
+ $('zeroPrompt35').value=chosen.length?'【Role｜專業角色】華語入門教師\n【Context｜本次教學設定】'+z.path+' '+Object.entries(zp).map(p=>p.join('：')).join('、')+'，本堂'+(zp.全課分鐘||val('minutes'))+'分鐘 '+JSON.stringify(a.profiles)+'\n【Task｜教學任務】'+chosen.map(o=>Object.entries(o).map(([k,v])=>k+'：'+v).join('\n')).join('\n\n')+'\n【Restrictions｜製作規則】依各項先備及目標選擇步驟；不預考未教內容。超時留至後堂。\n【Format｜輸出格式】示範、學生反應、檢核標準與補救。':'';
+ if(chosen.length)$('zeroPrompt35').value=$('zeroPrompt35').value.replace('【Format｜輸出格式】示範、學生反應、檢核標準與補救。',()=>visualGuide361(true)+'\n【Format｜輸出格式】依單元逐頁列出學生畫面、教師示範、反應、檢核與補救。')
  }
  panel.oninput=e=>{let t=e.target,i=+t.dataset.unit;if(t.id==='path35')z.path=t.value;else if(t.type==='checkbox')z.checked=t.checked?[...z.checked,i]:z.checked.filter(j=>j!==i);else if(t.dataset.k)z.list[i][t.dataset.k]=t.value;dirty34=true;show()}
  panel.onclick=e=>{let n=e.target.dataset.restore;if(n!=null){if(zero35[n])z.list[n]=structuredClone(zero35[n]);else{z.list.splice(+n,1);z.checked=z.checked.filter(j=>j!=n).map(j=>j>+n?j-1:j)}zeroUI35()}}
@@ -3810,6 +3811,7 @@ function shape35(i,raw){
  if(i===3)sections[3].push('比較課外語料、學生程度、已學及未學內容，列簡化與補教需要，不改原教學目標。')
  if(pin.includes('揭示'))sections[3].push('靜態輸出分頁揭示。')
  sections[3].push('標音政策：'+pin+'。詞典本調、語流變調和拼音書寫分列，地域差異不判錯。'+(batch?'分批生成，列進度與未完成項，總時間只計一次。':'一次生成。'),'延後詞僅保留原文。理解詞'+(d.only.length?'（'+d.only.join('、')+'）':'')+'不強迫跟讀、說寫、應用、參考答案或評量產出。每個重要步驟列檢核位置、目標、預期反應、成功標準與補救，可詞群共用。')
+ if([0,1,2].includes(+i))sections[3].push(visualGuide361(false))
  return headers.map((h,n)=>'【'+h+'】\n'+[...new Set(sections[n])].join('\n')).join('\n\n').replaceAll(mark,()=>text)
 }
 
@@ -5053,22 +5055,26 @@ btn36('歷史版本',()=>{
 }))
 db36.then(db=>{let req=db.transaction('projects').objectStore('projects').openCursor();req.onsuccess=()=>{let c=req.result;if(c){library36[c.key]??=c.value;c.continue()}else{classList36();$('classes36').add(new Option('選擇已暫存班級','',true,true),0)
 const last=Object.entries(library36).filter(([k,r])=>r.doc?.catalog361?.length&&!r.archive).sort((a,b)=>b[1].time-a[1].time)[0]
-if(last&&!demoWeb){let b=document.createElement('button');b.textContent='繼續上次備課';b.onclick=()=>{dlgWeb.close();loadClass36(...last)};$('home361').append(b)}}}}).catch(()=>saved36.textContent='本機儲存不可用，請另存 JSON')
+if(last&&!demoWeb){let b=document.createElement('button');b.textContent='繼續上次備課';b.onclick=()=>{loadClass36(...last)};$('save').before(b)}}}}).catch(()=>saved36.textContent='本機儲存不可用，請另存 JSON')
 
 
 setup({...book(0),lesson:0,cefr:'A1',tbcl:'2',minutes:50});items=empty();window.onhashchange=render;render()
-const dlgWeb=$('welcomeWeb');
-$('demo').onclick=()=>dlgWeb.showModal();
-$('backWeb').onclick=()=>dlgWeb.close();
-$('startWeb').onclick=()=>{dlgWeb.close();$('series').focus()};
-$('openWeb').onclick=()=>{dlgWeb.close();$('file').click()};
-if(!demoWeb&&!webParam.has('new')){openPrivate361();dlgWeb.showModal()}
-if(demoWeb==='story'){
-$('series').value='custom';$('series').dispatchEvent(new Event('change',{bubbles:true}));
-$('srcRaw').value="大家好，我叫周子晴，我是臺灣人，今年二十歲。我現在在臺南讀大學，平常很喜歡畫畫和喝烏龍茶。我家有四個人：爸爸、媽媽、弟弟和我。我爸爸是廚師，他做的炒飯非常好吃；我媽媽在書店工作，她每天都看很多書。我弟弟今年十七歲，是高中生，他最喜歡打籃球。每個週末，我們一家人常常一起去海邊散步，晚上回家一起吃晚餐。我們家雖然不大，但是每天都很溫暖、很開心。";$('srcRaw').dispatchEvent(new Event('input',{bubbles:true}));
-}else if(['prep','1','0'].includes(demoWeb)){
-$('lesson').value=demoWeb;$('lesson').dispatchEvent(new Event('change',{bubbles:true}))
+if(!webParam.has('new'))openPrivate361();
+function visualGuide361(z){
+return (z?'第零課依實際先備開始。尚未識字或拼讀時，學生首屏只呈現無字圖像或實物示範，不要求閱讀漢字或拼音。教語音先聽辨、用手勢或音高線回應，再示範口形。只有教到對應符號時才逐一揭示。':'正式課依所選課文、階段及先備能力設計。第一課與初學班先看情境、聽教師示範，再依程度及標音設定逐步揭示目標詞或短句。未學漢字或拼音時，不依靠閱讀完成任務。')+
+'每張教學投影片以能傳達意義的畫面為主，禁止純文字講義。指令用動作示範，代詞用說話者視角與手勢，動作用連續畫面，語法和禮貌用語用人物關係或前後情境。檢核可換圖讓學生指認或做動作。僅理解詞不要求說寫。每頁分列①學生所見的圖像與揭示順序（可完全無字）②教師口述、操作及預期反應③檢核與補救。能製作簡報時須實際嵌入圖片或繪製插圖。僅能輸出文字時，逐頁另附可直接製圖的指令，寫清人物、位置、視線、動作、關鍵差異與背景。製圖指令、圖像描述、答案和教學說明均留在教師備註，不得投影成學生文字或宣稱圖片已完成。'
 }
+
+
+
+
+
+
+
+
+
+
+
 if(webParam.has('new')){$('series').value='custom';$('series').dispatchEvent(new Event('change',{bubbles:true}))}
 ;function anomalies(rows) {
   const issues = [];
@@ -5178,100 +5184,100 @@ async function safeCopy361(value){
  if(!value.trim())return msg('請先填入內容')
  try{await navigator.clipboard.writeText(value);msg('已複製');return true}catch{manualCopy361(value);return false}
 }
-;(()=>{
-const originals=[{"title": "第零課：教室指令、求助與聲調拼音暖身", "group": "零起點／Pre-A1（初學臺灣華語之成人與青少年） · 教學設定，非官方定級", "goal": "學員能聽懂常用教室指令並以動作回應，能在聽不懂時說出三句基本求助語，並能辨識與唸出國語四聲及基礎漢語拼音音節。", "text": "【教室微對話】\n老師：大家好！請看黑板，請跟我唸：mā、má、mǎ、mà。\n學生：老師，對不起，請再說一次。\n老師：沒關係，請聽：mā、má、mǎ、mà。很好！請翻開講義。\n學生：老師，請問這個字怎麼唸？\n老師：這個唸「好」，hǎo，三聲。\n學生：謝謝老師，我懂了。", "words": ["你好", "老師", "謝謝", "對不起", "請問", "請再說一次", "我不懂", "好"], "listen": ["請看黑板", "請跟我唸", "請翻開講義", "請坐", "聽錄音", "一聲／二聲／三聲／四聲"], "grammar": "1. 禮貌請求「請＋動作」：請再說一次／請慢一點。\n2. 課堂提問「請問＋疑問句」：請問這個怎麼唸？\n3. 國語四聲調值：一聲高平(55)、二聲中升(35)、三聲低折(214，語流多唸半三聲21)、四聲高降(51)。", "materials": "四聲調值手勢海報、拼音聲韻卡（b/p/m/f與a/o/e/i/u）、教室指令圖卡、1-4聲舉牌卡、A/B聲調求助工作單、音檔播放設備。", "slides": [["呈現｜四聲調與求助金句", "mā 媽｜má 麻｜mǎ 馬｜mà 罵\n對不起，請再說一次。", "教師以手勢畫出四聲軌跡並導入求助語；教室指令僅做動作示範，不強迫學生說寫僅理解詞。"], ["操練｜聲調手勢與跟讀", "m + ā → mā　｜　m + ǎ → mǎ\n你好 nǐ hǎo", "雙唇閉合發 m，接 ā，合成 mā。改接 ǎ 再辨認。你好標本調，連說時前一個第三聲讀近第二聲。"], ["練習｜聽聲調舉數字牌", "聽音辨調：1 / 2 / 3 / 4\n聽不懂就說：對不起，我不懂。", "依序唸 mà、mā、má、mǎ，學生舉牌。看不清手勢時可請老師再說一次。"], ["應用｜教室求助任務", "A：請問，這個怎麼唸？\nB：這個唸 hǎo（三聲）。\nA：謝謝！", "兩人使用A/B資訊互補工作單，輪流當小老師與發問者，完成缺漏拼音與聲調核對。"], ["延伸｜臺灣生活第一句", "在臺灣便利商店：\n你好！謝謝！不好意思！", "連結臺灣在地互動，說明「不好意思」常作為微求助開場，鼓勵課後錄音自檢四聲。"]], "syntax": [["句型一｜請＋動詞（禮貌請求）", "請再說一次。\n請慢一點。", "強調「請」置於句首表禮貌；學生只需產出求助句，無須說寫教師指令詞。"], ["句型二｜請問，這個怎麼唸？", "老師，請問這個怎麼唸？\n請問「茶」怎麼唸？", "配合手指字卡提問，建立學生在課堂自主學習的生存句型。"], ["語音重點｜四聲手勢記憶法", "一聲 mā（平）｜二聲 má（升）\n三聲 mǎ（低）｜四聲 mà（降）", "先練單音節手勢對位，遇雙三聲（你好 nǐ hǎo 讀如 ní hǎo）採口語帶讀，暫不堆疊術語。"]], "plan": [[5, "暖身與教室指令建立", "教師微笑揮手說「你好，我是老師」，搭配明確手勢說「請坐」「請看黑板」「請聽」。", "80%以上學生依指令坐下、注視黑板並安靜聆聽；僅檢核動作理解，不要求跟唸指令詞。", "學生困惑時，教師放慢動作並邀請一名理解的學生示範帶動全班。"], [10, "呈現：四聲調與拼音核心", "展示四聲海報並用手勢帶唸 mā、má、mǎ、mà 與 b/p/m/f 組合，帶出「請問」「請再說一次」。", "學生能比出正確四聲手勢，並跟讀產出詞「你好、老師、謝謝、請問」。", "三聲易唸成二聲者，引導下巴微收、低音停頓半秒後再微揚。"], [10, "操練：聽辨四聲與指令反應", "口唸8組單音節讓學生舉1-4數字牌，穿插「請翻開講義」「聽錄音」檢核聽力。", "四聲聽辨正確率達75%以上，且能依口令翻頁而不必口說指令詞。", "混淆二聲與三聲時，並排對比 má（起點中直上）與 mǎ（起點低先沉）反覆聽辨三次。"], [12, "練習與應用：A/B聲調求助配對", "示範第一題，輪流唸自己的音節，另一人指答案。沒聽清就請對方再說一次。", "各指對兩題，聽不清時能說「請再說一次」。", "若學生偷看對方紙面，請於桌中立起書本當隔板並提供句型提示條。"], [8, "延伸：臺灣情境即時求助", "出示便利商店與捷運情境卡，教師刻意加快語速唸詞，引導學生立刻喊出求助句。", "學生能在3秒內自然說出「對不起，請再說一次」或「我不懂」。", "害羞不敢開口者，先兩人合唱求助句，再過渡為單人開口。"], [5, "收尾與課後任務說明", "以四聲手勢快速總結本課產出詞，說「請翻開講義最後一格」說明錄音作業。", "全班能以正確聲調齊聲說出「老師謝謝」並確認錄音繳交方式。", "將作業範例與四聲符號寫於白板供學生拍照對照。"]], "a": "聽同伴唸，指一指。聽不清就說「請再說一次」。\n你唸：① mā　③ mǎ\n你聽：② □ má □ mà　④ □ má □ mà", "b": "聽同伴唸，指一指。聽不清就說「請再說一次」。\n你聽：① □ mā □ mǎ　③ □ mā □ mǎ\n你唸：② mà　④ má", "key": "① mā　② mà　③ mǎ　④ má。先聽再指，交換核對。若混淆，先只對比兩個調，再換順序。", "home": "看著四張聲調卡，唸 mā、má、mǎ、mà，再練習請老師慢一點。"}, {"title": "第一課：初次見面——你好，我叫林家豪", "group": "A1 初級上（已具備基礎聲調與拼音能力） · 教學設定，非官方定級", "goal": "學員能在臺灣日常社交場合打招呼、自我介紹姓名與國籍職業，並正確運用「是／不是」、疑問詞問句及「嗎」字句認識新朋友。", "text": "【臺北華語交流會對話】\n安娜：你好！請問你叫什麼名字？\n家豪：你好，我姓林，叫林家豪。請問你呢？\n安娜：我叫安娜，很高興認識你。林先生，你是臺灣人嗎？\n家豪：對，我是臺灣人，我是工程師。安娜，你是哪國人？\n安娜：我是法國人，我在臺灣學華語。\n家豪：歡迎來臺灣！", "words": ["姓", "叫", "名字", "哪國人", "臺灣人", "學生", "工程師", "很高興認識你", "歡迎"], "listen": ["貴姓", "自我介紹", "交流會", "先生／小姐", "初次見面"], "grammar": "1. 判斷句「主語＋是／不是＋國籍或職業」：我是臺灣人。／我不是學生，我是工程師。\n2. 疑問詞原位問句：你叫什麼名字？／你是哪國人？\n3. 是非問句「陳述句＋嗎？」：你是臺灣人嗎？", "materials": "國旗與職業閃卡、交流會名牌貼紙、A/B來賓名單工作單、黑板句型磁條。", "slides": [["呈現｜交流會名片", "我姓林，叫林家豪。\n我是臺灣人，我是工程師。\n很高興認識你！", "用名片示意，工程師可用職業圖卡提示；「貴姓」「先生／小姐」等僅理解詞由教師口語帶出，不強迫學生說寫。"], ["操練｜姓名與國籍替換", "你叫什麼名字？→ 我叫＿＿。\n你是哪國人？→ 我是＿＿人。", "快節奏抽取國旗與職業卡（學生、工程師、老師），進行全班與雙人替換操練。"], ["練習｜「……嗎？」快問快答", "你是學生嗎？\n對，我是學生。／不是，我是工程師。", "教師故意舉錯誤配對卡提問，促使學生以「對／不是」做真實訊息修正。"], ["應用｜A/B來賓名單任務", "請問他叫什麼名字？\n他是哪國人？他是老師嗎？", "兩人分持A/B殘缺名單，以華語互問補齊4位與會來賓姓名、國籍與職業。"], ["延伸｜臺灣見面稱呼禮儀", "你好，我叫＿＿。\n很高興認識你！", "請同學選化名交換名片。教師示範稱謂，學生只需辨認。"]], "syntax": [["句型一｜主語＋是／不是＋名詞", "我是臺灣人。\n我不是老師，我是學生。", "提醒「是」無時態與人稱變化，否定為「不是」（bú shì 口語自然帶讀）。"], ["句型二｜疑問詞位置不倒裝", "你叫什麼名字？→ 我叫安娜。\n你是哪國人？→ 我是法國人。", "以色塊對齊「什麼／安娜」「哪國／法國」，幫助學生直覺掌握語序。"], ["句型三｜句尾加「嗎」變問句", "你是臺灣人嗎？\n你是工程師嗎？", "本課比較「你是學生嗎？」和「你是哪國人？」。依回答是確認或提供新資訊選句。"]], "plan": [[5, "暖身：名牌問候破冰", "教師佩戴名牌走近學生說「你好，我姓陳，很高興認識你」，邀請學生揮手回應。", "學生能聽懂問候並自然說出「你好」，快速進入交流會情境。", "若學生緊張無語，教師微笑放慢語速並以手勢提示「你好」。"], [10, "呈現：名片生詞與課文", "播放交流會簡報，逐一呈現姓名、國籍與職業生詞，並帶聽課文兩次。", "學生能正確唸出9個產出詞，並能回答主角國籍與職業。", "多音節國籍或職業（如工程師）卡頓時，拆成兩段帶讀再連讀。"], [10, "操練與練習：閃卡正反問答", "舉起國旗與職業卡提問「你是＿＿人嗎？」「你是哪國人？」，引導學生正反回答與提問。", "80%以上學生能正確切換「是／不是」，且未混用「哪」與「嗎」。", "出現「你是哪國人嗎」時，於白板劃掉「嗎」並對比兩句型重練兩次。"], [13, "應用：A/B來賓名單補完", "發放A/B工作單，兩人互問補齊4位來賓的姓名、國籍與職業。", "每組於時限內完整填妥對方缺漏之2位來賓全部欄位，全程使用華語。", "遇到國名生疏時，開放參考白板國名表並鼓勵使用「請再說一次」。"], [7, "延伸：真人走動換名片", "用虛構角色名牌和兩位同學互相介紹，最後說「很高興認識你」。", "每位學生皆能脫稿完成至少兩次自我介紹與提問互動。", "信心不足者第一輪可看關鍵詞小卡，第二輪收起小卡再練一次。"], [5, "收尾與作業說明", "請兩位學生介紹剛認識的角色，交代下次的名片任務。", "學生能以第三人稱正確轉述一位同學資料，確認學習成效。", "轉述忘詞時，教師指著「姓／國籍／職業」板書三欄即時提示。"]], "a": "【學生A工作單｜華語交流會名單】\n說明：你與B各有兩位來賓資料，請勿看B的紙。請輪流用「請問他叫什麼名字？」「他是哪國人？」「他是學生嗎？」問B並補完空白。\n已知資料：\n1號來賓：姓名 陳美玲｜國籍 臺灣人｜職業 老師\n3號來賓：姓名 佐藤健｜國籍 日本人｜職業 工程師\n請向B詢問：\n2號來賓：姓名 ______｜國籍 ______｜職業 ______\n4號來賓：姓名 ______｜國籍 ______｜職業 ______", "b": "【學生B工作單｜華語交流會名單】\n說明：你與A各有兩位來賓資料，請勿看A的紙。請輪流用「請問他叫什麼名字？」「他是哪國人？」「他是學生嗎？」問A並補完空白。\n已知資料：\n2號來賓：姓名 安娜｜國籍 法國人｜職業 學生\n4號來賓：姓名 大衛｜國籍 美國人｜職業 工程師\n請向A詢問：\n1號來賓：姓名 ______｜國籍 ______｜職業 ______\n3號來賓：姓名 ______｜國籍 ______｜職業 ______", "key": "【教師答案】1號：陳美玲／臺灣人／老師｜2號：安娜／法國人／學生｜3號：佐藤健／日本人／工程師｜4號：大衛／美國人／工程師。檢核重點：疑問詞與「嗎」未混用；「貴姓／先生／小姐」等僅理解詞不考拼寫。", "home": "選虛構人物，以三句話介紹姓名、國家與職業。下堂請同伴猜是哪一張名片。"}, {"title": "第二課：介紹我的家人——我家有五個人", "group": "A1 初級上（已習得自我介紹與「是」字句） · 教學設定，非官方定級", "goal": "學員能以「我家有幾個人」介紹家庭成員稱謂，正確使用「有／沒有」、量詞「個」（含「兩個」）與副詞「都」，並以照片或家譜圖介紹家人。", "text": "【看家庭照片】\n美玲：大衛，這張照片好溫馨！你家有幾個人？\n大衛：我家有五個人：爸爸、媽媽、一個姊姊、一個弟弟和我。\n美玲：你沒有哥哥嗎？\n大衛：沒有，我只有一個姊姊和一個弟弟。他們都很喜歡喝臺灣珍珠奶茶。\n美玲：你姊姊也在臺灣嗎？\n大衛：對，她在臺中教英文，我弟弟在美國念大學。", "words": ["家", "爸爸", "媽媽", "哥哥", "姊姊", "弟弟", "妹妹", "有", "沒有", "都", "幾"], "listen": ["溫馨", "照片", "量詞", "獨生子／獨生女", "教英文", "念大學"], "grammar": "1. 擁有與存在「我家有＋數量＋個人」／否定一律用「沒有」（不可說「不有」）。\n2. 疑問詞「幾」詢問預期較小的數量：你家有幾個人？／你有幾個哥哥？\n3. 全稱副詞「都」置於複數主語之後、動詞或「很」之前：他們都很喜歡臺灣。", "materials": "家庭樹海報、親屬稱謂圖卡、「兩個／沒有」提示卡、A/B臺灣家庭樹工作單、便條紙。", "slides": [["呈現｜大衛的家庭照片", "我家有五個人：\n爸爸、媽媽、姊姊、弟弟和我。", "以家庭樹圖導入稱謂；「溫馨」「獨生子」「念大學」僅作情境理解，不要求學生口說或書寫。"], ["操練｜有、沒有與「兩個」", "你有哥哥嗎？→ 我沒有哥哥。\n我有兩個姊姊。（不說二個）", "對比「有／沒有」與「兩個／二個」，快速帶讀手足數量短語。"], ["練習｜副詞「都」的位置", "爸爸、媽媽都在臺北。\n他們都很喜歡喝珍珠奶茶。", "透過對錯句判斷，建立「主語＋都＋動詞／很＋形容詞」語感。"], ["應用｜A/B臺灣家庭樹拼圖", "你家有幾個人？你有幾個哥哥？\n他們都在哪裡？", "學生持A/B殘缺家庭樹互問，補全林家與陳家的成員人數、手足及居住城市。"], ["延伸｜我的家庭小簡圖", "這是我家，我家有＿＿個人。\n他們都＿＿。", "學生用手機照片或30秒手繪簡圖分組介紹家人，並回應同學一題提問。"]], "syntax": [["句型一｜有／沒有", "我家有五個人。\n我沒有妹妹。", "特別標記不可說「不有」，且「沒有」後通常直接接名詞不加數量。"], ["句型二｜幾＋個＋名詞（與「兩個」）", "你家有幾個人？\n我有兩個哥哥。", "以「個」為核心量詞，強調數字2搭配量詞必用「兩」。"], ["句型三｜複數主語＋都＋動詞／很＋形容詞", "我們都是學生。\n他們都在高雄。", "提醒「都」不可置於句首，必須放在複數主語後方。"]], "plan": [[5, "暖身：猜猜老師家有幾個人", "教師出示手繪家庭簡圖，讓學生猜人數並自然帶出「家、爸爸、媽媽」。", "學生能說出數字並聽懂「這是我家」，建立分享動機。", "若數字1-10不熟，先以手指快數1到5暖身30秒。"], [10, "呈現：親屬稱謂與「有／沒有」", "以家庭樹簡報教授哥哥、姊姊、弟弟、妹妹，示範「有／沒有」與「兩個」。", "學生能正確辨識並唸出11個產出詞，不混淆兄姊與弟妹。", "以人物高低圖示區分哥哥姊姊（較高）與弟弟妹妹（較矮）。"], [10, "操練與練習：「幾」與「都」句型", "兩人抽家庭卡進行「你家有幾個人？」「你有沒有……？」問答，並用「都」說一句共同點。", "80%以上學生能正確說出「沒有」「兩個」，且「都」位置無誤。", "遇「不有」或「二個」偏誤時，即時出示紅綠對比卡引導自修。"], [13, "應用：A/B家庭樹資訊互補", "發放A/B工作單，兩人互問補齊林家與陳家的人數、手足與居住城市。", "雙方於時限內填完所有缺漏欄位，並能以一句含「都」的話總結陳家居住地。", "若學生一次問太多卡詞，指示依「人數→手足→城市」三步逐格提問。"], [7, "延伸：手繪全家福小組分享", "請學生在便條紙畫30秒簡圖，三人一組輪流介紹家人並互問一題。", "每位學生至少說出3個完整句（人數、成員及一句含「沒有」或「都」）。", "不願談及真實家庭者，提供虛擬角色家庭卡替代口說練習。"], [5, "收尾與作業說明", "請兩位同學轉述剛聽到的組員家庭資訊，總結易錯點並交代作業。", "能正確回答教師最後三題關於「沒有、兩個、都」的快問快答。", "將「沒有／兩個／他們都」三組例句留於白板供拍照複習。"]], "a": "【學生A工作單｜臺灣家庭樹拼圖】\n說明：你掌握「林家」資料，B掌握「陳家」資料（勿互看紙張）。請用「陳家有幾個人？」「陳家有幾個哥哥？」「他們都在哪裡？」補完陳家表格。\n已知——林家：共4人｜成員：爸爸、媽媽、一個妹妹和我｜城市：爸爸媽媽在臺南，妹妹和我在臺北。\n請向B詢問——陳家：共__人｜成員：爸爸、媽媽、__個哥哥、__個姊姊和我｜城市：他們都在______。", "b": "【學生B工作單｜臺灣家庭樹拼圖】\n說明：你掌握「陳家」資料，A掌握「林家」資料（勿互看紙張）。請用「林家有幾個人？」「林家有妹妹嗎？」「他們在哪裡？」補完林家表格。\n已知——陳家：共6人｜成員：爸爸、媽媽、兩個哥哥、一個姊姊和我｜城市：他們都在高雄。\n請向A詢問——林家：共__人｜成員：爸爸、媽媽、__個妹妹和我｜城市：爸爸媽媽在______，妹妹和我在______。", "key": "【教師答案】林家：共4人（爸爸、媽媽、1個妹妹、我）；爸爸媽媽在臺南，妹妹和我在臺北。陳家：共6人（爸爸、媽媽、2個哥哥、1個姊姊、我）；他們都在高雄。檢核重點：「兩個哥哥」不可作「二個」；僅理解詞（溫馨、獨生子、念大學）不要求說寫。", "home": "畫一張虛構家庭圖，介紹成員，再用「都」說出一個共同點。"}, {"title": "新聞A2專題：臺南安平「海風漂書站」三個月借出逾千本書", "group": "A2 閱讀班 · 已練習時間、地點及數字 · 教學設定，非官方定級", "goal": "學員能讀懂A2改寫版臺灣地方新聞，擷取地點、時間、數字與因果重點，能運用「因為……所以……」與「而且」口頭轉述，並理解新聞改寫須忠於原始事實。", "text": "【虛構新聞｜原文】\n今年四月一日，臺南安平海邊公園的「海風漂書站」正式啟用。十二位退休志工輪班整理二手書，書站全天向居民和遊客免費開放，免辦借書證，還書不限期。至六月底，三個月共借出一千二百四十本書，以圖畫書及旅遊書最受歡迎。\n\n【A2 教學改寫】\n今年四月一日，臺南安平的海邊公園開了一個小書站，叫「海風漂書站」。十二位退休志工輪流整理二手書。書站每天開二十四小時。居民和遊客都可以免費借書，不用借書證，想什麼時候還都可以。到六月底，三個月一共借出了一千兩百四十本書。圖畫書和旅遊書最受歡迎。\n\n【調整與核對】\n把「啟用」換成「開了」，將借閱規則拆成短句。「全天」即二十四小時。地點、站名、四月一日至六月底、十二位志工、借出 1,240 本及兩類熱門書均保留。未推論借閱原因。", "words": ["新聞", "公園", "志工", "二手書", "免費", "居民", "遊客", "受歡迎", "因為……所以……", "而且"], "listen": ["太陽能供電", "漂書站", "信任制度", "流通量", "親子共讀", "退休"], "grammar": "1. 因果複句「因為……，所以……」：因為借書不用錢，所以我想去。（個人意見）\n2. 遞進連接「……，而且……」：這個書站免費，而且二十四小時開放。\n3. 階段成果表達「到……為止，已經……了」：到六月底為止，已經有一千兩百四十本書被借走了。", "materials": "原創新聞原文與A2改寫對照講義、事實核對四問表、A/B記者核稿工作單、臺灣地圖（標出臺南安平）。", "slides": [["呈現｜海邊的免費書櫃", "臺南安平的海邊公園\n12位志工｜免費二手書｜三個月1,240本", "先讀短文。書站何時開？幾位志工？三個月借出幾本？學生指向原句。"], ["操練｜新聞核心生詞對比", "居民 vs. 遊客｜免費二手書\n圖畫書和旅遊書最受歡迎", "配合圖片區辨「居民／遊客」，練習用「最受歡迎」搭配不同書籍種類朗讀。"], ["練習｜因果與遞進造句", "書站免費，而且全天開放。\n你想去嗎？為什麼？", "發放原因與結果詞卡，學生配對後以「因為……而且……所以……」說出完整句。"], ["應用｜小小記者事實核對", "A問：有幾位志工？借出幾本書？\nB答：有十二位志工，到六月底借出1,240本。", "進行A/B記者核稿任務，兩人互問補齊新聞細節並找出各自草稿中的1處錯誤資訊。"], ["延伸｜我們的社區書站提案", "因為大家喜歡看＿＿書，而且＿＿，\n所以我想在＿＿放一個免費書站。", "三人小組構思校園或家鄉的免費書站，運用本課兩個句型發表30秒口頭提案。"]], "syntax": [["句型一｜因為A，所以B", "我想去，因為借書不用錢。\n因為借書不用錢，所以我想去。", "提醒華語常成對使用「因為……所以……」，避免母語負遷移而漏詞。"], ["句型二｜A，而且B（遞進）", "書站免費，而且二十四小時開放。\n二手書很便宜，而且很環保。", "強調「而且」連接兩個同方向的事實或優點，不可接轉折相反意思。"], ["閱讀策略｜新聞事實核對四問", "哪裡（地點）？何時（時間）？\n誰與多少（人物數字）？為什麼（因果）？", "引導學習者比對改寫文與原始事實，建立檢核日期、數字與主體的習慣。"]], "plan": [[5, "暖身：三線索預測新聞", "於臺灣地圖指出臺南安平，展示「免費、海邊公園、1,240」三詞請學生猜測新聞主題。", "學生能說出至少兩項合理猜想（如書店、圖書館或借書活動）。", "若學生不知如何開口，出示公園涼亭書櫃插圖作為視覺提示。"], [10, "呈現：A2課文聽讀與詞彙分層", "學生先讀短文找大意，再圈出開站日、志工人數與借書量，說明二手書是別人用過的書。", "80%以上學生能回答新聞主旨，且不被僅理解詞中斷閱讀。", "對閱讀速度較慢者，將文章切為「開站、規則、成果」三小段逐段共讀。"], [10, "操練與練習：事實檢核與複句", "引導學生填寫「地點、時間、數字、規則」事實表，再練習用「因為……所以……」「而且」說出兩句新聞重點。", "學生正確擷取全部4組事實，並產出至少2句無語法錯誤之因果或遞進句。", "若誤將相反語意接於「而且」後，立即用「好吃而且便宜」對比「好吃但是貴」澄清。"], [13, "應用：A/B記者核稿找錯", "發放A/B工作單，兩人分飾編輯與記者，透過華語提問補齊空白並揪出各自稿件中的1處錯誤事實。", "每組能正確補全缺漏數據並指出「15位志工」與「七月底」兩處錯誤。", "若學生漏看錯誤項，教師提示「請互相核對志工人數和統計月份」。"], [7, "延伸：設計我們的社區書站", "三人一組設計校園或社區免費書站，以「因為……而且……所以……」輪流進行30秒提案。", "每組完成包含地點、書籍類型與理由的簡短口頭報告。", "提供「我想在＿＿設書站，因為＿＿，而且＿＿，所以＿＿」句型卡支援較弱組別。"], [5, "收尾與事實核對總結", "比對兩版的日期、人數與借出量，區分原文事實和自己的意見。", "學生能口頭舉出兩項改寫前後完全一致的核心事實（如12位志工、1,240本書）。", "若學生詢問「流通量」等原文詞，僅口頭釋義「借走多少本」，不列入評量。"]], "a": "【學生A工作單｜安平海風漂書站核稿單】\n說明：你是編輯A，手上有部分新聞草稿（含1處錯誤），請詢問外勤記者B補全空白並核對星號項目（勿互看紙張）。\n1. 地點：臺南安平的海邊公園\n2. 開始時間：今年____月\n3. 志工人數：12位志工\n4. 開放規則：____小時開放、免費、不用借書證\n5. 統計結果：*到七月底共借出1,240本書*（請向B核對月份是否正確）\n6. 最受歡迎書籍：______和______", "b": "【學生B工作單｜安平海風漂書站核稿單】\n說明：你是外勤記者B，手上有現場筆記（含1處錯誤），請回答A的問題，並向A補全空白與核對星號項目（勿互看紙張）。\n1. 地點：______的海邊公園\n2. 開始時間：今年四月\n3. 志工人數：*15位志工*（請向A核對人數是否正確）\n4. 開放規則：二十四小時開放、____、不用借書證\n5. 統計結果：到六月底共借出______本書\n6. 最受歡迎書籍：圖畫書和旅遊書", "key": "【教師答案】1. 臺南安平海邊公園｜2. 今年四月｜3. 12位退休志工（B單「15位」錯誤）｜4. 24小時開放、免費、不用借書證｜5. 到六月底共借出1,240本書（A單「七月底」錯誤）｜6. 圖畫書和旅遊書。檢核重點：能正確使用「因為……所以……」「而且」總結；僅理解詞（漂書站、流通量、親子共讀）只測閱讀理解，不考默寫。", "home": "1. 撰寫60字短文「我想在學校放一個免費書站」，至少使用一次「因為……所以……」和一次「而且」。\n2. 事實核對練習（免造句）：掃讀原創新聞原文，圈出與A2課文一致的3個數字或地名，不需抄寫高階詞彙。"}],home=$('home361'),out=$('show361'),dlg=$('welcomeWeb'),key='studio:contest:v1:'+location.pathname
-let d,step=0,tab=0,page=0,notes=false,guide=false,slot,bank=[]
-try{bank=JSON.parse(localStorage.getItem(key)||'[]')}catch{}
-function el(tag,t='',parent=out,cl=''){let e=document.createElement(tag);e.className=cl;e.textContent=t;parent.append(e);return e}
-function btn(t,fn,parent=out,on=false){let e=el('button',t,parent,on?'on':'');e.onclick=fn;return e}
-function reset(){home.hidden=false;out.hidden=true;out.replaceChildren();dlg.classList.remove('wide');dlg.scrollTop=0}
-function field(label,v,fn,parent=out){
- let l=el('label',label,parent),a=el(typeof v==='number'?'input':'textarea','',l)
- if(a.tagName==='INPUT'){a.type='number';a.min=0;a.max=300}else a.rows=Math.min(9,Math.max(2,v.split('\n').length))
- a.value=v;a.oninput=()=>{fn(a.type==='number'?Math.max(0,Math.min(300,Number(a.value))):a.value);dirty=true}
-}
-let dirty=false
-function leave(fn){if(!dirty||confirm('此示範有尚未另存的調整，確定離開？')){dirty=false;fn()}}
-dlg.oncancel=e=>{if(!out.hidden){e.preventDefault();leave(reset)}}
-dlg.onclose=reset
-function start(i){
- slot=i;d=structuredClone(i<4?originals[i]:bank[i-4])
- d.depth??=Object.fromEntries([...d.words.map(w=>[w,'核心產出']),...d.listen.map(w=>[w,'僅需理解'])])
- d.limit??=50;step=guide?1:4;tab=0;notes=false;page=0;render()
-}
-function list(g){
- guide=g;home.hidden=true;out.hidden=false;out.replaceChildren();dlg.classList.add('wide')
- btn('← 首頁',reset);el('h2',g?'01 / 06　選擇示範教材':'教學成品館')
- el('p','預先製作的原創示範 · 可編修、另存、列印。與個人教案分開保存。')
- let grid=el('div','',out,'menu361')
- ;[...originals,...bank].forEach((x,i)=>btn((i<4?'0'+(i+1)+'　':'我的副本　')+x.title,()=>start(i),grid))
- if(g)btn('跳過導覽',()=>list(false))
- btn('開啟示範副本 JSON',()=>{let a=document.createElement('input');a.type='file';a.accept='.json';a.onchange=async()=>{try{
- let x=JSON.parse(await a.files[0].text());if(x.type!=='studio-show-1'||!valid(x.data))throw Error();bank.push(x.data);start(bank.length+3)
- }catch{alert('無效的成品副本，請選擇由成品館匯出的 JSON。')}};a.click()})
- dlg.scrollTop=0
-}
-function valid(x){return x&&['title','group','goal','text','grammar','materials','a','b','key','home'].every(k=>typeof x[k]==='string')&&['words','listen'].every(k=>Array.isArray(x[k])&&x[k].every(t=>typeof t==='string'))&&['slides','syntax','plan'].every(k=>Array.isArray(x[k])&&x[k].length&&x[k].every(r=>Array.isArray(r)&&r.length===(k==='plan'?5:3)&&r.every((t,i)=>k==='plan'&&!i?Number.isFinite(t)&&t>=0:typeof t==='string')))&&Number.isFinite(x.limit)&&x.depth&&Object.values(x.depth).every(v=>typeof v==='string')}
-$('walk').onclick=()=>list(true);$('gallery').onclick=()=>list(false)
-const names=['選教材','班級與目標','負荷診斷','教學深度','教學成品','整合教案','編修內容']
-function go(n){step=n;page=0;render()}
-function sum(){return d.plan.reduce((a,r)=>a+r[0],0)}
-function targets(){return Object.entries(d.depth).map(([w,v])=>w+'（'+v+'）').join('、')}
-function report(){return [d.title,d.group,d.goal,d.materials,d.text,targets(),d.grammar,...d.plan.map(([m,s,t,r,f])=>m+' 分鐘｜'+s+'\n教師：'+t+'\n檢核：'+r+'\n補救：'+f),'總計 '+sum()+' 分鐘 · 課後延伸：'+d.home]}
-function pages(){return tab===0?d.slides:d.syntax}
-function output(){return step===5?report():tab<2?pages().map((x,i)=>(i+1)+' / '+x[0]+'\n'+x[1]+(notes?'\n教師：'+x[2]:'')):[['工作單 A','工作單 B','教師答案'][tab-2],d[['a','b','key'][tab-2]]]}
-function print(){
- let box=el('div','',document.body);box.id='print361'
- for(let t of output())el('section',t,box,step===4&&tab<2?'slide':'')
- document.body.classList.add('print361')
- try{window.print()}finally{document.body.classList.remove('print361');box.remove()}
-}
-function render(){
- out.replaceChildren();btn('← 選教材',()=>leave(()=>list(guide)));btn('首頁',()=>leave(reset))
- if(guide)btn('跳過導覽',()=>{guide=false;go(4)})
- el('p','預先製作的原創示範　 /　'+d.title)
- if(!guide)names.slice(1).forEach((t,i)=>btn(t,()=>go(i+1),out,step===i+1))
- el('h2',(guide?'0'+(step+1)+' / 06　':'')+names[step])
- if(step===1){for(let t of [d.group,d.goal,d.text,targets(),d.grammar])el('article',t)}
- if(step===2){
- let renderTime=()=>{let n=d.limit-sum();summary.textContent='安排 '+sum()+' 分鐘　｜　'+(n<0?'超出 '+(-n)+' 分鐘，建議將「'+d.plan.at(-1)[1]+'」留至下堂，重新檢查剩餘時間。':'剩餘 '+n+' 分鐘，請確認轉場及補救時間。')+'\n'+d.plan.map(x=>x[1]+' '+x[0]+'′').join(' → ')+'\n教師規劃值，未經課堂實測。'}
- field('全課時間（分鐘）',d.limit,v=>{d.limit=v;renderTime()});let summary=el('article');renderTime()
- }
- if(step===3){
- el('p','調整後更新教案目標。示範投影片與工作單為預製，請一併檢查學生任務。')
- for(let [w,v] of Object.entries(d.depth)){let l=el('label',w),s=el('select','',l)
- for(let t of ['尚未指定','核心產出','引導式產出','情境理解與辨識','僅需理解','延後教學'])s.add(new Option(t,t,false,t===v))
- s.onchange=()=>{d.depth[w]=s.value;dirty=true}}
- }
- if(step===4){
- ;['生詞簡報','語法簡報','工作單 A','工作單 B','教師答案'].forEach((t,i)=>btn(t,()=>{tab=i;go(4)},out,i===tab))
- if(tab<2){
- let box=el('div');box.id='stage361'
- function draw(){
- box.replaceChildren();let s=pages(),[a,b,c]=s[page]
- let pane=deck(s,page,notes),screen=pane.student;screen.className='screen';screen.querySelector('.deck-pager').remove();screen.querySelector('h2').replaceWith(Object.assign(document.createElement('strong'),{textContent:a}));box.append(screen)
- if(notes)el('article','教師備註｜'+c,box)
- function flip(n){page=(page+n+s.length)%s.length;draw()}
- btn('← 上一頁',()=>flip(-1),box);el('span',' '+(page+1)+' / '+s.length+' ',box);btn('下一頁 →',()=>flip(1),box)
- btn(notes?'學生投影':'教師備註',()=>{notes=!notes;draw()},box)
- if(document.fullscreenEnabled)btn('全螢幕切換',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await box.requestFullscreen()}catch{alert('瀏覽器未允許全螢幕。')}},box)
- let x;screen.ontouchstart=e=>x=e.touches[0].clientX;screen.ontouchend=e=>{let dx=e.changedTouches[0].clientX-x;if(Math.abs(dx)>45)flip(dx<0?1:-1)}
- box.turn=flip
- }draw()
- }else el('article',output()[1])
- }
- if(step===5)for(let t of report())el('article',t)
- if(step===6){
- for(let [k,t] of Object.entries({title:'名稱',group:'班級',goal:'目標',text:'教材',grammar:'句型',materials:'教具',home:'延伸',a:'工作單 A',b:'工作單 B',key:'答案'}))field(t,d[k],v=>d[k]=v)
- for(let k of ['slides','syntax','plan'])d[k].forEach((r,i)=>{let l=el('details');el('summary',({slides:'生詞',syntax:'語法',plan:'教案'})[k]+' '+(i+1)+' · '+r[+(k==='plan')],l);r.forEach((v,j)=>field((k==='plan'?['分鐘','步驟','指導語','檢核','補救']:['標題','學生頁','教師備註'])[j],v,t=>r[j]=t,l))})
- }
- if([4,5].includes(step)){btn('複製內容',()=>safeCopy361(output().join('\n\n')));btn('列印 / 另存 PDF',print)}
- el('hr');if(guide){btn('上一步',()=>step===1?leave(()=>list(true)):go(step-1));btn(step<5?'下一步 · '+names[step+1]:'完成導覽',()=>{if(step<5)go(step+1);else{guide=false;render()}},out,true)}
- btn('另存副本',()=>{try{let next=[...bank,structuredClone(d)];localStorage.setItem(key,JSON.stringify(next));bank=next;dirty=false;alert('已另存於此瀏覽器的成品館。')}catch{alert('儲存失敗，請匯出 JSON。')}})
- btn('匯出成品 JSON',()=>download(JSON.stringify({type:'studio-show-1',data:d}),'教學成品.json','application/json'))
- dlg.scrollTop=0
-}
-document.addEventListener('keydown',e=>{let box=$('stage361');if(box&&dlg.open&&!$('manual361').open&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();box.turn(e.key==='ArrowLeft'?-1:1)}})
-})()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 </script></html>
