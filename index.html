@@ -26,12 +26,13 @@
 @media print{body.print361>*:not(#print361){display:none!important}body.print361{display:block!important;overflow:visible!important;background:white!important}#print361{display:block!important;white-space:pre-wrap;line-height:1.6;color:black;font-size:13pt}#print361 section{break-inside:avoid;margin-bottom:15px}#print361 section.slide{break-after:page;font-size:24pt}}
 </style>
 <style>#welcomeWeb{background:#fffcf2;color:#194837;max-width:min(580px,88vw);padding:clamp(15px,4vw,36px);border:1px solid #b89b59;border-radius:20px}#welcomeWeb::backdrop{background:#102d25bb}.choices{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.choices a{background:#194837;color:#fff6d9;text-decoration:none;padding:16px;border-radius:10px}.choices a:hover{background:#35684e}#welcomeWeb button{margin:4px 0}#welcomeWeb p{line-height:1.7;font-size:14px}</style><header><h1>華語備課室 V3.6.2 Web</h1><div class=row><button id=save>儲存專案</button><small>JSON 包含原文與草稿，請妥善保管</small><button onclick="$('file').click()">開啟專案</button><input hidden style="display:none" type=file id=file accept=".json"></div></header>
-<details id=source361 open><summary>當代中文課程 · 教材來源與版本</summary>
+<section id="first362"><div class=row><h2>AI 教學顧問</h2><small>本機診斷 · 不自動外送</small></div><p>先設定學生人數、母語與學習環境，再選教材。首次使用可直接填寫，無須先建立班級。</p><details id=profile35 open><summary>班級與先備能力 · 點選設定</summary><div id=profileFields35 class=cards35></div></details></section>
+<details id=source361><summary>當代中文課程 · 教材來源與版本</summary>
 <a href="https://teaching-gbcp8gbarwxa5az7nmzbdz.streamlit.app/" target="_blank" rel="noopener noreferrer">教材來源｜華語教學簡報離線工作站</a>
 <details id="issues361" hidden><summary>教材異常提醒</summary><div style="white-space:pre-line"></div></details><p id=anchorPrivate></p><p id=stats361></p><span id=last361>《多媒體與華語教學》期末競賽 · 內建教材</span> <button id=sync361 hidden>重新同步教材</button>
 <p role=status id=status361></p><label>匯入有權使用的教材 JSON（僅在本機使用，專案匯出與暫存會包含教材，請勿公開）<input type=file id=file361 accept=".json"></label>
 <div id=changes361 hidden><details open><summary>查看更新差異</summary><pre id=diff361 style="max-height:15em;overflow:auto;white-space:pre-wrap"></pre></details><button id=use361>採用新版教材</button><button id=keep361>保留教師編修版本</button></div>
-<label>教材版本<select id=version361></select></label><button id=restore361>還原所選版本</button></details><div class=hero><small>LESSON STUDIO　／　備課專案</small><h2 id=title></h2><p id=stat></p><a href="#8">查看教案 →</a></div>
+<label>教材版本<select id=version361></select></label><button id=restore361>還原所選版本</button></details><div hidden><span id=title></span><span id=stat></span></div>
 <details id=settings open><summary>共用教學設定　·　修改後，已採用成果需重新審核</summary><div style="margin:12px 0">選課即帶入教材，可直接增刪。切換課次會暫存本頁的教材編修，儲存專案會包含已編修的各課、各範圍與草稿。切換後需重新審核。 <button type="button" id="restoreBook">還原目前範圍</button></div><div class=grid><label>教材<select id=series><option value="dd">當代中文課程</option><option disabled aria-disabled=true>其他教材（暫不開放）</option><option value="custom">自訂教材</option></select><small id=seriesHint>本課程目前使用《當代中文課程》</small></label><label>冊別<select id=volume><option>第一冊</option><option>第二冊</option></select></label></div><div id=review role=status></div><div id=fields class=grid></div><label>課文／真實素材<textarea rows=5 id=text></textarea></label><label>舊版備註（待分類）<textarea id=notes></textarea></label><p>離開前請儲存專案。JSON 含全部原文、候選、歷次回覆與成果，不含金鑰。</p></details><style>[hidden]{display:none!important}#custom34{background:white;padding:16px;border-radius:14px;overflow-wrap:anywhere}#custom34 *{min-width:0;max-width:100%}#custom34 pre{white-space:pre-wrap}#custom34 textarea{min-height:90px}#custom34 input[type=checkbox]{width:auto}#custom34 button{margin:4px 2px;min-height:40px}#custom34 .pair34{display:grid!important;grid-template-columns:1fr 1fr!important;gap:12px;border-top:1px solid #ccc;padding-block:12px}#err34{color:#983613;font-weight:bold} @media(max-width:680px){#custom34 .pair34,#custom34 .grid{grid-template-columns:1fr!important}}</style>
 <section id=custom34 hidden><h2>自訂教材</h2><label>本頁素材<select id=choose34></select></label><button id=new34>新增素材</button><div id=form34></div>
 <label><input type=checkbox id=continue34>從現稿續改（仍核對原文，預設從原文開始）</label>
@@ -39,13 +40,13 @@
 <label>版本比較<select id=versions34></select></label><button id=restore34>保留現稿並還原此版本</button><pre id=compareVersion></pre><div id=editor34></div><div id=archive34></div></section>
 
 <details><summary>生成方式</summary><label>生成方式<select id=mode><option>複製提示詞，貼回結果</option></select></label></details><style>
-#hub35{border:1px solid #c3d6c7;border-radius:18px;background:#fffef7;padding:16px;margin:16px 0;overflow-wrap:anywhere}#hub35 summary{cursor:pointer;color:#194b3e;font-weight:bold;padding:9px}#hub35 .tile35{border:1px solid #d4decf;border-radius:12px;padding:12px;background:#fff}#hub35 pre{white-space:pre-wrap;word-break:break-word;font:inherit;max-height:26rem;overflow:auto}#hub35 .cards35{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:10px;margin:10px 0}#hub35 input[type=checkbox]{width:20px;height:20px;vertical-align:middle}#hub35 button{min-height:40px;margin:3px;white-space:normal}#hub35 button.help{min-width:36px;min-height:36px}#hub35 textarea{min-height:86px}#hub35 .accent{color:#785224;background:#fcf1d8;border-radius:8px;padding:8px}#hub35 h2{margin:0}#hub35 [hidden]{display:none!important}#hub35 .cards35>*{min-width:0}#hub35 button:focus-visible{outline:3px solid #ad7925}#hub35 .note{border-left:4px solid #b89751;padding:8px;background:#eff5ed;white-space:pre-line}
+:is(#hub35,#first362){border:1px solid #c3d6c7;border-radius:18px;background:#fffef7;padding:16px;margin:16px 0;overflow-wrap:anywhere}:is(#hub35,#first362) summary{cursor:pointer;color:#194b3e;font-weight:bold;padding:9px}:is(#hub35,#first362) .tile35{border:1px solid #d4decf;border-radius:12px;padding:12px;background:#fff}:is(#hub35,#first362) pre{white-space:pre-wrap;word-break:break-word;font:inherit;max-height:26rem;overflow:auto}:is(#hub35,#first362) .cards35{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:10px;margin:10px 0}:is(#hub35,#first362) input[type=checkbox]{width:20px;height:20px;vertical-align:middle}:is(#hub35,#first362) button{min-height:40px;margin:3px;white-space:normal}:is(#hub35,#first362) button.help{min-width:36px;min-height:36px}:is(#hub35,#first362) textarea{min-height:86px}:is(#hub35,#first362) .accent{color:#785224;background:#fcf1d8;border-radius:8px;padding:8px}:is(#hub35,#first362) h2{margin:0}:is(#hub35,#first362) [hidden]{display:none!important}:is(#hub35,#first362) .cards35>*{min-width:0}:is(#hub35,#first362) button:focus-visible{outline:3px solid #ad7925}:is(#hub35,#first362) .note{border-left:4px solid #b89751;padding:8px;background:#eff5ed;white-space:pre-line}
 </style>
 <section id=hub35>
-<div class=row><h2>AI 教學顧問</h2><small>本機診斷 · 不自動外送</small></div>
+<h2>教學規劃與診斷</h2>
 <p id=notice35 role=status class=note></p>
 <div id=lessons35 hidden></div>
-<details id=profile35><summary>班級與先備能力 · 點選設定</summary><div id=profileFields35 class=cards35></div></details>
+
 <details id=advisor35><summary>課前診斷、詞群與堂次安排</summary>
 <div id=lessonFields35 class=cards35></div>
 <div class=row><button id=diagnose35>本機診斷</button><button id=useTime35>套用建議時間</button><button id=editTime35>自行調整</button></div>
@@ -659,7 +660,7 @@ function accounting(){
 }
 function refresh(){if(idx<8&&$('prompt')){$('prompt').value=prompt(idx);accounting()}else status()}
 function activityFields(x){
- $('panel').innerHTML='<h2>'+names[idx]+'</h2><div id=picker class=row></div><div id=generation></div><label>活動分鐘 · <span id=timeLabel></span><input id=time type=number min=0></label><div id=estimate></div><label>本次補充／修改要求<input id=note></label>'+(idx===3?'<button id=local>直接比對課文</button>':'')+'<label>結構式提示詞<textarea rows=8 id=prompt readonly></textarea></label><div class=row><button id=copy>複製提示詞</button></div><h3>成果與教案收錄</h3><div id=state role=status></div><label>貼回或編輯成果<textarea rows=8 id=draft></textarea></label><button id=recheck>再比對成果中的用詞</button><pre id=report></pre><label>課堂步驟摘要<input id=step></label><label>理解檢核與補救<input id=cfu></label><label>取捨理由<input id=why></label><label>教案順序<input type=number id=order></label><div class=row><button id=accept>加入課堂活動</button><button id=attach>存為備課附件</button><button id=unadopt>移出教案</button><button id=remove>清空本項</button><a href="#8">查看教案</a></div>';
+ $('panel').innerHTML='<h2>'+names[idx]+'</h2><div id=picker class=row></div><div id=generation></div><label>活動分鐘 · <span id=timeLabel></span><input id=time type=number min=0></label><div id=estimate></div><label>本次補充／修改要求<input id=note></label>'+(idx===3?'<button id=local>直接比對課文</button>':'')+'<label>結構式提示詞<textarea rows=8 id=prompt readonly></textarea></label><div class=row><button id=copy>複製提示詞</button></div><h3>成果與教案收錄</h3><div id=state role=status></div><label>貼回或編輯成果<textarea rows=8 id=draft></textarea></label><button id=recheck>再比對成果中的用詞</button><pre id=report></pre><label>課堂步驟摘要<input id=step></label><label>理解檢核與補救<input id=cfu></label><label>取捨理由<input id=why></label><label>教案順序<input type=number id=order></label><div class=row><button id=accept>加入課堂活動</button><button id=attach>存為備課附件</button><button id=unadopt>移出教案</button><button id=remove>清空本項</button></div>';
  for(const k of ['time','note','draft','step','cfu','why','order']){
   $(k).value=x[k];$(k).oninput=()=>{x[k]=$(k).value;if(k==='time'){x.manualTime=true;let rs=selected36(x);if(rs.length===1){rs[0].t=+x.time;let input=$('multi36')?.querySelector('div:not([hidden]) input[type=number]');if(input)input.value=x.time}};if(k==='order')return;version++;invalidate(x);$('report').textContent='';refresh()}
  }
@@ -4439,7 +4440,7 @@ if(!doc34&&db[activeLesson]?.冊===volumes().find(v=>/^(?:第?一冊|第?1冊|1)
 
 
 
-$('hub35').addEventListener('keydown',e=>{
+for(const area of [$('hub35'),$('first362')])area.addEventListener('keydown',e=>{
  if(e.key==='Escape'){
  let t=e.target.closest('.help')
  if(t){t.nextElementSibling.hidden=true;t.setAttribute('aria-expanded','false');t.focus()}
@@ -4572,7 +4573,7 @@ $('review35').onclick=()=>{try{
 
 
 
-document.addEventListener('input',e=>{if(e.target.closest('dialog'))return;if(!e.target.closest('#hub35')){sync35();if(['words','only'].includes(e.target.id))targets35()}})
+document.addEventListener('input',e=>{if(e.target.closest('dialog'))return;if(!e.target.closest('#hub35,#first362')){sync35();if(['words','only'].includes(e.target.id))targets35()}})
 
 
 function clock36(d) {
@@ -5459,10 +5460,10 @@ let prep36=false, undo36, class36=uid(), history36=[], library36={}, rev36=null,
 const btn36=(title,fn)=>{let b=document.createElement('button');b.textContent=title;b.onclick=fn;return b}
 const box36=(id,where)=>{let b=document.createElement('section');b.id=id;where.before(b);return b}
 const style36=document.createElement('style')
-style36.textContent='.prep36 main>:not(header,#hub35,style,#bar36),.prep36 #hub35>:not(#profile35,#lessons35,#tabs36,#prepPlan36){display:none!important}#bar36,#tabs36,#multi36,#batch36{background:#f6f5e9;padding:14px;border-radius:12px;margin:12px 0;overflow-wrap:anywhere}main section *{min-width:0;max-width:100%}#hub35 .cards35>div:has(>.help){position:relative;padding-right:32px}#hub35 button.help{position:absolute;top:0;right:0;width:27px;padding:2px}#hub35 .tile35{position:relative}#multi36 input[type=checkbox]{width:auto}button{white-space:normal;margin:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
+style36.textContent='.prep36 main>:not(header,#first362,#hub35,style,#bar36),.prep36 #hub35>:not(#profile35,#lessons35,#tabs36,#prepPlan36){display:none!important}#bar36,#tabs36,#multi36,#batch36{background:#f6f5e9;padding:14px;border-radius:12px;margin:12px 0;overflow-wrap:anywhere}main section *{min-width:0;max-width:100%}:is(#hub35,#first362) .cards35>div:has(>.help){position:relative;padding-right:32px}:is(#hub35,#first362) button.help{position:absolute;top:0;right:0;width:27px;padding:2px}:is(#hub35,#first362) .tile35{position:relative}#multi36 input[type=checkbox]{width:auto}button{white-space:normal;margin:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere}'
 document.head.append(style36)
-let bar36=box36('bar36',$('settings')),tabsEl36=box36('tabs36',$('lessons35')),planEl36=box36('prepPlan36',$('advisor35'))
-bar36.innerHTML='<b>班級與專案</b> <select id=classes36 aria-label="班級"></select><input id=name36 placeholder="班級名稱（請勿輸入學生個資）"><div id=actions36></div><small id=saveState36 role=status></small>'
+let bar36=box36('bar36',$('source361')),tabsEl36=box36('tabs36',$('lessons35')),planEl36=box36('prepPlan36',$('advisor35'))
+bar36.innerHTML='<details><summary>切換或管理班級（選用）</summary><label>已儲存的班級 <select id=classes36 aria-label="班級"></select></label><label>班級名稱<input id=name36 placeholder="班級名稱（請勿輸入學生個資）"></label><div id=actions36></div></details><small id=saveState36 role=status></small>'
 planEl36.hidden=true
 function zero36(on){
  if(on&&!store35['b:prep'])store35['b:prep']={no:'1',profiles:structuredClone(page35().profiles),days:{}}
